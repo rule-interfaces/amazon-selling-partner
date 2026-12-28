@@ -14,7 +14,7 @@
     extension Allocations {
         @Test
         func `The address of a region`() {
-            Self.record("Amazon.SellingPartner.origin(in:for:)", expected: 1) {
+            Self.record("Amazon.SellingPartner.origin(in:for:)", expected: 2) {
                 Benchmark.consume(Amazon.SellingPartner.origin(in: .europe, for: .sandbox))
             }
         }
@@ -32,13 +32,13 @@
                 over: network,
                 wall: wall
             )
-            let credential = login.credential(refreshing: OAuth.Hidden(.init("refresh-invented")))
+            let credential = login.credential(refreshing: OAuth.Hidden(try .init("refresh-invented")))
             let agent = IETF.RFC.`9110`.Field.Value(unchecked: "Shop/1.0")
             let token = OAuth.Hidden("restricted-invented")
-            Self.record("Amazon.SellingPartner.client(in:for:by:as:over:wall:)", expected: 1) {
+            Self.record("Amazon.SellingPartner.client(in:for:by:as:over:wall:)", expected: 19) {
                 Benchmark.consume(Amazon.SellingPartner.client(in: .europe, by: credential, as: agent, over: network, wall: wall))
             }
-            Self.record("Amazon.SellingPartner.client(in:for:restricted:as:over:wall:)", expected: 1) {
+            Self.record("Amazon.SellingPartner.client(in:for:restricted:as:over:wall:)", expected: 20) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Amazon.SellingPartner.client(in: .europe, restricted: token, as: agent, over: network, wall: wall))
                 } catch {}

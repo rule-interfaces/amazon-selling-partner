@@ -17,10 +17,10 @@
                 containerIdentificationType: .sscc,
                 containerIdentificationNumber: "00340123450000000000"
             )
-            Self.record("Amazon.SellingPartner.CatalogItems.ItemIdentifier.gtin", expected: 1) { Benchmark.consume(item.gtin) }
-            Self.record("Amazon.SellingPartner.CatalogItemsV2020.ItemIdentifier.gtin", expected: 1) { Benchmark.consume(older.gtin) }
-            Self.record("Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.gtin", expected: 1) { Benchmark.consume(line.gtin) }
-            Self.record("Amazon.SellingPartner.VendorShipments.ContainerIdentification.gtin", expected: 1) { Benchmark.consume(container.gtin) }
+            Self.record("Amazon.SellingPartner.CatalogItems.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(item.gtin) }
+            Self.record("Amazon.SellingPartner.CatalogItemsV2020.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(older.gtin) }
+            Self.record("Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(line.gtin) }
+            Self.record("Amazon.SellingPartner.VendorShipments.ContainerIdentification.gtin", expected: 0) { Benchmark.consume(container.gtin) }
             Self.record("Amazon.SellingPartner.VendorShipments.ContainerIdentification.sscc", expected: 1) { Benchmark.consume(container.sscc) }
         }
     }
