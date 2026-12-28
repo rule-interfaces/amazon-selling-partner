@@ -1,0 +1,87 @@
+{
+  "calls": {
+    "POST /vendor/directFulfillment/payments/v1/invoices": "invoices.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.AdditionalDetails.TypeValue": {
+      "LegalTerms": "legalTerms",
+      "OCR": "ocr",
+      "RegulatoryNote": "regulatoryNote",
+      "SUR": "sur",
+      "TaxExemptReason": "taxExemptReason"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.AdditionalPartyIdentification.IdentificationType": {
+      "DE_WIDNR": "deWidnr",
+      "FR_SIREN": "frSiren"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.AllowanceDetails.TypeValue": {
+      "Defective": "defective",
+      "Discount": "discount",
+      "DiscountIncentive": "discountIncentive",
+      "Promotional": "promotional",
+      "Special": "special",
+      "UnsaleableMerchandise": "unsaleableMerchandise"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.ChargeDetails.TypeValue": {
+      "FREIGHTOUT": "freightout",
+      "FULFILLMENT": "fulfillment",
+      "GIFTWRAP": "giftwrap",
+      "LOADING": "loading",
+      "MARKETINGINSERT": "marketinginsert",
+      "PACKAGING": "packaging",
+      "TAX_COLLECTED_AT_SOURCE": "taxCollectedAtSource"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.TaxDetail.TaxType": {
+      "CESS": "cess",
+      "CGST": "cgst",
+      "Consumption": "consumption",
+      "DomesticVAT": "domesticVat",
+      "GST": "gst",
+      "IGST": "igst",
+      "MutuallyDefined": "mutuallyDefined",
+      "MwSt.": "mwSt",
+      "PST": "pst",
+      "SGST": "sgst",
+      "ST": "st",
+      "TVA": "tva",
+      "UTGST": "utgst",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.TaxRegistrationDetail.TaxRegistrationType": {
+      "GST": "gst",
+      "LocalTaxNumber": "localTaxNumber",
+      "VAT": "vat"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.API.Invoices.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.API.Invoices.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.API.Invoices.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.AdditionalDetails.TypeValue",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.AdditionalPartyIdentification.IdentificationType",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.AllowanceDetails.TypeValue",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.ChargeDetails.TypeValue",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.TaxDetail.TaxType",
+    "Amazon.SellingPartner.VendorDirectFulfillmentPayments.TaxRegistrationDetail.TaxRegistrationType"
+  ],
+  "operations": {
+    "POST /vendor/directFulfillment/payments/v1/invoices": "invoices.submit(_:)"
+  },
+  "types": {
+    "AdditionalDetails": "AdditionalDetails",
+    "AdditionalPartyIdentification": "AdditionalPartyIdentification",
+    "Address": "Address",
+    "AllowanceDetails": "AllowanceDetails",
+    "ChargeDetails": "ChargeDetails",
+    "Error": "Error",
+    "InvoiceDetail": "InvoiceDetail",
+    "InvoiceItem": "InvoiceItem",
+    "ItemQuantity": "ItemQuantity",
+    "Money": "Money",
+    "PartyIdentification": "PartyIdentification",
+    "SubmitInvoiceResponse": "SubmitInvoiceResponse",
+    "TaxDetail": "TaxDetail",
+    "TaxRegistrationDetail": "TaxRegistrationDetail",
+    "TransactionReference": "TransactionReference"
+  }
+}

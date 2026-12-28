@@ -1,0 +1,77 @@
+{
+  "namespace": "Amazon.SellingPartner.Replenishment",
+  "module": "Amazon Selling Partner Replenishment",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Replenishment Types",
+  "root": "/replenishment/2022-11-07",
+  "operations": {
+    "POST /replenishment/2022-11-07/sellingPartners/metrics/search": "callAsFunction",
+    "POST /replenishment/2022-11-07/offers/metrics/search": "callAsFunction",
+    "POST /replenishment/2022-11-07/offers/search": "callAsFunction"
+  },
+  "corrections": {
+    "paths": {
+      "/replenishment/2022-11-07/sellingPartners/metrics/search": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/replenishment/2022-11-07/offers/metrics/search": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/replenishment/2022-11-07/offers/search": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/totalSubscriptionsRevenue",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/subscriberAverageRevenue",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/nonSubscriberAverageRevenue",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/lostRevenueDueToOOS",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/revenueFromSubscriptionsWithMultipleDeliveries",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/revenueFromActiveSubscriptionsWithSingleDelivery",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/revenueFromCancelledSubscriptionsAfterSingleDelivery",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/nonSubscriberLifeTimeValueFromOTP",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/lostSubscriberLifeTimeValueFromOTP",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/lostSubscriberLifeTimeValueFromSNS",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/growingSubscriberLifeTimeValueFromOTP",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/growingSubscriberLifeTimeValueFromSNS",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/establishedSubscriberLifeTimeValueFromOTP",
+    "/definitions/GetSellingPartnerMetricsResponseMetric/properties/establishedSubscriberLifeTimeValueFromSNS",
+    "/definitions/ListOfferMetricsResponseOffer/properties/totalSubscriptionsRevenue",
+    "/definitions/ListOfferMetricsResponseOffer/properties/lostRevenueDueToOOS",
+    "/definitions/ListOfferMetricsResponseOffer/properties/next30DayTotalSubscriptionsRevenue",
+    "/definitions/ListOfferMetricsResponseOffer/properties/next60DayTotalSubscriptionsRevenue",
+    "/definitions/ListOfferMetricsResponseOffer/properties/next90DayTotalSubscriptionsRevenue",
+    "/definitions/ListOffersResponseOffer/properties/price"
+  ]
+}

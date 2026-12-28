@@ -1,0 +1,46 @@
+{
+  "calls": {
+    "GET /sellers/v1/account": "account.get",
+    "GET /sellers/v1/marketplaceParticipations": "marketplaceParticipations.list"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Sellers.Account.BusinessType": {
+      "CHARITY": "charity",
+      "CRAFTSMAN": "craftsman",
+      "INDIVIDUAL": "individual",
+      "NATURAL_PERSON_COMPANY": "naturalPersonCompany",
+      "PRIVATE_LIMITED": "privateLimited",
+      "PUBLIC_LISTED": "publicListed",
+      "SOLE_PROPRIETORSHIP": "soleProprietorship",
+      "STATE_OWNED": "stateOwned"
+    },
+    "Amazon.SellingPartner.Sellers.Account.SellingPlan": {
+      "INDIVIDUAL": "individual",
+      "PROFESSIONAL": "professional"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Sellers.API.Account.Reply.GetHeaders",
+    "Amazon.SellingPartner.Sellers.API.Account.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Sellers.API.MarketplaceParticipations.Reply.ListHeaders",
+    "Amazon.SellingPartner.Sellers.API.MarketplaceParticipations.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Sellers.Account.BusinessType",
+    "Amazon.SellingPartner.Sellers.Account.SellingPlan"
+  ],
+  "operations": {
+    "GET /sellers/v1/account": "account.get()",
+    "GET /sellers/v1/marketplaceParticipations": "marketplaceParticipations.list()"
+  },
+  "types": {
+    "Account": "Account",
+    "Address": "Address",
+    "Business": "Business",
+    "Error": "Error",
+    "GetAccountResponse": "GetAccountResponse",
+    "GetMarketplaceParticipationsResponse": "GetMarketplaceParticipationsResponse",
+    "Marketplace": "Marketplace",
+    "MarketplaceParticipation": "MarketplaceParticipation",
+    "Participation": "Participation",
+    "PrimaryContact": "PrimaryContact"
+  }
+}

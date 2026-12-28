@@ -1,0 +1,124 @@
+{
+  "calls": {
+    "GET /catalog/2022-04-01/items": "items.list",
+    "GET /catalog/2022-04-01/items/{asin}": "item(_:).get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.GetQuery.IncludedData": {
+      "attributes": "attributes",
+      "classifications": "classifications",
+      "dimensions": "dimensions",
+      "identifiers": "identifiers",
+      "images": "images",
+      "productTypes": "productTypes",
+      "relationships": "relationships",
+      "salesRanks": "salesRanks",
+      "summaries": "summaries",
+      "vendorDetails": "vendorDetails"
+    },
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IdentifiersType": {
+      "ASIN": "asin",
+      "EAN": "ean",
+      "GTIN": "gtin",
+      "ISBN": "isbn",
+      "JAN": "jan",
+      "MINSAN": "minsan",
+      "SKU": "sku",
+      "UPC": "upc"
+    },
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IncludedData": {
+      "attributes": "attributes",
+      "classifications": "classifications",
+      "dimensions": "dimensions",
+      "identifiers": "identifiers",
+      "images": "images",
+      "productTypes": "productTypes",
+      "relationships": "relationships",
+      "salesRanks": "salesRanks",
+      "summaries": "summaries",
+      "vendorDetails": "vendorDetails"
+    },
+    "Amazon.SellingPartner.CatalogItems.ItemImage.Variant": {
+      "MAIN": "main",
+      "PT01": "pt01",
+      "PT02": "pt02",
+      "PT03": "pt03",
+      "PT04": "pt04",
+      "PT05": "pt05",
+      "PT06": "pt06",
+      "PT07": "pt07",
+      "PT08": "pt08",
+      "SWCH": "swch"
+    },
+    "Amazon.SellingPartner.CatalogItems.ItemRelationship.TypeValue": {
+      "PACKAGE_HIERARCHY": "packageHierarchy",
+      "VARIATION": "variation"
+    },
+    "Amazon.SellingPartner.CatalogItems.ItemSummaryByMarketplace.ItemClassification": {
+      "BASE_PRODUCT": "baseProduct",
+      "OTHER": "other",
+      "PRODUCT_BUNDLE": "productBundle",
+      "VARIATION_PARENT": "variationParent"
+    },
+    "Amazon.SellingPartner.CatalogItems.ItemVendorDetailsByMarketplace.ReplenishmentCategory": {
+      "ALLOCATED": "allocated",
+      "BASIC_REPLENISHMENT": "basicReplenishment",
+      "IN_SEASON": "inSeason",
+      "LIMITED_REPLENISHMENT": "limitedReplenishment",
+      "MANUFACTURER_OUT_OF_STOCK": "manufacturerOutOfStock",
+      "NEW_PRODUCT": "newProduct",
+      "NON_REPLENISHABLE": "nonReplenishable",
+      "NON_STOCKUPABLE": "nonStockupable",
+      "OBSOLETE": "obsolete",
+      "PLANNED_REPLENISHMENT": "plannedReplenishment"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.GetHeaders",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.ListHeaders",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.GetQuery",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.GetQuery.IncludedData",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IdentifiersType",
+    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IncludedData",
+    "Amazon.SellingPartner.CatalogItems.ItemImage.Variant",
+    "Amazon.SellingPartner.CatalogItems.ItemRelationship.TypeValue",
+    "Amazon.SellingPartner.CatalogItems.ItemSummaryByMarketplace.ItemClassification",
+    "Amazon.SellingPartner.CatalogItems.ItemVendorDetailsByMarketplace.ReplenishmentCategory"
+  ],
+  "operations": {
+    "GET /catalog/2022-04-01/items": "items.list(_:)",
+    "GET /catalog/2022-04-01/items/{asin}": "items.get(asin:_:)"
+  },
+  "types": {
+    "BrandRefinement": "BrandRefinement",
+    "ClassificationRefinement": "ClassificationRefinement",
+    "Dimension": "Dimension",
+    "Dimensions": "Dimensions",
+    "Item": "Item",
+    "ItemBrowseClassification": "ItemBrowseClassification",
+    "ItemBrowseClassificationsByMarketplace": "ItemBrowseClassificationsByMarketplace",
+    "ItemClassificationSalesRank": "ItemClassificationSalesRank",
+    "ItemContributor": "ItemContributor",
+    "ItemContributorRole": "ItemContributorRole",
+    "ItemDimensionsByMarketplace": "ItemDimensionsByMarketplace",
+    "ItemDisplayGroupSalesRank": "ItemDisplayGroupSalesRank",
+    "ItemIdentifier": "ItemIdentifier",
+    "ItemIdentifiersByMarketplace": "ItemIdentifiersByMarketplace",
+    "ItemImage": "ItemImage",
+    "ItemImagesByMarketplace": "ItemImagesByMarketplace",
+    "ItemProductTypeByMarketplace": "ItemProductTypeByMarketplace",
+    "ItemRelationship": "ItemRelationship",
+    "ItemRelationshipsByMarketplace": "ItemRelationshipsByMarketplace",
+    "ItemSalesRanksByMarketplace": "ItemSalesRanksByMarketplace",
+    "ItemSearchResults": "ItemSearchResults",
+    "ItemSummaryByMarketplace": "ItemSummaryByMarketplace",
+    "ItemVariationTheme": "ItemVariationTheme",
+    "ItemVendorDetailsByMarketplace": "ItemVendorDetailsByMarketplace",
+    "ItemVendorDetailsCategory": "ItemVendorDetailsCategory",
+    "Pagination": "Pagination",
+    "Refinements": "Refinements"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "calls": {
+    "DELETE /listings/2020-09-01/items/{sellerId}/{sku}": "item(_:_:).delete",
+    "PATCH /listings/2020-09-01/items/{sellerId}/{sku}": "item(_:_:).update",
+    "PUT /listings/2020-09-01/items/{sellerId}/{sku}": "item(_:_:).replace"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.Replace.Requirements": {
+      "LISTING": "listing",
+      "LISTING_OFFER_ONLY": "listingOfferOnly",
+      "LISTING_PRODUCT_ONLY": "listingProductOnly"
+    },
+    "Amazon.SellingPartner.ListingsItemsV2020.Issue.Severity": {
+      "ERROR": "error",
+      "INFO": "info",
+      "WARNING": "warning"
+    },
+    "Amazon.SellingPartner.ListingsItemsV2020.ListingsItemSubmissionResponse.Status": {
+      "ACCEPTED": "accepted",
+      "INVALID": "invalid"
+    },
+    "Amazon.SellingPartner.ListingsItemsV2020.PatchOperation.Op": {
+      "add": "add",
+      "delete": "delete",
+      "replace": "replace"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Reply.DeleteHeaders",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Reply.DeleteHeaders.Values",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Reply.ReplaceHeaders",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Reply.ReplaceHeaders.Values",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Reply.UpdateHeaders",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Reply.UpdateHeaders.Values",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.DeleteQuery",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.Replace",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.Replace.Requirements",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.ReplaceQuery",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.Update",
+    "Amazon.SellingPartner.ListingsItemsV2020.API.Items.Request.UpdateQuery",
+    "Amazon.SellingPartner.ListingsItemsV2020.Issue.Severity",
+    "Amazon.SellingPartner.ListingsItemsV2020.ListingsItemSubmissionResponse.Status",
+    "Amazon.SellingPartner.ListingsItemsV2020.PatchOperation.Op"
+  ],
+  "operations": {
+    "DELETE /listings/2020-09-01/items/{sellerId}/{sku}": "items.delete(sellerId:sku:_:)",
+    "PATCH /listings/2020-09-01/items/{sellerId}/{sku}": "items.update(sellerId:sku:_:_:)",
+    "PUT /listings/2020-09-01/items/{sellerId}/{sku}": "items.replace(sellerId:sku:_:_:)"
+  },
+  "types": {
+    "Issue": "Issue",
+    "ListingsItemSubmissionResponse": "ListingsItemSubmissionResponse",
+    "PatchOperation": "PatchOperation"
+  }
+}

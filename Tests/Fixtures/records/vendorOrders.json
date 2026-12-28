@@ -1,0 +1,183 @@
+{
+  "calls": {
+    "GET /vendor/orders/v1/purchaseOrders": "purchaseOrders.list",
+    "GET /vendor/orders/v1/purchaseOrders/{purchaseOrderNumber}": "purchaseOrder(_:).get",
+    "GET /vendor/orders/v1/purchaseOrdersStatus": "purchaseOrdersStatus.list",
+    "POST /vendor/orders/v1/acknowledgements": "acknowledgements.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Request.ListQuery.PurchaseOrderState": {
+      "Acknowledged": "acknowledged",
+      "Closed": "closed",
+      "New": "new"
+    },
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.ItemConfirmationStatus": {
+      "ACCEPTED": "accepted",
+      "PARTIALLY_ACCEPTED": "partiallyAccepted",
+      "REJECTED": "rejected",
+      "UNCONFIRMED": "unconfirmed"
+    },
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.ItemReceiveStatus": {
+      "NOT_RECEIVED": "notReceived",
+      "PARTIALLY_RECEIVED": "partiallyReceived",
+      "RECEIVED": "received"
+    },
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.PurchaseOrderStatus": {
+      "CLOSED": "closed",
+      "OPEN": "open"
+    },
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorOrders.ImportDetails.InternationalCommercialTerms": {
+      "CarriageAndInsurancePaidTo": "carriageAndInsurancePaidTo",
+      "CarriagePaidTo": "carriagePaidTo",
+      "CostAndFreight": "costAndFreight",
+      "CostInsuranceAndFreight": "costInsuranceAndFreight",
+      "DeliverDutyPaid": "deliverDutyPaid",
+      "DeliveredAtPlace": "deliveredAtPlace",
+      "DeliveredAtTerminal": "deliveredAtTerminal",
+      "ExWorks": "exWorks",
+      "FreeAlongSideShip": "freeAlongSideShip",
+      "FreeCarrier": "freeCarrier",
+      "FreeOnBoard": "freeOnBoard"
+    },
+    "Amazon.SellingPartner.VendorOrders.ImportDetails.MethodOfPayment": {
+      "CollectOnDelivery": "collectOnDelivery",
+      "DefinedByBuyerAndSeller": "definedByBuyerAndSeller",
+      "FOBPortOfCall": "fobPortOfCall",
+      "PaidByBuyer": "paidByBuyer",
+      "PaidBySeller": "paidBySeller",
+      "PrepaidBySeller": "prepaidBySeller"
+    },
+    "Amazon.SellingPartner.VendorOrders.ItemQuantity.UnitOfMeasure": {
+      "Cases": "cases",
+      "Eaches": "eaches"
+    },
+    "Amazon.SellingPartner.VendorOrders.Money.UnitOfMeasure": {
+      "GRAMS": "grams",
+      "KILOGRAMS": "kilograms",
+      "OUNCES": "ounces",
+      "POUNDS": "pounds"
+    },
+    "Amazon.SellingPartner.VendorOrders.Order.PurchaseOrderState": {
+      "Acknowledged": "acknowledged",
+      "Closed": "closed",
+      "New": "new"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderDetails.PaymentMethod": {
+      "Consignment": "consignment",
+      "CreditCard": "creditCard",
+      "Invoice": "invoice",
+      "Prepaid": "prepaid"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderDetails.PurchaseOrderType": {
+      "ConsignedOrder": "consignedOrder",
+      "NewProductIntroduction": "newProductIntroduction",
+      "RegularOrder": "regularOrder",
+      "RushOrder": "rushOrder"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderItemAcknowledgement.AcknowledgementCode": {
+      "Accepted": "accepted",
+      "Backordered": "backordered",
+      "Rejected": "rejected"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderItemAcknowledgement.RejectionReason": {
+      "InvalidProductIdentifier": "invalidProductIdentifier",
+      "ObsoleteProduct": "obsoleteProduct",
+      "TemporarilyUnavailable": "temporarilyUnavailable"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.AcknowledgementStatus.ConfirmationStatus": {
+      "ACCEPTED": "accepted",
+      "PARTIALLY_ACCEPTED": "partiallyAccepted",
+      "REJECTED": "rejected",
+      "UNCONFIRMED": "unconfirmed"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.ReceivingStatus.ReceiveStatus": {
+      "NOT_RECEIVED": "notReceived",
+      "PARTIALLY_RECEIVED": "partiallyReceived",
+      "RECEIVED": "received"
+    },
+    "Amazon.SellingPartner.VendorOrders.OrderStatus.PurchaseOrderStatus": {
+      "CLOSED": "closed",
+      "OPEN": "open"
+    },
+    "Amazon.SellingPartner.VendorOrders.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "VAT": "vat"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorOrders.API.Acknowledgements.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorOrders.API.Acknowledgements.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorOrders.API.Acknowledgements.Request.Submit",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Request.ListQuery",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Request.ListQuery.PurchaseOrderState",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrders.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.ItemConfirmationStatus",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.ItemReceiveStatus",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.PurchaseOrderStatus",
+    "Amazon.SellingPartner.VendorOrders.API.PurchaseOrdersStatus.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorOrders.ImportDetails.InternationalCommercialTerms",
+    "Amazon.SellingPartner.VendorOrders.ImportDetails.MethodOfPayment",
+    "Amazon.SellingPartner.VendorOrders.ItemQuantity.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorOrders.Money.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorOrders.Order.PurchaseOrderState",
+    "Amazon.SellingPartner.VendorOrders.OrderDetails.PaymentMethod",
+    "Amazon.SellingPartner.VendorOrders.OrderDetails.PurchaseOrderType",
+    "Amazon.SellingPartner.VendorOrders.OrderItemAcknowledgement.AcknowledgementCode",
+    "Amazon.SellingPartner.VendorOrders.OrderItemAcknowledgement.RejectionReason",
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.AcknowledgementStatus",
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.AcknowledgementStatus.ConfirmationStatus",
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.OrderedQuantity",
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.ReceivingStatus",
+    "Amazon.SellingPartner.VendorOrders.OrderItemStatus.ReceivingStatus.ReceiveStatus",
+    "Amazon.SellingPartner.VendorOrders.OrderStatus.PurchaseOrderStatus",
+    "Amazon.SellingPartner.VendorOrders.TaxRegistrationDetails.TaxRegistrationType"
+  ],
+  "operations": {
+    "GET /vendor/orders/v1/purchaseOrders": "purchaseOrders.list(_:)",
+    "GET /vendor/orders/v1/purchaseOrders/{purchaseOrderNumber}": "purchaseOrders.get(purchaseOrderNumber:)",
+    "GET /vendor/orders/v1/purchaseOrdersStatus": "purchaseOrdersStatus.list(_:)",
+    "POST /vendor/orders/v1/acknowledgements": "acknowledgements.submit(_:)"
+  },
+  "types": {
+    "AcknowledgementStatusDetails": "AcknowledgementStatusDetails",
+    "Address": "Address",
+    "Error": "Error",
+    "GetPurchaseOrderResponse": "GetPurchaseOrderResponse",
+    "GetPurchaseOrdersResponse": "GetPurchaseOrdersResponse",
+    "GetPurchaseOrdersStatusResponse": "GetPurchaseOrdersStatusResponse",
+    "ImportDetails": "ImportDetails",
+    "ItemQuantity": "ItemQuantity",
+    "Money": "Money",
+    "Order": "Order",
+    "OrderAcknowledgement": "OrderAcknowledgement",
+    "OrderAcknowledgementItem": "OrderAcknowledgementItem",
+    "OrderDetails": "OrderDetails",
+    "OrderItem": "OrderItem",
+    "OrderItemAcknowledgement": "OrderItemAcknowledgement",
+    "OrderItemStatus": "OrderItemStatus",
+    "OrderList": "OrderList",
+    "OrderListStatus": "OrderListStatus",
+    "OrderStatus": "OrderStatus",
+    "OrderedQuantityDetails": "OrderedQuantityDetails",
+    "Pagination": "Pagination",
+    "PartyIdentification": "PartyIdentification",
+    "SubmitAcknowledgementResponse": "SubmitAcknowledgementResponse",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TransactionId": "TransactionId"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "calls": {
+    "GET /finances/transfers/2024-06-01/paymentMethods": "paymentMethods.list",
+    "GET /finances/transfers/2024-06-01/payouts": "payouts.list",
+    "GET /finances/transfers/2024-06-01/payouts/expected": "payouts.expected.list",
+    "POST /finances/transfers/2024-06-01/payouts": "payouts.initiate"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Request.ListQuery.PaymentMethodTypes": {
+      "BANK_ACCOUNT": "bankAccount",
+      "CARD": "card",
+      "SELLER_WALLET": "sellerWallet"
+    },
+    "Amazon.SellingPartner.Transfers.ExpectedPayout.PaymentMethod": {
+      "BANK_ACCOUNT": "bankAccount",
+      "DEBIT_CARD": "debitCard"
+    },
+    "Amazon.SellingPartner.Transfers.ExpectedPayout.Status": {
+      "AT_RISK": "atRisk",
+      "DISABLED": "disabled",
+      "NO_PAYOUT_EXPECTED": "noPayoutExpected",
+      "SCHEDULED": "scheduled"
+    },
+    "Amazon.SellingPartner.Transfers.PaymentMethodDetails.PaymentMethodType": {
+      "BANK_ACCOUNT": "bankAccount",
+      "CARD": "card",
+      "SELLER_WALLET": "sellerWallet"
+    },
+    "Amazon.SellingPartner.Transfers.Payout.CurrentStatus": {
+      "CANCELLED": "cancelled",
+      "FAILED": "failed",
+      "IN_TRANSIT": "inTransit",
+      "NO_PAYOUT": "noPayout",
+      "PAID": "paid",
+      "STARTED": "started"
+    },
+    "Amazon.SellingPartner.Transfers.Payout.PaymentMethod": {
+      "BANK_ACCOUNT": "bankAccount",
+      "DEBIT_CARD": "debitCard"
+    },
+    "Amazon.SellingPartner.Transfers.Payout.TypeValue": {
+      "ON_DEMAND": "onDemand",
+      "SCHEDULED": "scheduled"
+    },
+    "Amazon.SellingPartner.Transfers.PayoutStatusEntry.Status": {
+      "CANCELLED": "cancelled",
+      "FAILED": "failed",
+      "IN_TRANSIT": "inTransit",
+      "NO_PAYOUT": "noPayout",
+      "PAID": "paid",
+      "STARTED": "started"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Reply.ListHeaders",
+    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Request.ListQuery",
+    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Request.ListQuery.PaymentMethodTypes",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Expected.Reply.ListHeaders",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Expected.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Expected.Request.ListQuery",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.InitiateHeaders",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.InitiateHeaders.Values",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.ListHeaders",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Request.Initiate",
+    "Amazon.SellingPartner.Transfers.API.Payouts.Request.ListQuery",
+    "Amazon.SellingPartner.Transfers.ExpectedPayout.PaymentMethod",
+    "Amazon.SellingPartner.Transfers.ExpectedPayout.Status",
+    "Amazon.SellingPartner.Transfers.PaymentMethodDetails.PaymentMethodType",
+    "Amazon.SellingPartner.Transfers.Payout.CurrentStatus",
+    "Amazon.SellingPartner.Transfers.Payout.PaymentMethod",
+    "Amazon.SellingPartner.Transfers.Payout.TypeValue",
+    "Amazon.SellingPartner.Transfers.PayoutStatusEntry.Status"
+  ],
+  "operations": {
+    "GET /finances/transfers/2024-06-01/paymentMethods": "paymentMethods.list(_:)",
+    "GET /finances/transfers/2024-06-01/payouts": "payouts.list(_:)",
+    "GET /finances/transfers/2024-06-01/payouts/expected": "payouts.expected.list(_:)",
+    "POST /finances/transfers/2024-06-01/payouts": "payouts.initiate(_:)"
+  },
+  "types": {
+    "Currency": "Currency",
+    "ExpectedPayout": "ExpectedPayout",
+    "ExpiryDate": "ExpiryDate",
+    "GetPaymentMethodsResponse": "GetPaymentMethodsResponse",
+    "InitiatePayoutResponse": "InitiatePayoutResponse",
+    "ListExpectedPayoutsResponse": "ListExpectedPayoutsResponse",
+    "ListPayoutsResponse": "ListPayoutsResponse",
+    "PartnerMetadata": "PartnerMetadata",
+    "PaymentMethodDetails": "PaymentMethodDetails",
+    "Payout": "Payout",
+    "PayoutStatusEntry": "PayoutStatusEntry",
+    "Period": "Period",
+    "RelatedIdentifier": "RelatedIdentifier"
+  }
+}

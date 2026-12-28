@@ -1,0 +1,41 @@
+{
+  "calls": {
+    "GET /finances/remittances/2026-03-17/remittances": "remittances.list",
+    "GET /finances/remittances/2026-03-17/remittances/{uniquePaymentId}": "remittance(_:).get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.FinanceRemittance.RelatedIdentifier.RelatedIdentifierName": {
+      "PAYEE_CODE": "payeeCode",
+      "VENDOR_CODE": "vendorCode"
+    },
+    "Amazon.SellingPartner.FinanceRemittance.RemittanceHeader.RemittanceStatus": {
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress",
+      "SUCCESSFUL": "successful"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.FinanceRemittance.API.Remittances.Reply.GetHeaders",
+    "Amazon.SellingPartner.FinanceRemittance.API.Remittances.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.FinanceRemittance.API.Remittances.Reply.ListHeaders",
+    "Amazon.SellingPartner.FinanceRemittance.API.Remittances.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.FinanceRemittance.API.Remittances.Request.GetQuery",
+    "Amazon.SellingPartner.FinanceRemittance.API.Remittances.Request.ListQuery",
+    "Amazon.SellingPartner.FinanceRemittance.RelatedIdentifier.RelatedIdentifierName",
+    "Amazon.SellingPartner.FinanceRemittance.RemittanceHeader.RemittanceStatus"
+  ],
+  "operations": {
+    "GET /finances/remittances/2026-03-17/remittances": "remittances.list(_:)",
+    "GET /finances/remittances/2026-03-17/remittances/{uniquePaymentId}": "remittances.get(uniquePaymentId:_:)"
+  },
+  "types": {
+    "Breakdown": "Breakdown",
+    "Currency": "Currency",
+    "GetRemittanceResponse": "GetRemittanceResponse",
+    "GetRemittancesResponse": "GetRemittancesResponse",
+    "RelatedIdentifier": "RelatedIdentifier",
+    "RelatedItemIdentifier": "RelatedItemIdentifier",
+    "RemittanceHeader": "RemittanceHeader",
+    "RemittanceItem": "RemittanceItem"
+  }
+}

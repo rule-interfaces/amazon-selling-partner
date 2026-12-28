@@ -1,0 +1,62 @@
+{
+  "calls": {
+    "POST /products/fees/v0/feesEstimate": "feesEstimate.get",
+    "POST /products/fees/v0/items/{Asin}/feesEstimate": "item(_:).feesEstimate",
+    "POST /products/fees/v0/listings/{SellerSKU}/feesEstimate": "listing(_:).feesEstimate"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ProductFees.FeesEstimateByIdRequest.IdType": {
+      "ASIN": "asin",
+      "SellerSKU": "sellerSku"
+    },
+    "Amazon.SellingPartner.ProductFees.FeesEstimateIdentifier.IdType": {
+      "ASIN": "asin",
+      "SellerSKU": "sellerSku"
+    },
+    "Amazon.SellingPartner.ProductFees.FeesEstimateIdentifier.OptionalFulfillmentProgram": {
+      "FBA_CORE": "fbaCore",
+      "FBA_EFN": "fbaEfn",
+      "FBA_SNL": "fbaSnl"
+    },
+    "Amazon.SellingPartner.ProductFees.FeesEstimateRequest.OptionalFulfillmentProgram": {
+      "FBA_CORE": "fbaCore",
+      "FBA_EFN": "fbaEfn",
+      "FBA_SNL": "fbaSnl"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ProductFees.API.FeesEstimate.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductFees.API.FeesEstimate.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductFees.API.Items.Reply.FeesEstimateHeaders",
+    "Amazon.SellingPartner.ProductFees.API.Items.Reply.FeesEstimateHeaders.Values",
+    "Amazon.SellingPartner.ProductFees.API.Items.Request.FeesEstimate",
+    "Amazon.SellingPartner.ProductFees.API.Listings.Reply.FeesEstimateHeaders",
+    "Amazon.SellingPartner.ProductFees.API.Listings.Reply.FeesEstimateHeaders.Values",
+    "Amazon.SellingPartner.ProductFees.API.Listings.Request.FeesEstimate",
+    "Amazon.SellingPartner.ProductFees.FeesEstimateByIdRequest.IdType",
+    "Amazon.SellingPartner.ProductFees.FeesEstimateIdentifier.IdType",
+    "Amazon.SellingPartner.ProductFees.FeesEstimateIdentifier.OptionalFulfillmentProgram",
+    "Amazon.SellingPartner.ProductFees.FeesEstimateRequest.OptionalFulfillmentProgram"
+  ],
+  "operations": {
+    "POST /products/fees/v0/feesEstimate": "feesEstimate.get(_:)",
+    "POST /products/fees/v0/items/{Asin}/feesEstimate": "items.feesEstimate(asin:_:)",
+    "POST /products/fees/v0/listings/{SellerSKU}/feesEstimate": "listings.feesEstimate(sellerSku:_:)"
+  },
+  "types": {
+    "Error": "Error",
+    "FeeDetail": "FeeDetail",
+    "FeesEstimate": "FeesEstimate",
+    "FeesEstimateByIdRequest": "FeesEstimateByIdRequest",
+    "FeesEstimateError": "FeesEstimateError",
+    "FeesEstimateIdentifier": "FeesEstimateIdentifier",
+    "FeesEstimateRequest": "FeesEstimateRequest",
+    "FeesEstimateResult": "FeesEstimateResult",
+    "GetMyFeesEstimateResponse": "GetMyFeesEstimateResponse",
+    "GetMyFeesEstimateResult": "GetMyFeesEstimateResult",
+    "IncludedFeeDetail": "IncludedFeeDetail",
+    "MoneyType": "MoneyType",
+    "Points": "Points",
+    "PriceToEstimateFees": "PriceToEstimateFees"
+  }
+}

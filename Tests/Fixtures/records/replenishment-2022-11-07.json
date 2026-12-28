@@ -1,0 +1,189 @@
+{
+  "calls": {
+    "POST /replenishment/2022-11-07/offers/metrics/search": "offers.metrics.search.callAsFunction",
+    "POST /replenishment/2022-11-07/offers/search": "offers.search.callAsFunction",
+    "POST /replenishment/2022-11-07/sellingPartners/metrics/search": "sellingPartners.metrics.search.callAsFunction"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction.AggregationFrequency": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week",
+      "YEAR": "year"
+    },
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction.Metrics": {
+      "ACTIVE_SUBSCRIPTIONS": "activeSubscriptions",
+      "COUPONS_REVENUE_PENETRATION": "couponsRevenuePenetration",
+      "LOST_REVENUE_DUE_TO_OOS": "lostRevenueDueToOos",
+      "NOT_DELIVERED_DUE_TO_OOS": "notDeliveredDueToOos",
+      "REVENUE_BY_DELIVERIES": "revenueByDeliveries",
+      "REVENUE_PENETRATION": "revenuePenetration",
+      "REVENUE_PENETRATION_BY_SELLER_FUNDING": "revenuePenetrationBySellerFunding",
+      "SHARE_OF_COUPON_SUBSCRIPTIONS": "shareOfCouponSubscriptions",
+      "SHIPPED_SUBSCRIPTION_UNITS": "shippedSubscriptionUnits",
+      "SIGNUP_CONVERSION_BY_SELLER_FUNDING": "signupConversionBySellerFunding",
+      "SUBSCRIBER_LIFETIME_VALUE_BY_CUSTOMER_SEGMENT": "subscriberLifetimeValueByCustomerSegment",
+      "SUBSCRIBER_NON_SUBSCRIBER_AVERAGE_REORDERS": "subscriberNonSubscriberAverageReorders",
+      "SUBSCRIBER_NON_SUBSCRIBER_AVERAGE_REVENUE": "subscriberNonSubscriberAverageRevenue",
+      "SUBSCRIBER_RETENTION": "subscriberRetention",
+      "TOTAL_SUBSCRIPTIONS_REVENUE": "totalSubscriptionsRevenue"
+    },
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction.TimePeriodType": {
+      "FORECAST": "forecast",
+      "PERFORMANCE": "performance"
+    },
+    "Amazon.SellingPartner.Replenishment.DeliveriesCondition.Condition": {
+      "NEXT_30_DAYS_DELIVERIES_AT_LOW_INVENTORY_RISK": "next30DaysDeliveriesAtLowInventoryRisk",
+      "NEXT_30_DAYS_DELIVERIES_AT_LOW_INVENTORY_RISK_ONLY": "next30DaysDeliveriesAtLowInventoryRiskOnly",
+      "NEXT_30_DAYS_DELIVERIES_PAUSED_NON_BUYABLE": "next30DaysDeliveriesPausedNonBuyable",
+      "NEXT_30_DAYS_DELIVERIES_PAUSED_PRICING": "next30DaysDeliveriesPausedPricing",
+      "NO_ISSUES_FOR_NEXT_30_DAYS_DELIVERIES": "noIssuesForNext30DaysDeliveries"
+    },
+    "Amazon.SellingPartner.Replenishment.GetSellingPartnerMetricsRequestFilters.FulfillmentChannelTypes": {
+      "AMAZON": "amazon",
+      "MERCHANT": "merchant"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestFilters.AggregationFrequency": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week",
+      "YEAR": "year"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestFilters.FulfillmentChannelTypes": {
+      "AMAZON": "amazon",
+      "MERCHANT": "merchant"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestFilters.TimePeriodType": {
+      "FORECAST": "forecast",
+      "PERFORMANCE": "performance"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestSort.Key": {
+      "ACTIVE_SUBSCRIPTIONS": "activeSubscriptions",
+      "NEXT_30DAYS_SHIPPED_SUBSCRIPTION_UNITS": "next30DaysShippedSubscriptionUnits",
+      "NEXT_30DAYS_TOTAL_SUBSCRIPTIONS_REVENUE": "next30DaysTotalSubscriptionsRevenue",
+      "NEXT_60DAYS_SHIPPED_SUBSCRIPTION_UNITS": "next60DaysShippedSubscriptionUnits",
+      "NEXT_60DAYS_TOTAL_SUBSCRIPTIONS_REVENUE": "next60DaysTotalSubscriptionsRevenue",
+      "NEXT_90DAYS_SHIPPED_SUBSCRIPTION_UNITS": "next90DaysShippedSubscriptionUnits",
+      "NEXT_90DAYS_TOTAL_SUBSCRIPTIONS_REVENUE": "next90DaysTotalSubscriptionsRevenue",
+      "SHIPPED_SUBSCRIPTION_UNITS": "shippedSubscriptionUnits",
+      "TOTAL_SUBSCRIPTIONS_REVENUE": "totalSubscriptionsRevenue"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestSort.Order": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsResponseOffer.FulfillmentChannelType": {
+      "AMAZON": "amazon",
+      "MERCHANT": "merchant"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestFilters.DeliveriesConditions": {
+      "NEXT_30_DAYS_DELIVERIES_AT_LOW_INVENTORY_RISK": "next30DaysDeliveriesAtLowInventoryRisk",
+      "NEXT_30_DAYS_DELIVERIES_AT_LOW_INVENTORY_RISK_ONLY": "next30DaysDeliveriesAtLowInventoryRiskOnly",
+      "NEXT_30_DAYS_DELIVERIES_PAUSED_NON_BUYABLE": "next30DaysDeliveriesPausedNonBuyable",
+      "NEXT_30_DAYS_DELIVERIES_PAUSED_PRICING": "next30DaysDeliveriesPausedPricing",
+      "NO_ISSUES_FOR_NEXT_30_DAYS_DELIVERIES": "noIssuesForNext30DaysDeliveries"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestFilters.Eligibilities": {
+      "ELIGIBLE": "eligible",
+      "INELIGIBLE": "ineligible",
+      "REPLENISHMENT_ONLY_ORDERING": "replenishmentOnlyOrdering",
+      "SUSPENDED": "suspended"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestSort.Key": {
+      "AMAZON_FUNDED_BASE_DISCOUNT_PERCENTAGE": "amazonFundedBaseDiscountPercentage",
+      "AMAZON_FUNDED_TIERED_DISCOUNT_PERCENTAGE": "amazonFundedTieredDiscountPercentage",
+      "ASIN": "asin",
+      "FULFILLMENT_NETWORK_ID_TYPE": "fulfillmentNetworkIdType",
+      "INVENTORY": "inventory",
+      "PRICE": "price",
+      "SELLING_PARTNER_FUNDED_BASE_DISCOUNT_PERCENTAGE": "sellingPartnerFundedBaseDiscountPercentage",
+      "SELLING_PARTNER_FUNDED_TIERED_DISCOUNT_PERCENTAGE": "sellingPartnerFundedTieredDiscountPercentage",
+      "SUBSCRIPTION_COUNT": "subscriptionCount"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestSort.Order": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.Replenishment.ListOffersResponseOffer.Eligibility": {
+      "ELIGIBLE": "eligible",
+      "INELIGIBLE": "ineligible",
+      "REPLENISHMENT_ONLY_ORDERING": "replenishmentOnlyOrdering",
+      "SUSPENDED": "suspended"
+    },
+    "Amazon.SellingPartner.Replenishment.OfferProgramConfiguration.EnrollmentMethod": {
+      "AUTOMATIC": "automatic",
+      "MANUAL": "manual"
+    },
+    "Amazon.SellingPartner.Replenishment.OfferProgramConfigurationPreferences.AutoEnrollment": {
+      "OPTED_IN": "optedIn",
+      "OPTED_OUT": "optedOut"
+    },
+    "Amazon.SellingPartner.Replenishment.Preference.AutoEnrollment": {
+      "OPTED_IN": "optedIn",
+      "OPTED_OUT": "optedOut"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Replenishment.API.Offers.Metrics.Search.Reply.CallAsFunctionHeaders",
+    "Amazon.SellingPartner.Replenishment.API.Offers.Metrics.Search.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.SellingPartner.Replenishment.API.Offers.Metrics.Search.RequestValues.CallAsFunction",
+    "Amazon.SellingPartner.Replenishment.API.Offers.Search.Reply.CallAsFunctionHeaders",
+    "Amazon.SellingPartner.Replenishment.API.Offers.Search.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.SellingPartner.Replenishment.API.Offers.Search.RequestValues.CallAsFunction",
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.Reply.CallAsFunctionHeaders",
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction",
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction.AggregationFrequency",
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction.Metrics",
+    "Amazon.SellingPartner.Replenishment.API.SellingPartners.Metrics.Search.RequestValues.CallAsFunction.TimePeriodType",
+    "Amazon.SellingPartner.Replenishment.DeliveriesCondition.Condition",
+    "Amazon.SellingPartner.Replenishment.GetSellingPartnerMetricsRequestFilters.FulfillmentChannelTypes",
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestFilters.AggregationFrequency",
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestFilters.FulfillmentChannelTypes",
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestFilters.TimePeriodType",
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestSort.Key",
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsRequestSort.Order",
+    "Amazon.SellingPartner.Replenishment.ListOfferMetricsResponseOffer.FulfillmentChannelType",
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestFilters.DeliveriesConditions",
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestFilters.Eligibilities",
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestSort.Key",
+    "Amazon.SellingPartner.Replenishment.ListOffersRequestSort.Order",
+    "Amazon.SellingPartner.Replenishment.ListOffersResponseOffer.Eligibility",
+    "Amazon.SellingPartner.Replenishment.OfferProgramConfiguration.EnrollmentMethod",
+    "Amazon.SellingPartner.Replenishment.OfferProgramConfigurationPreferences.AutoEnrollment",
+    "Amazon.SellingPartner.Replenishment.Preference.AutoEnrollment"
+  ],
+  "operations": {
+    "POST /replenishment/2022-11-07/offers/metrics/search": "offers.metrics.search.callAsFunction(_:)",
+    "POST /replenishment/2022-11-07/offers/search": "offers.search.callAsFunction(_:)",
+    "POST /replenishment/2022-11-07/sellingPartners/metrics/search": "sellingPartners.metrics.search.callAsFunction(_:)"
+  },
+  "types": {
+    "DeliveriesCondition": "DeliveriesCondition",
+    "DiscountFunding": "DiscountFunding",
+    "ForecastDeliveries": "ForecastDeliveries",
+    "GetSellingPartnerMetricsRequestFilters": "GetSellingPartnerMetricsRequestFilters",
+    "GetSellingPartnerMetricsResponse": "GetSellingPartnerMetricsResponse",
+    "GetSellingPartnerMetricsResponseMetric": "GetSellingPartnerMetricsResponseMetric",
+    "ListOfferMetricsRequestFilters": "ListOfferMetricsRequestFilters",
+    "ListOfferMetricsRequestPagination": "ListOfferMetricsRequestPagination",
+    "ListOfferMetricsRequestSort": "ListOfferMetricsRequestSort",
+    "ListOfferMetricsResponse": "ListOfferMetricsResponse",
+    "ListOfferMetricsResponseOffer": "ListOfferMetricsResponseOffer",
+    "ListOffersRequestFilters": "ListOffersRequestFilters",
+    "ListOffersRequestPagination": "ListOffersRequestPagination",
+    "ListOffersRequestSort": "ListOffersRequestSort",
+    "ListOffersResponse": "ListOffersResponse",
+    "ListOffersResponseOffer": "ListOffersResponseOffer",
+    "OfferProgramConfiguration": "OfferProgramConfiguration",
+    "OfferProgramConfigurationPreferences": "OfferProgramConfigurationPreferences",
+    "OfferProgramConfigurationPromotions": "OfferProgramConfigurationPromotions",
+    "OfferProgramConfigurationPromotionsDiscountFunding": "OfferProgramConfigurationPromotionsDiscountFunding",
+    "PaginationResponse": "PaginationResponse",
+    "Preference": "Preference",
+    "Promotion": "Promotion",
+    "TimeInterval": "TimeInterval"
+  }
+}

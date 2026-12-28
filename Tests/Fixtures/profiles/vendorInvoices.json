@@ -1,0 +1,31 @@
+{
+  "namespace": "Amazon.SellingPartner.VendorInvoices",
+  "module": "Amazon Selling Partner Vendor Invoices",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Vendor Invoices Types",
+  "root": "/vendor/payments/v1",
+  "operations": {
+    "POST /vendor/payments/v1/invoices": "submit"
+  },
+  "corrections": {
+    "paths": {
+      "/vendor/payments/v1/invoices": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "integers": [
+    "/definitions/PaymentTerms/properties/discountDueDays",
+    "/definitions/PaymentTerms/properties/netDueDays"
+  ]
+}

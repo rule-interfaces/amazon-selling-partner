@@ -1,0 +1,98 @@
+{
+  "calls": {
+    "GET /definitions/2020-09-01/productTypes": "productTypes.list",
+    "GET /definitions/2020-09-01/productTypes/{productType}": "productType(_:).get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.Locale": {
+      "DEFAULT": "default",
+      "ar": "ar",
+      "ar_AE": "arAe",
+      "de": "de",
+      "de_DE": "deDe",
+      "en": "en",
+      "en_AE": "enAe",
+      "en_AU": "enAu",
+      "en_CA": "enCa",
+      "en_GB": "enGb",
+      "en_IN": "enIn",
+      "en_SG": "enSg",
+      "en_US": "enUs",
+      "es": "es",
+      "es_ES": "esEs",
+      "es_MX": "esMx",
+      "es_US": "esUs",
+      "fr": "fr",
+      "fr_CA": "frCa",
+      "fr_FR": "frFr",
+      "it": "it",
+      "it_IT": "itIt",
+      "ja": "ja",
+      "ja_JP": "jaJp",
+      "nl": "nl",
+      "nl_NL": "nlNl",
+      "pl": "pl",
+      "pl_PL": "plPl",
+      "pt": "pt",
+      "pt_BR": "ptBr",
+      "pt_PT": "ptPt",
+      "sv": "sv",
+      "sv_SE": "svSe",
+      "tr": "tr",
+      "tr_TR": "trTr",
+      "zh": "zh",
+      "zh_CN": "zhCn",
+      "zh_TW": "zhTw"
+    },
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.ParentageLevel": {
+      "CHILD": "child",
+      "NONE": "none",
+      "PARENT": "parent"
+    },
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.Requirements": {
+      "LISTING": "listing",
+      "LISTING_OFFER_ONLY": "listingOfferOnly",
+      "LISTING_PRODUCT_ONLY": "listingProductOnly"
+    },
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.RequirementsEnforced": {
+      "ENFORCED": "enforced",
+      "NOT_ENFORCED": "notEnforced"
+    },
+    "Amazon.SellingPartner.ProductTypeDefinitions.ProductTypeDefinition.Requirements": {
+      "LISTING": "listing",
+      "LISTING_OFFER_ONLY": "listingOfferOnly",
+      "LISTING_PRODUCT_ONLY": "listingProductOnly"
+    },
+    "Amazon.SellingPartner.ProductTypeDefinitions.ProductTypeDefinition.RequirementsEnforced": {
+      "ENFORCED": "enforced",
+      "NOT_ENFORCED": "notEnforced"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Reply.ListHeaders",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.Locale",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.ParentageLevel",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.Requirements",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.GetQuery.RequirementsEnforced",
+    "Amazon.SellingPartner.ProductTypeDefinitions.API.ProductTypes.Request.ListQuery",
+    "Amazon.SellingPartner.ProductTypeDefinitions.ProductTypeDefinition.Requirements",
+    "Amazon.SellingPartner.ProductTypeDefinitions.ProductTypeDefinition.RequirementsEnforced",
+    "Amazon.SellingPartner.ProductTypeDefinitions.SchemaLink.Link"
+  ],
+  "operations": {
+    "GET /definitions/2020-09-01/productTypes": "productTypes.list(_:)",
+    "GET /definitions/2020-09-01/productTypes/{productType}": "productTypes.get(productType:_:)"
+  },
+  "types": {
+    "ProductType": "ProductType",
+    "ProductTypeDefinition": "ProductTypeDefinition",
+    "ProductTypeList": "ProductTypeList",
+    "ProductTypeVersion": "ProductTypeVersion",
+    "PropertyGroup": "PropertyGroup",
+    "SchemaLink": "SchemaLink"
+  }
+}

@@ -1,0 +1,21 @@
+public import Coder
+import Coder_Macros
+public import IETF_RFC_3339
+public import JSON
+import JSON_IETF_RFC_3339
+public import JSON_Macros
+
+extension Amazon.SellingPartner.FulfillmentOutbound {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct OfferOption: Hashable, Sendable, JSON.Coded {
+        @Named("expiryTime")
+        public var expiryTime: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>?
+        @Named("fulfillmentConfiguration")
+        public var fulfillmentConfiguration: Amazon.SellingPartner.FulfillmentOutbound.OfferOptionFulfillmentConfiguration?
+
+        public init(expiryTime: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil, fulfillmentConfiguration: Amazon.SellingPartner.FulfillmentOutbound.OfferOptionFulfillmentConfiguration? = nil) {
+            self.expiryTime = expiryTime
+            self.fulfillmentConfiguration = fulfillmentConfiguration
+        }
+    }
+}

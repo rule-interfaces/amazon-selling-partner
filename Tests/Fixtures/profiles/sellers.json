@@ -1,0 +1,51 @@
+{
+  "namespace": "Amazon.SellingPartner.Sellers",
+  "module": "Amazon Selling Partner Sellers",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Sellers Types",
+  "root": "/sellers/v1",
+  "operations": {
+    "GET /sellers/v1/marketplaceParticipations": "list",
+    "GET /sellers/v1/account": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/sellers/v1/marketplaceParticipations": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/sellers/v1/account": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "Marketplace": {
+        "required": [
+          "id",
+          "name",
+          "countryCode",
+          "domainName"
+        ]
+      }
+    }
+  }
+}

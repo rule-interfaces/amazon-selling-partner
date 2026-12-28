@@ -1,0 +1,60 @@
+{
+  "calls": {
+    "GET /fba/outbound/brazil/v0/shipments/{shipmentId}": "shipment(_:).get",
+    "GET /fba/outbound/brazil/v0/shipments/{shipmentId}/invoice/status": "shipment(_:).invoice.status.get",
+    "POST /fba/outbound/brazil/v0/shipments/{shipmentId}/invoice": "shipment(_:).invoice.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ShipmentInvoicing.Address.AddressType": {
+      "Commercial": "commercial",
+      "Residential": "residential"
+    },
+    "Amazon.SellingPartner.ShipmentInvoicing.PaymentInformation.PaymentMethod": {
+      "BankSlip": "bankSlip",
+      "CreditCard": "creditCard",
+      "DebitCard": "debitCard",
+      "GiftCard": "giftCard",
+      "Other": "other",
+      "Pix": "pix"
+    },
+    "Amazon.SellingPartner.ShipmentInvoicing.ShipmentInvoiceStatusInfo.InvoiceStatus": {
+      "Accepted": "accepted",
+      "Errored": "errored",
+      "NotFound": "notFound",
+      "Processing": "processing"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Request.Submit",
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Status.Reply.GetHeaders",
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Status.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Reply.GetHeaders",
+    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ShipmentInvoicing.Address.AddressType",
+    "Amazon.SellingPartner.ShipmentInvoicing.PaymentInformation.PaymentMethod",
+    "Amazon.SellingPartner.ShipmentInvoicing.ShipmentInvoiceStatusInfo.InvoiceStatus"
+  ],
+  "operations": {
+    "GET /fba/outbound/brazil/v0/shipments/{shipmentId}": "shipments.get(shipmentId:)",
+    "GET /fba/outbound/brazil/v0/shipments/{shipmentId}/invoice/status": "shipments.invoice.status.get(shipmentId:)",
+    "POST /fba/outbound/brazil/v0/shipments/{shipmentId}/invoice": "shipments.invoice.submit(shipmentId:_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "BuyerTaxInfo": "BuyerTaxInfo",
+    "Error": "Error",
+    "GetInvoiceStatusResponse": "GetInvoiceStatusResponse",
+    "GetShipmentDetailsResponse": "GetShipmentDetailsResponse",
+    "MarketplaceTaxInfo": "MarketplaceTaxInfo",
+    "Money": "Money",
+    "PaymentInformation": "PaymentInformation",
+    "ShipmentDetail": "ShipmentDetail",
+    "ShipmentInvoiceStatusInfo": "ShipmentInvoiceStatusInfo",
+    "ShipmentInvoiceStatusResponse": "ShipmentInvoiceStatusResponse",
+    "ShipmentItem": "ShipmentItem",
+    "SubmitInvoiceResponse": "SubmitInvoiceResponse",
+    "TaxClassification": "TaxClassification"
+  }
+}

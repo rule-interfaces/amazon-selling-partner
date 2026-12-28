@@ -1,0 +1,201 @@
+{
+  "calls": {
+    "DELETE /listings/2021-08-01/items/{sellerId}/{sku}": "item(_:_:).delete",
+    "GET /listings/2021-08-01/items/{sellerId}": "seller(_:).list",
+    "GET /listings/2021-08-01/items/{sellerId}/{sku}": "item(_:_:).get",
+    "PATCH /listings/2021-08-01/items/{sellerId}/{sku}": "item(_:_:).update",
+    "PUT /listings/2021-08-01/items/{sellerId}/{sku}": "item(_:_:).replace"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.GetQuery.IncludedData": {
+      "attributes": "attributes",
+      "fulfillmentAvailability": "fulfillmentAvailability",
+      "issues": "issues",
+      "offers": "offers",
+      "procurement": "procurement",
+      "productTypes": "productTypes",
+      "relationships": "relationships",
+      "summaries": "summaries"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IdentifiersType": {
+      "ASIN": "asin",
+      "EAN": "ean",
+      "FNSKU": "fnsku",
+      "GTIN": "gtin",
+      "ISBN": "isbn",
+      "JAN": "jan",
+      "MINSAN": "minsan",
+      "SKU": "sku",
+      "UPC": "upc"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IncludedData": {
+      "attributes": "attributes",
+      "fulfillmentAvailability": "fulfillmentAvailability",
+      "issues": "issues",
+      "offers": "offers",
+      "procurement": "procurement",
+      "productTypes": "productTypes",
+      "relationships": "relationships",
+      "summaries": "summaries"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortBy": {
+      "createdDate": "createdDate",
+      "lastUpdatedDate": "lastUpdatedDate",
+      "sku": "sku"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithIssueSeverity": {
+      "ERROR": "error",
+      "WARNING": "warning"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithStatus": {
+      "BUYABLE": "buyable",
+      "DISCOVERABLE": "discoverable"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithoutStatus": {
+      "BUYABLE": "buyable",
+      "DISCOVERABLE": "discoverable"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Replace.Requirements": {
+      "LISTING": "listing",
+      "LISTING_OFFER_ONLY": "listingOfferOnly",
+      "LISTING_PRODUCT_ONLY": "listingProductOnly"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ReplaceQuery.IncludedData": {
+      "identifiers": "identifiers",
+      "issues": "issues"
+    },
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.UpdateQuery.IncludedData": {
+      "identifiers": "identifiers",
+      "issues": "issues"
+    },
+    "Amazon.SellingPartner.ListingsItems.Issue.Severity": {
+      "ERROR": "error",
+      "INFO": "info",
+      "WARNING": "warning"
+    },
+    "Amazon.SellingPartner.ListingsItems.IssueExemption.Status": {
+      "EXEMPT": "exempt",
+      "EXEMPT_UNTIL_EXPIRY_DATE": "exemptUntilExpiryDate",
+      "NOT_EXEMPT": "notExempt"
+    },
+    "Amazon.SellingPartner.ListingsItems.ItemOfferByMarketplace.OfferType": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.ListingsItems.ItemRelationship.TypeValue": {
+      "PACKAGE_HIERARCHY": "packageHierarchy",
+      "VARIATION": "variation"
+    },
+    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.ConditionType": {
+      "club_club": "clubClub",
+      "collectible_acceptable": "collectibleAcceptable",
+      "collectible_good": "collectibleGood",
+      "collectible_like_new": "collectibleLikeNew",
+      "collectible_very_good": "collectibleVeryGood",
+      "new_new": "newNew",
+      "new_oem": "newOem",
+      "new_open_box": "newOpenBox",
+      "refurbished_refurbished": "refurbishedRefurbished",
+      "used_acceptable": "usedAcceptable",
+      "used_good": "usedGood",
+      "used_like_new": "usedLikeNew",
+      "used_very_good": "usedVeryGood"
+    },
+    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.Status": {
+      "BUYABLE": "buyable",
+      "DISCOVERABLE": "discoverable"
+    },
+    "Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse.Status": {
+      "ACCEPTED": "accepted",
+      "INVALID": "invalid",
+      "VALID": "valid"
+    },
+    "Amazon.SellingPartner.ListingsItems.PatchOperation.Op": {
+      "add": "add",
+      "delete": "delete",
+      "merge": "merge",
+      "replace": "replace"
+    },
+    "Amazon.SellingPartner.ListingsItems.QuantityDiscountPlan.DiscountType": {
+      "FIXED": "fixed",
+      "PERCENT": "percent"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.DeleteHeaders",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.DeleteHeaders.Values",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.GetHeaders",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ListHeaders",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ReplaceHeaders",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ReplaceHeaders.Values",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.UpdateHeaders",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.UpdateHeaders.Values",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.DeleteQuery",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.GetQuery",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.GetQuery.IncludedData",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IdentifiersType",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IncludedData",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortBy",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithIssueSeverity",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithStatus",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithoutStatus",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Replace",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Replace.Requirements",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ReplaceQuery",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ReplaceQuery.IncludedData",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Update",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.UpdateQuery",
+    "Amazon.SellingPartner.ListingsItems.API.Items.Request.UpdateQuery.IncludedData",
+    "Amazon.SellingPartner.ListingsItems.Issue.Severity",
+    "Amazon.SellingPartner.ListingsItems.IssueExemption.Status",
+    "Amazon.SellingPartner.ListingsItems.ItemOfferByMarketplace.OfferType",
+    "Amazon.SellingPartner.ListingsItems.ItemRelationship.TypeValue",
+    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.ConditionType",
+    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.Status",
+    "Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse.Status",
+    "Amazon.SellingPartner.ListingsItems.PatchOperation.Op",
+    "Amazon.SellingPartner.ListingsItems.QuantityDiscountPlan.DiscountType"
+  ],
+  "operations": {
+    "DELETE /listings/2021-08-01/items/{sellerId}/{sku}": "items.delete(sellerId:sku:_:)",
+    "GET /listings/2021-08-01/items/{sellerId}": "items.list(sellerId:_:)",
+    "GET /listings/2021-08-01/items/{sellerId}/{sku}": "items.get(sellerId:sku:_:)",
+    "PATCH /listings/2021-08-01/items/{sellerId}/{sku}": "items.update(sellerId:sku:_:_:)",
+    "PUT /listings/2021-08-01/items/{sellerId}/{sku}": "items.replace(sellerId:sku:_:_:)"
+  },
+  "types": {
+    "Audience": "Audience",
+    "FulfillmentAvailability": "FulfillmentAvailability",
+    "Issue": "Issue",
+    "IssueEnforcementAction": "IssueEnforcementAction",
+    "IssueEnforcements": "IssueEnforcements",
+    "IssueExemption": "IssueExemption",
+    "Item": "Item",
+    "ItemIdentifiersByMarketplace": "ItemIdentifiersByMarketplace",
+    "ItemImage": "ItemImage",
+    "ItemOfferByMarketplace": "ItemOfferByMarketplace",
+    "ItemProcurement": "ItemProcurement",
+    "ItemProductTypeByMarketplace": "ItemProductTypeByMarketplace",
+    "ItemRelationship": "ItemRelationship",
+    "ItemRelationshipsByMarketplace": "ItemRelationshipsByMarketplace",
+    "ItemSearchResults": "ItemSearchResults",
+    "ItemSummaryByMarketplace": "ItemSummaryByMarketplace",
+    "ItemVariationTheme": "ItemVariationTheme",
+    "ListingsItemSubmissionResponse": "ListingsItemSubmissionResponse",
+    "Money": "Money",
+    "Pagination": "Pagination",
+    "PatchOperation": "PatchOperation",
+    "Points": "Points",
+    "QuantityDiscountLevel": "QuantityDiscountLevel",
+    "QuantityDiscountPlan": "QuantityDiscountPlan",
+    "ReplenishmentDiscount": "ReplenishmentDiscount"
+  }
+}

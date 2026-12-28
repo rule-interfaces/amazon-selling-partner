@@ -1,0 +1,74 @@
+{
+  "calls": {
+    "GET /fba/inbound/v1/eligibility/itemPreview": "eligibility.itemPreview.get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery.Program": {
+      "COMMINGLING": "commingling",
+      "INBOUND": "inbound"
+    },
+    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.IneligibilityReasonList": {
+      "FBA_INB_0004": "fbaInb0004",
+      "FBA_INB_0006": "fbaInb0006",
+      "FBA_INB_0007": "fbaInb0007",
+      "FBA_INB_0008": "fbaInb0008",
+      "FBA_INB_0009": "fbaInb0009",
+      "FBA_INB_0010": "fbaInb0010",
+      "FBA_INB_0011": "fbaInb0011",
+      "FBA_INB_0012": "fbaInb0012",
+      "FBA_INB_0013": "fbaInb0013",
+      "FBA_INB_0014": "fbaInb0014",
+      "FBA_INB_0015": "fbaInb0015",
+      "FBA_INB_0016": "fbaInb0016",
+      "FBA_INB_0017": "fbaInb0017",
+      "FBA_INB_0018": "fbaInb0018",
+      "FBA_INB_0019": "fbaInb0019",
+      "FBA_INB_0034": "fbaInb0034",
+      "FBA_INB_0035": "fbaInb0035",
+      "FBA_INB_0036": "fbaInb0036",
+      "FBA_INB_0037": "fbaInb0037",
+      "FBA_INB_0038": "fbaInb0038",
+      "FBA_INB_0050": "fbaInb0050",
+      "FBA_INB_0051": "fbaInb0051",
+      "FBA_INB_0053": "fbaInb0053",
+      "FBA_INB_0055": "fbaInb0055",
+      "FBA_INB_0056": "fbaInb0056",
+      "FBA_INB_0059": "fbaInb0059",
+      "FBA_INB_0065": "fbaInb0065",
+      "FBA_INB_0066": "fbaInb0066",
+      "FBA_INB_0067": "fbaInb0067",
+      "FBA_INB_0068": "fbaInb0068",
+      "FBA_INB_0095": "fbaInb0095",
+      "FBA_INB_0097": "fbaInb0097",
+      "FBA_INB_0098": "fbaInb0098",
+      "FBA_INB_0099": "fbaInb0099",
+      "FBA_INB_0100": "fbaInb0100",
+      "FBA_INB_0103": "fbaInb0103",
+      "FBA_INB_0104": "fbaInb0104",
+      "FBA_INB_0197": "fbaInb0197",
+      "FBA_INB_0342": "fbaInb0342",
+      "FBA_INB_0465": "fbaInb0465",
+      "UNKNOWN_INB_ERROR_CODE": "unknownInbErrorCode"
+    },
+    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.Program": {
+      "COMMINGLING": "commingling",
+      "INBOUND": "inbound"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Reply.GetHeaders",
+    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery",
+    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery.Program",
+    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.IneligibilityReasonList",
+    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.Program"
+  ],
+  "operations": {
+    "GET /fba/inbound/v1/eligibility/itemPreview": "eligibility.itemPreview.get(_:)"
+  },
+  "types": {
+    "Error": "Error",
+    "GetItemEligibilityPreviewResponse": "GetItemEligibilityPreviewResponse",
+    "ItemEligibilityPreview": "ItemEligibilityPreview"
+  }
+}

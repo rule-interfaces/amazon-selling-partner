@@ -1,0 +1,22 @@
+{
+  "calls": {
+    "POST /vendor/directFulfillment/inventory/v1/warehouses/{warehouseId}/items": "warehouse(_:).submitItems"
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentInventory.API.Warehouses.Reply.SubmitItemsHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentInventory.API.Warehouses.Reply.SubmitItemsHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentInventory.API.Warehouses.Request.SubmitItems"
+  ],
+  "operations": {
+    "POST /vendor/directFulfillment/inventory/v1/warehouses/{warehouseId}/items": "warehouses.submitItems(warehouseId:_:)"
+  },
+  "types": {
+    "Error": "Error",
+    "InventoryUpdate": "InventoryUpdate",
+    "ItemDetails": "ItemDetails",
+    "ItemQuantity": "ItemQuantity",
+    "PartyIdentification": "PartyIdentification",
+    "SubmitInventoryUpdateResponse": "SubmitInventoryUpdateResponse",
+    "TransactionReference": "TransactionReference"
+  }
+}

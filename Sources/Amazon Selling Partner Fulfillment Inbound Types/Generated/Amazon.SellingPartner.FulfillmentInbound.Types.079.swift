@@ -1,0 +1,16 @@
+public import Coder
+public import IETF_RFC_3339
+public import JSON
+import JSON_IETF_RFC_3339
+public import JSON_Macros
+
+extension Amazon.SellingPartner.FulfillmentInbound {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct WindowInput: Hashable, Sendable, JSON.Coded {
+        public var start: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>
+
+        public init(start: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>) {
+            self.start = start
+        }
+    }
+}

@@ -1,0 +1,81 @@
+{
+  "calls": {
+    "GET /vendor/directFulfillment/orders/2021-12-28/purchaseOrders": "purchaseOrders.list",
+    "GET /vendor/directFulfillment/orders/2021-12-28/purchaseOrders/{purchaseOrderNumber}": "purchaseOrder(_:).get",
+    "POST /vendor/directFulfillment/orders/2021-12-28/acknowledgements": "acknowledgements.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Request.ListQuery.Status": {
+      "ACCEPTED": "accepted",
+      "CANCELLED": "cancelled",
+      "NEW": "new",
+      "SHIPPED": "shipped"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.OrderDetails.OrderStatus": {
+      "ACCEPTED": "accepted",
+      "CANCELLED": "cancelled",
+      "NEW": "new",
+      "SHIPPED": "shipped"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.TaxDetails.TypeValue": {
+      "CONSUMPTION": "consumption",
+      "GST": "gst",
+      "MwSt.": "mwSt",
+      "PST": "pst",
+      "TOTAL": "total",
+      "TVA": "tva",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "VAT": "vat"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.Acknowledgements.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.Acknowledgements.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.Acknowledgements.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.PurchaseOrders.Request.ListQuery.Status",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.OrderDetails.OrderStatus",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.TaxDetails.TypeValue",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrders.TaxRegistrationDetails.TaxRegistrationType"
+  ],
+  "operations": {
+    "GET /vendor/directFulfillment/orders/2021-12-28/purchaseOrders": "purchaseOrders.list(_:)",
+    "GET /vendor/directFulfillment/orders/2021-12-28/purchaseOrders/{purchaseOrderNumber}": "purchaseOrders.get(purchaseOrderNumber:)",
+    "POST /vendor/directFulfillment/orders/2021-12-28/acknowledgements": "acknowledgements.submit(_:)"
+  },
+  "types": {
+    "AcknowledgementStatus": "AcknowledgementStatus",
+    "Address": "Address",
+    "GiftDetails": "GiftDetails",
+    "ItemQuantity": "ItemQuantity",
+    "Money": "Money",
+    "Order": "Order",
+    "OrderAcknowledgementItem": "OrderAcknowledgementItem",
+    "OrderDetails": "OrderDetails",
+    "OrderItem": "OrderItem",
+    "OrderItemAcknowledgement": "OrderItemAcknowledgement",
+    "OrderList": "OrderList",
+    "Pagination": "Pagination",
+    "PartyIdentification": "PartyIdentification",
+    "ScheduledDeliveryShipment": "ScheduledDeliveryShipment",
+    "ShipmentDates": "ShipmentDates",
+    "ShipmentDetails": "ShipmentDetails",
+    "TaxDetails": "TaxDetails",
+    "TaxItemDetails": "TaxItemDetails",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TransactionId": "TransactionId",
+    "buyerCustomizedInfoDetail": "BuyerCustomizedInfoDetail"
+  }
+}

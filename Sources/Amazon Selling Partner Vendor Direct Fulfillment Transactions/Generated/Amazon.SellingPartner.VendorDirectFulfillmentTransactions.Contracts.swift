@@ -1,0 +1,7 @@
+public import Amazon_Selling_Partner_Vendor_Direct_Fulfillment_Transactions_Types
+
+public enum AmazonSellingPartnerVendorDirectFulfillmentTransactionsContracts {}
+
+extension Amazon.SellingPartner.VendorDirectFulfillmentTransactions {
+    public typealias API = AmazonSellingPartnerVendorDirectFulfillmentTransactionsContracts.API
+}

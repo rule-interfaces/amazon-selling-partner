@@ -1,0 +1,100 @@
+{
+  "calls": {
+    "DELETE /notifications/v1/destinations/{destinationId}": "destination(_:).delete",
+    "DELETE /notifications/v1/subscriptions/{notificationType}/{subscriptionId}": "subscription(_:_:).delete",
+    "GET /notifications/v1/destinations": "destinations.list",
+    "GET /notifications/v1/destinations/{destinationId}": "destination(_:).get",
+    "GET /notifications/v1/subscriptions": "subscriptions.list",
+    "GET /notifications/v1/subscriptions/{notificationType}": "notificationType(_:).get",
+    "GET /notifications/v1/subscriptions/{notificationType}/{subscriptionId}": "subscription(_:_:).get",
+    "POST /notifications/v1/destinations": "destinations.create",
+    "POST /notifications/v1/subscriptions/{notificationType}": "notificationType(_:).create",
+    "POST /notifications/v1/subscriptions/{notificationType}/testNotification": "notificationType(_:).sendTestNotification"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Notifications.AggregationSettings.AggregationTimePeriod": {
+      "FiveMinutes": "fiveMinutes",
+      "TenMinutes": "tenMinutes"
+    },
+    "Amazon.SellingPartner.Notifications.EventFilter.EventFilterType": {
+      "ANY_OFFER_CHANGED": "anyOfferChanged",
+      "ORDER_CHANGE": "orderChange",
+      "SHIPMENT_TRACKING_MILESTONE_CHANGED": "shipmentTrackingMilestoneChanged"
+    },
+    "Amazon.SellingPartner.Notifications.EventFilter.OrderChangeTypes": {
+      "BuyerRequestedChange": "buyerRequestedChange",
+      "DeliveryTipChange": "deliveryTipChange",
+      "OrderStatusChange": "orderStatusChange",
+      "PreFulfillmentStatusChange": "preFulfillmentStatusChange"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.DeleteHeaders",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.DeleteHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.GetHeaders",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.ListHeaders",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Destinations.Request.Create",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.DeleteHeaders",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.DeleteHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeSubscriptionIdHeaders",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeSubscriptionIdHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.ListHeaders",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.SendTestNotificationHeaders",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.SendTestNotificationHeaders.Values",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.Create",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.GetNotificationTypeQuery",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.ListQuery",
+    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.SendTestNotification",
+    "Amazon.SellingPartner.Notifications.AggregationSettings.AggregationTimePeriod",
+    "Amazon.SellingPartner.Notifications.EventFilter.EventFilterType",
+    "Amazon.SellingPartner.Notifications.EventFilter.OrderChangeTypes",
+    "Amazon.SellingPartner.Notifications.TrackingIdentifier.CarrierTracking"
+  ],
+  "operations": {
+    "DELETE /notifications/v1/destinations/{destinationId}": "destinations.delete(destinationId:)",
+    "DELETE /notifications/v1/subscriptions/{notificationType}/{subscriptionId}": "subscriptions.delete(notificationType:subscriptionId:)",
+    "GET /notifications/v1/destinations": "destinations.list()",
+    "GET /notifications/v1/destinations/{destinationId}": "destinations.get(destinationId:)",
+    "GET /notifications/v1/subscriptions": "subscriptions.list(_:)",
+    "GET /notifications/v1/subscriptions/{notificationType}": "subscriptions.get(notificationType:_:)",
+    "GET /notifications/v1/subscriptions/{notificationType}/{subscriptionId}": "subscriptions.get(notificationType:subscriptionId:)",
+    "POST /notifications/v1/destinations": "destinations.create(_:)",
+    "POST /notifications/v1/subscriptions/{notificationType}": "subscriptions.create(notificationType:_:)",
+    "POST /notifications/v1/subscriptions/{notificationType}/testNotification": "subscriptions.sendTestNotification(notificationType:_:)"
+  },
+  "types": {
+    "AggregationSettings": "AggregationSettings",
+    "CreateDestinationResponse": "CreateDestinationResponse",
+    "CreateSubscriptionResponse": "CreateSubscriptionResponse",
+    "DeleteDestinationResponse": "DeleteDestinationResponse",
+    "DeleteSubscriptionByIdResponse": "DeleteSubscriptionByIdResponse",
+    "Destination": "Destination",
+    "DestinationResource": "DestinationResource",
+    "DestinationResourceSpecification": "DestinationResourceSpecification",
+    "Error": "Error",
+    "EventBridgeResource": "EventBridgeResource",
+    "EventBridgeResourceSpecification": "EventBridgeResourceSpecification",
+    "EventFilter": "EventFilter",
+    "GetDestinationResponse": "GetDestinationResponse",
+    "GetDestinationsResponse": "GetDestinationsResponse",
+    "GetSubscriptionByIdResponse": "GetSubscriptionByIdResponse",
+    "GetSubscriptionResponse": "GetSubscriptionResponse",
+    "GetSubscriptionsPayload": "GetSubscriptionsPayload",
+    "GetSubscriptionsResponse": "GetSubscriptionsResponse",
+    "ProcessingDirective": "ProcessingDirective",
+    "SendTestNotificationResponse": "SendTestNotificationResponse",
+    "SqsResource": "SqsResource",
+    "Subscription": "Subscription",
+    "TestNotification": "TestNotification",
+    "TrackingIdentifier": "TrackingIdentifier"
+  }
+}

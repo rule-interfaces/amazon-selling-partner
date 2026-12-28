@@ -1,0 +1,32 @@
+{
+  "calls": {
+    "GET /solicitations/v1/orders/{amazonOrderId}": "order(_:).get",
+    "POST /solicitations/v1/orders/{amazonOrderId}/solicitations/productReviewAndSellerFeedback": "order(_:).solicitations.productReviewAndSellerFeedback.callAsFunction"
+  },
+  "nested": [
+    "Amazon.SellingPartner.Solicitations.API.Orders.Reply.GetHeaders",
+    "Amazon.SellingPartner.Solicitations.API.Orders.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Solicitations.API.Orders.Request.GetQuery",
+    "Amazon.SellingPartner.Solicitations.API.Orders.Solicitations.ProductReviewAndSellerFeedback.Reply.CallAsFunctionHeaders",
+    "Amazon.SellingPartner.Solicitations.API.Orders.Solicitations.ProductReviewAndSellerFeedback.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.SellingPartner.Solicitations.API.Orders.Solicitations.ProductReviewAndSellerFeedback.RequestValues.CallAsFunctionQuery",
+    "Amazon.SellingPartner.Solicitations.GetSchemaResponse.Links",
+    "Amazon.SellingPartner.Solicitations.GetSolicitationActionResponse.Embedded",
+    "Amazon.SellingPartner.Solicitations.GetSolicitationActionResponse.Links",
+    "Amazon.SellingPartner.Solicitations.GetSolicitationActionsForOrderResponse.Embedded",
+    "Amazon.SellingPartner.Solicitations.GetSolicitationActionsForOrderResponse.Links"
+  ],
+  "operations": {
+    "GET /solicitations/v1/orders/{amazonOrderId}": "orders.get(amazonOrderId:_:)",
+    "POST /solicitations/v1/orders/{amazonOrderId}/solicitations/productReviewAndSellerFeedback": "orders.solicitations.productReviewAndSellerFeedback.callAsFunction(amazonOrderId:_:)"
+  },
+  "types": {
+    "CreateProductReviewAndSellerFeedbackSolicitationResponse": "CreateProductReviewAndSellerFeedbackSolicitationResponse",
+    "Error": "Error",
+    "GetSchemaResponse": "GetSchemaResponse",
+    "GetSolicitationActionResponse": "GetSolicitationActionResponse",
+    "GetSolicitationActionsForOrderResponse": "GetSolicitationActionsForOrderResponse",
+    "LinkObject": "LinkObject",
+    "SolicitationsAction": "SolicitationsAction"
+  }
+}

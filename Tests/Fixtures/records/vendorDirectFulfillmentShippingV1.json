@@ -1,0 +1,133 @@
+{
+  "calls": {
+    "GET /vendor/directFulfillment/shipping/v1/customerInvoices": "customerInvoices.list",
+    "GET /vendor/directFulfillment/shipping/v1/customerInvoices/{purchaseOrderNumber}": "customerInvoice(_:).get",
+    "GET /vendor/directFulfillment/shipping/v1/packingSlips": "packingSlips.list",
+    "GET /vendor/directFulfillment/shipping/v1/packingSlips/{purchaseOrderNumber}": "packingSlip(_:).get",
+    "GET /vendor/directFulfillment/shipping/v1/shippingLabels": "shippingLabels.list",
+    "GET /vendor/directFulfillment/shipping/v1/shippingLabels/{purchaseOrderNumber}": "shippingLabel(_:).get",
+    "POST /vendor/directFulfillment/shipping/v1/shipmentConfirmations": "shipmentConfirmations.submit",
+    "POST /vendor/directFulfillment/shipping/v1/shipmentStatusUpdates": "shipmentStatusUpdates.submit",
+    "POST /vendor/directFulfillment/shipping/v1/shippingLabels": "shippingLabels.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.Container.ContainerType": {
+      "carton": "carton",
+      "pallet": "pallet"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.Dimensions.UnitOfMeasure": {
+      "CM": "cm",
+      "IN": "in"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.ShipmentDetails.ShipmentStatus": {
+      "FLOOR_DENIAL": "floorDenial",
+      "SHIPPED": "shipped"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.ShippingLabel.LabelFormat": {
+      "PNG": "png",
+      "ZPL": "zpl"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.Weight.UnitOfMeasure": {
+      "KG": "kg",
+      "LB": "lb"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.CustomerInvoices.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.PackingSlips.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShipmentConfirmations.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShipmentConfirmations.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShipmentConfirmations.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShipmentStatusUpdates.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShipmentStatusUpdates.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShipmentStatusUpdates.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.ShippingLabels.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.Container.ContainerType",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.Dimensions.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.ShipmentDetails.ShipmentStatus",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.ShippingLabel.LabelFormat",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.StatusUpdateDetails.ShipmentSchedule",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.TaxRegistrationDetails.TaxRegistrationType",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.Weight.UnitOfMeasure"
+  ],
+  "operations": {
+    "GET /vendor/directFulfillment/shipping/v1/customerInvoices": "customerInvoices.list(_:)",
+    "GET /vendor/directFulfillment/shipping/v1/customerInvoices/{purchaseOrderNumber}": "customerInvoices.get(purchaseOrderNumber:)",
+    "GET /vendor/directFulfillment/shipping/v1/packingSlips": "packingSlips.list(_:)",
+    "GET /vendor/directFulfillment/shipping/v1/packingSlips/{purchaseOrderNumber}": "packingSlips.get(purchaseOrderNumber:)",
+    "GET /vendor/directFulfillment/shipping/v1/shippingLabels": "shippingLabels.list(_:)",
+    "GET /vendor/directFulfillment/shipping/v1/shippingLabels/{purchaseOrderNumber}": "shippingLabels.get(purchaseOrderNumber:)",
+    "POST /vendor/directFulfillment/shipping/v1/shipmentConfirmations": "shipmentConfirmations.submit(_:)",
+    "POST /vendor/directFulfillment/shipping/v1/shipmentStatusUpdates": "shipmentStatusUpdates.submit(_:)",
+    "POST /vendor/directFulfillment/shipping/v1/shippingLabels": "shippingLabels.submit(_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "Container": "Container",
+    "CustomerInvoice": "CustomerInvoice",
+    "CustomerInvoiceList": "CustomerInvoiceList",
+    "Dimensions": "Dimensions",
+    "Error": "Error",
+    "GetCustomerInvoiceResponse": "GetCustomerInvoiceResponse",
+    "GetCustomerInvoicesResponse": "GetCustomerInvoicesResponse",
+    "GetPackingSlipListResponse": "GetPackingSlipListResponse",
+    "GetPackingSlipResponse": "GetPackingSlipResponse",
+    "GetShippingLabelListResponse": "GetShippingLabelListResponse",
+    "GetShippingLabelResponse": "GetShippingLabelResponse",
+    "Item": "Item",
+    "ItemQuantity": "ItemQuantity",
+    "LabelData": "LabelData",
+    "PackedItem": "PackedItem",
+    "PackingSlip": "PackingSlip",
+    "PackingSlipList": "PackingSlipList",
+    "Pagination": "Pagination",
+    "PartyIdentification": "PartyIdentification",
+    "ShipmentConfirmation": "ShipmentConfirmation",
+    "ShipmentDetails": "ShipmentDetails",
+    "ShipmentStatusUpdate": "ShipmentStatusUpdate",
+    "ShippingLabel": "ShippingLabel",
+    "ShippingLabelList": "ShippingLabelList",
+    "ShippingLabelRequest": "ShippingLabelRequest",
+    "StatusUpdateDetails": "StatusUpdateDetails",
+    "SubmitShipmentConfirmationsResponse": "SubmitShipmentConfirmationsResponse",
+    "SubmitShipmentStatusUpdatesResponse": "SubmitShipmentStatusUpdatesResponse",
+    "SubmitShippingLabelsResponse": "SubmitShippingLabelsResponse",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TransactionReference": "TransactionReference",
+    "Weight": "Weight"
+  }
+}

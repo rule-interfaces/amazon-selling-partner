@@ -1,0 +1,17 @@
+public import JSON
+public import JSON_Macros
+
+extension Amazon.SellingPartner.Services {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct CreateReservationRecord: Hashable, Sendable, JSON.Coded {
+        public var reservation: Amazon.SellingPartner.Services.Reservation?
+        public var warnings: [Amazon.SellingPartner.Services.Warning]?
+        public var errors: [Amazon.SellingPartner.Services.Error]?
+
+        public init(reservation: Amazon.SellingPartner.Services.Reservation? = nil, warnings: [Amazon.SellingPartner.Services.Warning]? = nil, errors: [Amazon.SellingPartner.Services.Error]? = nil) {
+            self.reservation = reservation
+            self.warnings = warnings
+            self.errors = errors
+        }
+    }
+}

@@ -1,0 +1,234 @@
+{
+  "namespace": "Amazon.SellingPartner.FulfillmentOutboundV2020",
+  "module": "Amazon Selling Partner Fulfillment Outbound V2020",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Fulfillment Outbound V2020 Types",
+  "root": "/fba/outbound/2020-07-01",
+  "steps": {
+    "/fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}": "fulfillmentOrder",
+    "/fba/outbound/2020-07-01/features/inventory/{featureName}": "feature",
+    "/fba/outbound/2020-07-01/features/inventory/{featureName}/{sellerSku}": "item"
+  },
+  "operations": {
+    "POST /fba/outbound/2020-07-01/fulfillmentOrders/preview": "get",
+    "POST /fba/outbound/2020-07-01/deliveryOffers": "get",
+    "GET /fba/outbound/2020-07-01/fulfillmentOrders": "list",
+    "POST /fba/outbound/2020-07-01/fulfillmentOrders": "create",
+    "GET /fba/outbound/2020-07-01/tracking": "get",
+    "GET /fba/outbound/2020-07-01/returnReasonCodes": "list",
+    "PUT /fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}/return": "callAsFunction",
+    "GET /fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}": "get",
+    "PUT /fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}": "update",
+    "PUT /fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}/cancel": "callAsFunction",
+    "PUT /fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}/status": "submit",
+    "GET /fba/outbound/2020-07-01/features": "list",
+    "GET /fba/outbound/2020-07-01/features/inventory/{featureName}": "get",
+    "GET /fba/outbound/2020-07-01/features/inventory/{featureName}/{sellerSku}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/fba/outbound/2020-07-01/fulfillmentOrders/preview": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/deliveryOffers": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/fulfillmentOrders": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/tracking": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/returnReasonCodes": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}/return": {
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}/cancel": {
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/features": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/features/inventory/{featureName}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fba/outbound/2020-07-01/features/inventory/{featureName}/{sellerSku}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "FulfillmentPreview": {
+        "required": [
+          "isFulfillable",
+          "shippingSpeedCategory"
+        ]
+      },
+      "FulfillmentOrder": {
+        "required": [
+          "destinationAddress",
+          "displayableOrderComment",
+          "displayableOrderDate",
+          "displayableOrderId",
+          "fulfillmentOrderStatus",
+          "receivedDate",
+          "sellerFulfillmentOrderId",
+          "shippingSpeedCategory",
+          "statusUpdatedDate"
+        ]
+      },
+      "TrackingAddress": {
+        "required": [
+          "city"
+        ]
+      },
+      "Amount": {
+        "properties": {
+          "unitOfMeasure": {
+            "enum": null
+          }
+        }
+      }
+    }
+  },
+  "integers": [
+    "/definitions/FeatureSku/properties/skuCount",
+    "/definitions/GetFeatureSkuResult/properties/skuCount"
+  ]
+}

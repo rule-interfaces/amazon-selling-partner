@@ -1,0 +1,44 @@
+{
+  "namespace": "Amazon.SellingPartner.CatalogItemsV2020",
+  "module": "Amazon Selling Partner Catalog Items V2020",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Catalog Items V2020 Types",
+  "root": "/catalog/2020-12-01",
+  "steps": {
+    "/catalog/2020-12-01/items/{asin}": "item"
+  },
+  "operations": {
+    "GET /catalog/2020-12-01/items": "list",
+    "GET /catalog/2020-12-01/items/{asin}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/catalog/2020-12-01/items": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/catalog/2020-12-01/items/{asin}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "namespace": "Amazon.SellingPartner.ApplicationManagement",
+  "module": "Amazon Selling Partner Application Management",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Application Management Types",
+  "root": "/applications/2023-11-30",
+  "operations": {
+    "POST /applications/2023-11-30/clientSecret": "rotate"
+  },
+  "corrections": {
+    "paths": {
+      "/applications/2023-11-30/clientSecret": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "calls": {
+    "GET /vendor/transactions/v1/transactions/{transactionId}": "transaction(_:).get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorTransactionStatus.Transaction.Status": {
+      "Failure": "failure",
+      "Processing": "processing",
+      "Success": "success"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorTransactionStatus.API.Transactions.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorTransactionStatus.API.Transactions.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorTransactionStatus.Transaction.Status"
+  ],
+  "operations": {
+    "GET /vendor/transactions/v1/transactions/{transactionId}": "transactions.get(transactionId:)"
+  },
+  "types": {
+    "Error": "Error",
+    "GetTransactionResponse": "GetTransactionResponse",
+    "Transaction": "Transaction",
+    "TransactionStatus": "TransactionStatus"
+  }
+}

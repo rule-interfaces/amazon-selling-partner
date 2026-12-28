@@ -1,0 +1,31 @@
+{
+  "namespace": "Amazon.SellingPartner.Vehicles",
+  "module": "Amazon Selling Partner Vehicles",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Vehicles Types",
+  "root": "/catalog/2024-11-01",
+  "operations": {
+    "GET /catalog/2024-11-01/automotive/vehicles": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/catalog/2024-11-01/automotive/vehicles": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "integers": [
+    "/definitions/Year",
+    "/definitions/Month"
+  ]
+}

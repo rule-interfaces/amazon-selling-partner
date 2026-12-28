@@ -1,0 +1,182 @@
+{
+  "namespace": "Amazon.SellingPartner.SellerWallet",
+  "module": "Amazon Selling Partner Seller Wallet",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Seller Wallet Types",
+  "root": "/finances/transfers/wallet/2024-03-01",
+  "steps": {
+    "/finances/transfers/wallet/2024-03-01/accounts/{accountId}": "account",
+    "/finances/transfers/wallet/2024-03-01/transactions/{transactionId}": "transaction",
+    "/finances/transfers/wallet/2024-03-01/transferSchedules/{transferScheduleId}": "transferSchedule"
+  },
+  "operations": {
+    "GET /finances/transfers/wallet/2024-03-01/accounts": "list",
+    "GET /finances/transfers/wallet/2024-03-01/accounts/{accountId}": "get",
+    "GET /finances/transfers/wallet/2024-03-01/accounts/{accountId}/balance": "list",
+    "GET /finances/transfers/wallet/2024-03-01/transferPreview": "get",
+    "GET /finances/transfers/wallet/2024-03-01/transactions": "list",
+    "POST /finances/transfers/wallet/2024-03-01/transactions": "create",
+    "GET /finances/transfers/wallet/2024-03-01/transactions/{transactionId}": "get",
+    "GET /finances/transfers/wallet/2024-03-01/transferSchedules": "list",
+    "POST /finances/transfers/wallet/2024-03-01/transferSchedules": "create",
+    "PUT /finances/transfers/wallet/2024-03-01/transferSchedules": "update",
+    "GET /finances/transfers/wallet/2024-03-01/transferSchedules/{transferScheduleId}": "get",
+    "DELETE /finances/transfers/wallet/2024-03-01/transferSchedules/{transferScheduleId}": "delete"
+  },
+  "corrections": {
+    "paths": {
+      "/finances/transfers/wallet/2024-03-01/accounts": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/accounts/{accountId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/accounts/{accountId}/balance": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/transferPreview": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/transactions": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/transactions/{transactionId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/transferSchedules": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/wallet/2024-03-01/transferSchedules/{transferScheduleId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "delete": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/BigDecimal",
+    "/paths/~1finances~1transfers~1wallet~12024-03-01~1transferPreview/get/parameters/4"
+  ]
+}

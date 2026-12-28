@@ -1,0 +1,41 @@
+{
+  "namespace": "Amazon.SellingPartner.DeliveryShipmentInvoicing",
+  "module": "Amazon Selling Partner Delivery Shipment Invoicing",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Delivery Shipment Invoicing Types",
+  "root": "/delivery/2022-07-01",
+  "operations": {
+    "POST /delivery/2022-07-01/invoice": "submit",
+    "GET /delivery/2022-07-01/invoice/status": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/delivery/2022-07-01/invoice": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/delivery/2022-07-01/invoice/status": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

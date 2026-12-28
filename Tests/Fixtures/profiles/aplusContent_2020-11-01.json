@@ -1,0 +1,203 @@
+{
+  "namespace": "Amazon.SellingPartner.APlusContent",
+  "module": "Amazon Selling Partner A Plus Content",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner A Plus Content Types",
+  "root": "/aplus/2020-11-01",
+  "steps": {
+    "/aplus/2020-11-01/contentDocuments/{contentReferenceKey}": "contentDocument",
+    "/aplus/2020-11-01/media/{mediaId}": "mediaItem"
+  },
+  "operations": {
+    "GET /aplus/2020-11-01/contentDocuments": "list",
+    "POST /aplus/2020-11-01/contentDocuments": "create",
+    "GET /aplus/2020-11-01/contentDocuments/{contentReferenceKey}": "get",
+    "POST /aplus/2020-11-01/contentDocuments/{contentReferenceKey}": "update",
+    "GET /aplus/2020-11-01/contentDocuments/{contentReferenceKey}/asins": "list",
+    "POST /aplus/2020-11-01/contentDocuments/{contentReferenceKey}/asins": "replace",
+    "POST /aplus/2020-11-01/contentAsinValidations": "validate",
+    "GET /aplus/2020-11-01/contentPublishRecords": "list",
+    "POST /aplus/2020-11-01/contentDocuments/{contentReferenceKey}/approvalSubmissions": "submit",
+    "POST /aplus/2020-11-01/contentDocuments/{contentReferenceKey}/suspendSubmissions": "suspend",
+    "POST /aplus/2020-11-01/media": "create",
+    "GET /aplus/2020-11-01/media/{mediaId}": "get",
+    "PATCH /aplus/2020-11-01/media/{mediaId}": "update"
+  },
+  "corrections": {
+    "paths": {
+      "/aplus/2020-11-01/contentDocuments": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/contentDocuments/{contentReferenceKey}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/contentDocuments/{contentReferenceKey}/asins": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/contentAsinValidations": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/contentPublishRecords": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/contentDocuments/{contentReferenceKey}/approvalSubmissions": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/contentDocuments/{contentReferenceKey}/suspendSubmissions": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/media": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            },
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/aplus/2020-11-01/media/{mediaId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "patch": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "AssociationType": {
+        "enum": null
+      }
+    }
+  }
+}

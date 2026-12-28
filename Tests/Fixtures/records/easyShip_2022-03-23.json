@@ -1,0 +1,83 @@
+{
+  "calls": {
+    "GET /easyShip/2022-03-23/package": "package.get",
+    "PATCH /easyShip/2022-03-23/package": "package.update",
+    "POST /easyShip/2022-03-23/package": "package.create",
+    "POST /easyShip/2022-03-23/packages/bulk": "packages.bulk.create",
+    "POST /easyShip/2022-03-23/timeSlot": "timeSlot.list"
+  },
+  "cases": {
+    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Request.Create.LabelFormat": {
+      "PDF": "pdf",
+      "ZPL": "zpl"
+    },
+    "Amazon.SellingPartner.EasyShip.Package.PackageStatus": {
+      "AtDestinationFC": "atDestinationFc",
+      "AtOriginFC": "atOriginFc",
+      "DamagedInTransit": "damagedInTransit",
+      "Delivered": "delivered",
+      "LabelCanceled": "labelCanceled",
+      "LostInTransit": "lostInTransit",
+      "OutForDelivery": "outForDelivery",
+      "PickedUp": "pickedUp",
+      "ReadyForPickup": "readyForPickup",
+      "Rejected": "rejected",
+      "ReturnedToSeller": "returnedToSeller",
+      "Undeliverable": "undeliverable"
+    },
+    "Amazon.SellingPartner.EasyShip.TimeSlot.HandoverMethod": {
+      "DROPOFF": "dropoff",
+      "PICKUP": "pickup"
+    },
+    "Amazon.SellingPartner.EasyShip.Weight.Unit": {
+      "g": "g",
+      "grams": "grams"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.EasyShip.API.Package.Reply.CreateHeaders",
+    "Amazon.SellingPartner.EasyShip.API.Package.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.EasyShip.API.Package.Reply.GetHeaders",
+    "Amazon.SellingPartner.EasyShip.API.Package.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.EasyShip.API.Package.Reply.UpdateHeaders",
+    "Amazon.SellingPartner.EasyShip.API.Package.Reply.UpdateHeaders.Values",
+    "Amazon.SellingPartner.EasyShip.API.Package.Request.Create",
+    "Amazon.SellingPartner.EasyShip.API.Package.Request.GetQuery",
+    "Amazon.SellingPartner.EasyShip.API.Package.Request.Update",
+    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Reply.CreateHeaders",
+    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Request.Create",
+    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Request.Create.LabelFormat",
+    "Amazon.SellingPartner.EasyShip.API.TimeSlot.Reply.ListHeaders",
+    "Amazon.SellingPartner.EasyShip.API.TimeSlot.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.EasyShip.API.TimeSlot.Request.List",
+    "Amazon.SellingPartner.EasyShip.Package.PackageStatus",
+    "Amazon.SellingPartner.EasyShip.TimeSlot.HandoverMethod",
+    "Amazon.SellingPartner.EasyShip.Weight.Unit"
+  ],
+  "operations": {
+    "GET /easyShip/2022-03-23/package": "package.get(_:)",
+    "PATCH /easyShip/2022-03-23/package": "package.update(_:)",
+    "POST /easyShip/2022-03-23/package": "package.create(_:)",
+    "POST /easyShip/2022-03-23/packages/bulk": "packages.bulk.create(_:)",
+    "POST /easyShip/2022-03-23/timeSlot": "timeSlot.list(_:)"
+  },
+  "types": {
+    "CreateScheduledPackagesResponse": "CreateScheduledPackagesResponse",
+    "Dimensions": "Dimensions",
+    "Error": "Error",
+    "InvoiceData": "InvoiceData",
+    "Item": "Item",
+    "ListHandoverSlotsResponse": "ListHandoverSlotsResponse",
+    "OrderScheduleDetails": "OrderScheduleDetails",
+    "Package": "Package",
+    "PackageDetails": "PackageDetails",
+    "Packages": "Packages",
+    "RejectedOrder": "RejectedOrder",
+    "ScheduledPackageId": "ScheduledPackageId",
+    "TimeSlot": "TimeSlot",
+    "TrackingDetails": "TrackingDetails",
+    "UpdatePackageDetails": "UpdatePackageDetails",
+    "Weight": "Weight"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "calls": {
+    "GET /actionItems/2026-06-01/items": "items.list",
+    "GET /actionItems/2026-06-01/items/{actionItemId}": "item(_:).get",
+    "POST /actionItems/2026-06-01/items/{actionItemId}/dismissals": "item(_:).dismiss"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.GetQuery.IncludedData": {
+      "impacts": "impacts",
+      "references": "references",
+      "resolutions": "resolutions"
+    },
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.Classifications": {
+      "ISSUE": "issue",
+      "RECOMMENDATION": "recommendation",
+      "TASK": "task"
+    },
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.IncludedData": {
+      "impacts": "impacts",
+      "references": "references",
+      "refinements": "refinements",
+      "resolutions": "resolutions"
+    },
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.SortBy": {
+      "lastUpdatedDate": "lastUpdatedDate",
+      "recommended": "recommended"
+    },
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.Statuses": {
+      "ACTIONED": "actioned",
+      "AUTOMATABLE": "automatable",
+      "DISMISSABLE": "dismissable",
+      "DISMISSED": "dismissed",
+      "OVERDUE": "overdue",
+      "PENDING_SELLING_PARTNER": "pendingSellingPartner",
+      "RESOLVED": "resolved",
+      "SNOOZABLE": "snoozable",
+      "SNOOZED": "snoozed"
+    },
+    "Amazon.SellingPartner.ActionItems.ActionItem.Status": {
+      "ACTIONED": "actioned",
+      "AUTOMATABLE": "automatable",
+      "DISMISSABLE": "dismissable",
+      "DISMISSED": "dismissed",
+      "OVERDUE": "overdue",
+      "PENDING_SELLING_PARTNER": "pendingSellingPartner",
+      "RESOLVED": "resolved",
+      "SNOOZABLE": "snoozable",
+      "SNOOZED": "snoozed"
+    },
+    "Amazon.SellingPartner.ActionItems.ActionItemType.Classifications": {
+      "ISSUE": "issue",
+      "RECOMMENDATION": "recommendation",
+      "TASK": "task"
+    },
+    "Amazon.SellingPartner.ActionItems.DismissActionItemResponse.Status": {
+      "ACTIONED": "actioned",
+      "AUTOMATABLE": "automatable",
+      "DISMISSABLE": "dismissable",
+      "DISMISSED": "dismissed",
+      "OVERDUE": "overdue",
+      "PENDING_SELLING_PARTNER": "pendingSellingPartner",
+      "RESOLVED": "resolved",
+      "SNOOZABLE": "snoozable",
+      "SNOOZED": "snoozed"
+    },
+    "Amazon.SellingPartner.ActionItems.DismissalReason.ReasonTypes": {
+      "NOT_APPLICABLE": "notApplicable",
+      "NOT_INTERESTED": "notInterested"
+    },
+    "Amazon.SellingPartner.ActionItems.Estimate.TypeValue": {
+      "COUNT": "count",
+      "MONEY": "money",
+      "PERCENT": "percent"
+    },
+    "Amazon.SellingPartner.ActionItems.Impact.Classifications": {
+      "BENEFIT": "benefit",
+      "COST": "cost",
+      "ENFORCEMENT": "enforcement"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ActionItems.API.Items.Reply.DismissHeaders",
+    "Amazon.SellingPartner.ActionItems.API.Items.Reply.DismissHeaders.Values",
+    "Amazon.SellingPartner.ActionItems.API.Items.Reply.GetHeaders",
+    "Amazon.SellingPartner.ActionItems.API.Items.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ActionItems.API.Items.Reply.ListHeaders",
+    "Amazon.SellingPartner.ActionItems.API.Items.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.Dismiss",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.GetQuery",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.GetQuery.IncludedData",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.Classifications",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.IncludedData",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.SortBy",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.ActionItems.API.Items.Request.ListQuery.Statuses",
+    "Amazon.SellingPartner.ActionItems.ActionItem.Status",
+    "Amazon.SellingPartner.ActionItems.ActionItemType.Classifications",
+    "Amazon.SellingPartner.ActionItems.DismissActionItemResponse.Status",
+    "Amazon.SellingPartner.ActionItems.DismissalReason.ReasonTypes",
+    "Amazon.SellingPartner.ActionItems.Estimate.TypeValue",
+    "Amazon.SellingPartner.ActionItems.Impact.Classifications"
+  ],
+  "operations": {
+    "GET /actionItems/2026-06-01/items": "items.list(_:)",
+    "GET /actionItems/2026-06-01/items/{actionItemId}": "items.get(actionItemId:_:)",
+    "POST /actionItems/2026-06-01/items/{actionItemId}/dismissals": "items.dismiss(actionItemId:_:)"
+  },
+  "types": {
+    "ActionItem": "ActionItem",
+    "ActionItemType": "ActionItemType",
+    "ActionItemTypeDefinition": "ActionItemTypeDefinition",
+    "ActionPlanReference": "ActionPlanReference",
+    "CatalogReference": "CatalogReference",
+    "DismissActionItemResponse": "DismissActionItemResponse",
+    "DismissalReason": "DismissalReason",
+    "Estimate": "Estimate",
+    "EstimateDefinitionRef": "EstimateDefinitionRef",
+    "GetActionItemResponse": "GetActionItemResponse",
+    "Impact": "Impact",
+    "ImpactDefinitionRef": "ImpactDefinitionRef",
+    "ListActionItemsResponse": "ListActionItemsResponse",
+    "LocalizedText": "LocalizedText",
+    "Pagination": "Pagination",
+    "References": "References",
+    "Resolution": "Resolution",
+    "ResolutionDefinitionRef": "ResolutionDefinitionRef",
+    "SearchRefinementValue": "SearchRefinementValue"
+  }
+}

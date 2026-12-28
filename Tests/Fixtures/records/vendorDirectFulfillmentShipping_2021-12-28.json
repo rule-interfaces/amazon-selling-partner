@@ -1,0 +1,145 @@
+{
+  "calls": {
+    "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices": "customerInvoices.list",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices/{purchaseOrderNumber}": "customerInvoice(_:).get",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/packingSlips": "packingSlips.list",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/packingSlips/{purchaseOrderNumber}": "packingSlip(_:).get",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/shippingLabels": "shippingLabels.list",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "shippingLabel(_:).get",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/containerLabel": "containerLabel.create",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shipmentConfirmations": "shipmentConfirmations.submit",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shipmentStatusUpdates": "shipmentStatusUpdates.submit",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shippingLabels": "shippingLabels.submit",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "shippingLabel(_:).create"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ContainerLabel.Request.Create.CarrierId": {
+      "SWA": "swa"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.Container.ContainerType": {
+      "Carton": "carton",
+      "Pallet": "pallet"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.ContainerLabel.Format": {
+      "PNG": "png",
+      "ZPL": "zpl"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.Dimensions.UnitOfMeasure": {
+      "CM": "cm",
+      "IN": "in"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.ShipmentDetails.ShipmentStatus": {
+      "FLOOR_DENIAL": "floorDenial",
+      "SHIPPED": "shipped"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.ShippingLabel.LabelFormat": {
+      "PNG": "png",
+      "ZPL": "zpl"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.Weight.UnitOfMeasure": {
+      "KG": "kg",
+      "LB": "lb"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ContainerLabel.Reply.CreateHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ContainerLabel.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ContainerLabel.Request.Create",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ContainerLabel.Request.Create.CarrierId",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.CustomerInvoices.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.PackingSlips.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShipmentConfirmations.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShipmentConfirmations.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShipmentConfirmations.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShipmentStatusUpdates.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShipmentStatusUpdates.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShipmentStatusUpdates.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.CreateHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Request.Create",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.ShippingLabels.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.Container.ContainerType",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.ContainerLabel.Format",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.Dimensions.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.ShipmentDetails.ShipmentStatus",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.ShippingLabel.LabelFormat",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.TaxRegistrationDetails.TaxRegistrationType",
+    "Amazon.SellingPartner.VendorDirectFulfillmentShipping.Weight.UnitOfMeasure"
+  ],
+  "operations": {
+    "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices": "customerInvoices.list(_:)",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices/{purchaseOrderNumber}": "customerInvoices.get(purchaseOrderNumber:)",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/packingSlips": "packingSlips.list(_:)",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/packingSlips/{purchaseOrderNumber}": "packingSlips.get(purchaseOrderNumber:)",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/shippingLabels": "shippingLabels.list(_:)",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "shippingLabels.get(purchaseOrderNumber:)",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/containerLabel": "containerLabel.create(_:)",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shipmentConfirmations": "shipmentConfirmations.submit(_:)",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shipmentStatusUpdates": "shipmentStatusUpdates.submit(_:)",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shippingLabels": "shippingLabels.submit(_:)",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "shippingLabels.create(purchaseOrderNumber:_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "Container": "Container",
+    "ContainerLabel": "ContainerLabel",
+    "CreateContainerLabelResponse": "CreateContainerLabelResponse",
+    "CustomerInvoice": "CustomerInvoice",
+    "CustomerInvoiceList": "CustomerInvoiceList",
+    "Dimensions": "Dimensions",
+    "Item": "Item",
+    "ItemQuantity": "ItemQuantity",
+    "LabelData": "LabelData",
+    "Package": "Package",
+    "PackedItem": "PackedItem",
+    "PackingSlip": "PackingSlip",
+    "PackingSlipList": "PackingSlipList",
+    "Pagination": "Pagination",
+    "PartyIdentification": "PartyIdentification",
+    "ShipmentConfirmation": "ShipmentConfirmation",
+    "ShipmentDetails": "ShipmentDetails",
+    "ShipmentSchedule": "ShipmentSchedule",
+    "ShipmentStatusUpdate": "ShipmentStatusUpdate",
+    "ShippingLabel": "ShippingLabel",
+    "ShippingLabelList": "ShippingLabelList",
+    "ShippingLabelRequest": "ShippingLabelRequest",
+    "StatusUpdateDetails": "StatusUpdateDetails",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TransactionReference": "TransactionReference",
+    "Weight": "Weight"
+  }
+}

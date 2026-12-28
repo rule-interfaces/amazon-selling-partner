@@ -1,0 +1,30 @@
+{
+  "namespace": "Amazon.SellingPartner.Uploads",
+  "module": "Amazon Selling Partner Uploads",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Uploads Types",
+  "root": "/uploads/2020-11-01",
+  "steps": {
+    "/uploads/2020-11-01/uploadDestinations/{resource}": "uploadDestination"
+  },
+  "operations": {
+    "POST /uploads/2020-11-01/uploadDestinations/{resource}": "create"
+  },
+  "corrections": {
+    "paths": {
+      "/uploads/2020-11-01/uploadDestinations/{resource}": {
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

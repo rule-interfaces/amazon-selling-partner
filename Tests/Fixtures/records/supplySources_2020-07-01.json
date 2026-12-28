@@ -1,0 +1,110 @@
+{
+  "calls": {
+    "DELETE /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySource(_:).archive",
+    "GET /supplySources/2020-07-01/supplySources": "supplySources.list",
+    "GET /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySource(_:).get",
+    "POST /supplySources/2020-07-01/supplySources": "supplySources.create",
+    "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySource(_:).update",
+    "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}/status": "supplySource(_:).status.update"
+  },
+  "cases": {
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Request.Update.Status": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Amazon.SellingPartner.SupplySources.Duration.TimeUnit": {
+      "Days": "days",
+      "Hours": "hours",
+      "Minutes": "minutes"
+    },
+    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingCostType": {
+      "Free": "free",
+      "Other": "other"
+    },
+    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingSpotIdentificationType": {
+      "Numbered": "numbered",
+      "Other": "other"
+    },
+    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingCostType": {
+      "Free": "free",
+      "Other": "other"
+    },
+    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingSpotIdentificationType": {
+      "Numbered": "numbered",
+      "Other": "other"
+    },
+    "Amazon.SellingPartner.SupplySources.SupplySource.Status": {
+      "Active": "active",
+      "Archived": "archived",
+      "Inactive": "inactive"
+    },
+    "Amazon.SellingPartner.SupplySources.ThroughputCap.TimeUnit": {
+      "Days": "days",
+      "Hours": "hours",
+      "Minutes": "minutes"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ArchiveHeaders",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ArchiveHeaders.Values",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.CreateHeaders",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.GetHeaders",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ListHeaders",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.UpdateHeaders",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.UpdateHeaders.Values",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Request.Create",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Request.ListQuery",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Request.Update",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Reply.UpdateHeaders",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Reply.UpdateHeaders.Values",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Request.Update",
+    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Request.Update.Status",
+    "Amazon.SellingPartner.SupplySources.ContactDetails.Primary",
+    "Amazon.SellingPartner.SupplySources.Duration.TimeUnit",
+    "Amazon.SellingPartner.SupplySources.GetSupplySourcesResponse.SupplySources",
+    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingCostType",
+    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingSpotIdentificationType",
+    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingCostType",
+    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingSpotIdentificationType",
+    "Amazon.SellingPartner.SupplySources.SupplySource.Status",
+    "Amazon.SellingPartner.SupplySources.ThroughputCap.TimeUnit"
+  ],
+  "operations": {
+    "DELETE /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySources.archive(supplySourceId:)",
+    "GET /supplySources/2020-07-01/supplySources": "supplySources.list(_:)",
+    "GET /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySources.get(supplySourceId:)",
+    "POST /supplySources/2020-07-01/supplySources": "supplySources.create(_:)",
+    "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySources.update(supplySourceId:_:)",
+    "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}/status": "supplySources.status.update(supplySourceId:_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "AddressWithContact": "AddressWithContact",
+    "ContactDetails": "ContactDetails",
+    "CreateSupplySourceResponse": "CreateSupplySourceResponse",
+    "CurbsidePickupConfiguration": "CurbsidePickupConfiguration",
+    "DeliveryChannel": "DeliveryChannel",
+    "Duration": "Duration",
+    "Error": "Error",
+    "ErrorList": "ErrorList",
+    "GetSupplySourcesResponse": "GetSupplySourcesResponse",
+    "InStorePickupConfiguration": "InStorePickupConfiguration",
+    "OperatingHour": "OperatingHour",
+    "OperatingHoursByDay": "OperatingHoursByDay",
+    "OperationalConfiguration": "OperationalConfiguration",
+    "OutboundCapability": "OutboundCapability",
+    "ParkingConfiguration": "ParkingConfiguration",
+    "ParkingWithAddressConfiguration": "ParkingWithAddressConfiguration",
+    "PickupChannel": "PickupChannel",
+    "ReturnLocation": "ReturnLocation",
+    "ServicesCapability": "ServicesCapability",
+    "SupplySource": "SupplySource",
+    "SupplySourceCapabilities": "SupplySourceCapabilities",
+    "SupplySourceConfiguration": "SupplySourceConfiguration",
+    "ThroughputCap": "ThroughputCap",
+    "ThroughputConfig": "ThroughputConfig"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "calls": {
+    "DELETE /fba/inventory/v1/items/{sellerSku}": "item(_:).delete",
+    "GET /fba/inventory/v1/summaries": "summaries.list",
+    "POST /fba/inventory/v1/items": "items.create",
+    "POST /fba/inventory/v1/items/inventory": "items.inventory.add"
+  },
+  "cases": {
+    "Amazon.SellingPartner.FBAInventory.API.Summaries.Request.ListQuery.GranularityType": {
+      "Marketplace": "marketplace"
+    },
+    "Amazon.SellingPartner.FBAInventory.ResearchingQuantityEntry.Name": {
+      "researchingQuantityInLongTerm": "researchingQuantityInLongTerm",
+      "researchingQuantityInMidTerm": "researchingQuantityInMidTerm",
+      "researchingQuantityInShortTerm": "researchingQuantityInShortTerm"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Reply.AddHeaders",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Reply.AddHeaders.Values",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Request.Add",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Request.AddHeaders",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Request.AddHeaders.Values",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.CreateHeaders",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.DeleteHeaders",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.DeleteHeaders.Values",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Request.Create",
+    "Amazon.SellingPartner.FBAInventory.API.Items.Request.DeleteQuery",
+    "Amazon.SellingPartner.FBAInventory.API.Summaries.Reply.ListHeaders",
+    "Amazon.SellingPartner.FBAInventory.API.Summaries.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.FBAInventory.API.Summaries.Request.ListQuery",
+    "Amazon.SellingPartner.FBAInventory.API.Summaries.Request.ListQuery.GranularityType",
+    "Amazon.SellingPartner.FBAInventory.ResearchingQuantityEntry.Name"
+  ],
+  "operations": {
+    "DELETE /fba/inventory/v1/items/{sellerSku}": "items.delete(sellerSku:_:)",
+    "GET /fba/inventory/v1/summaries": "summaries.list(_:)",
+    "POST /fba/inventory/v1/items": "items.create(_:)",
+    "POST /fba/inventory/v1/items/inventory": "items.inventory.add(_:_:)"
+  },
+  "types": {
+    "AddInventoryResponse": "AddInventoryResponse",
+    "CreateInventoryItemResponse": "CreateInventoryItemResponse",
+    "DeleteInventoryItemResponse": "DeleteInventoryItemResponse",
+    "Error": "Error",
+    "GetInventorySummariesResponse": "GetInventorySummariesResponse",
+    "GetInventorySummariesResult": "GetInventorySummariesResult",
+    "Granularity": "Granularity",
+    "InventoryDetails": "InventoryDetails",
+    "InventoryItem": "InventoryItem",
+    "InventorySummary": "InventorySummary",
+    "Pagination": "Pagination",
+    "ResearchingQuantity": "ResearchingQuantity",
+    "ResearchingQuantityEntry": "ResearchingQuantityEntry",
+    "ReservedQuantity": "ReservedQuantity",
+    "UnfulfillableQuantity": "UnfulfillableQuantity"
+  }
+}

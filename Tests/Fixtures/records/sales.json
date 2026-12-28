@@ -1,0 +1,41 @@
+{
+  "calls": {
+    "GET /sales/v1/orderMetrics": "orderMetrics.list"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.BuyerType": {
+      "All": "all",
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.FirstDayOfWeek": {
+      "Monday": "monday",
+      "Sunday": "sunday"
+    },
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.Granularity": {
+      "Day": "day",
+      "Hour": "hour",
+      "Month": "month",
+      "Total": "total",
+      "Week": "week",
+      "Year": "year"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Reply.ListHeaders",
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery",
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.BuyerType",
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.FirstDayOfWeek",
+    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.Granularity"
+  ],
+  "operations": {
+    "GET /sales/v1/orderMetrics": "orderMetrics.list(_:)"
+  },
+  "types": {
+    "Error": "Error",
+    "GetOrderMetricsResponse": "GetOrderMetricsResponse",
+    "Money": "Money",
+    "OrderMetricsInterval": "OrderMetricsInterval"
+  }
+}

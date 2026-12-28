@@ -1,0 +1,119 @@
+{
+  "calls": {
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/returns/topics": "browseNode(_:).returns.topics.get",
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/returns/trends": "browseNode(_:).returns.trends.get",
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/reviews/topics": "browseNode(_:).reviews.topics.get",
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/reviews/trends": "browseNode(_:).reviews.trends.get",
+    "GET /customerFeedback/2024-06-01/items/{asin}/browseNode": "item(_:).browseNode.get",
+    "GET /customerFeedback/2024-06-01/items/{asin}/reviews/topics": "item(_:).reviews.topics.get",
+    "GET /customerFeedback/2024-06-01/items/{asin}/reviews/trends": "item(_:).reviews.trends.get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Topics.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    },
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Trends.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    },
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Topics.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    },
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Trends.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    },
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.BrowseNode.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    },
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Topics.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    },
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Trends.Reply.GetReply": {
+      "200": "ok",
+      "204": "noContent"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Topics.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Topics.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Topics.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Topics.Request.GetQuery",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Trends.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Trends.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Trends.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Returns.Trends.Request.GetQuery",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Topics.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Topics.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Topics.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Topics.Request.GetQuery",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Trends.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Trends.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Trends.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.BrowseNodes.Reviews.Trends.Request.GetQuery",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.BrowseNode.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.BrowseNode.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.BrowseNode.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.BrowseNode.Request.GetQuery",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Topics.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Topics.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Topics.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Topics.Request.GetQuery",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Trends.Reply.GetHeaders",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Trends.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Trends.Reply.GetReply",
+    "Amazon.SellingPartner.CustomerFeedback.API.Items.Reviews.Trends.Request.GetQuery"
+  ],
+  "operations": {
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/returns/topics": "browseNodes.returns.topics.get(browseNodeId:_:)",
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/returns/trends": "browseNodes.returns.trends.get(browseNodeId:_:)",
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/reviews/topics": "browseNodes.reviews.topics.get(browseNodeId:_:)",
+    "GET /customerFeedback/2024-06-01/browseNodes/{browseNodeId}/reviews/trends": "browseNodes.reviews.trends.get(browseNodeId:_:)",
+    "GET /customerFeedback/2024-06-01/items/{asin}/browseNode": "items.browseNode.get(asin:_:)",
+    "GET /customerFeedback/2024-06-01/items/{asin}/reviews/topics": "items.reviews.topics.get(asin:_:)",
+    "GET /customerFeedback/2024-06-01/items/{asin}/reviews/trends": "items.reviews.trends.get(asin:_:)"
+  },
+  "types": {
+    "BrowseNodeAllOccurrence": "BrowseNodeAllOccurrence",
+    "BrowseNodeAllStarRatingImpact": "BrowseNodeAllStarRatingImpact",
+    "BrowseNodeOccurrence": "BrowseNodeOccurrence",
+    "BrowseNodeResponse": "BrowseNodeResponse",
+    "BrowseNodeReturnTopics": "BrowseNodeReturnTopics",
+    "BrowseNodeReturnTopicsResponse": "BrowseNodeReturnTopicsResponse",
+    "BrowseNodeReturnTrend": "BrowseNodeReturnTrend",
+    "BrowseNodeReturnTrendPoint": "BrowseNodeReturnTrendPoint",
+    "BrowseNodeReturnTrendsResponse": "BrowseNodeReturnTrendsResponse",
+    "BrowseNodeReviewSubtopicMetrics": "BrowseNodeReviewSubtopicMetrics",
+    "BrowseNodeReviewTopic": "BrowseNodeReviewTopic",
+    "BrowseNodeReviewTopicMetrics": "BrowseNodeReviewTopicMetrics",
+    "BrowseNodeReviewTopics": "BrowseNodeReviewTopics",
+    "BrowseNodeReviewTopicsResponse": "BrowseNodeReviewTopicsResponse",
+    "BrowseNodeReviewTrend": "BrowseNodeReviewTrend",
+    "BrowseNodeReviewTrendMetrics": "BrowseNodeReviewTrendMetrics",
+    "BrowseNodeReviewTrendPoint": "BrowseNodeReviewTrendPoint",
+    "BrowseNodeReviewTrends": "BrowseNodeReviewTrends",
+    "BrowseNodeReviewTrendsResponse": "BrowseNodeReviewTrendsResponse",
+    "BrowseNodeStarRatingImpact": "BrowseNodeStarRatingImpact",
+    "BrowseNodeSubtopic": "BrowseNodeSubtopic",
+    "BrowseNodeTrendMetrics": "BrowseNodeTrendMetrics",
+    "ChildAsinMentionMetrics": "ChildAsinMentionMetrics",
+    "ChildAsinMetrics": "ChildAsinMetrics",
+    "DateRange": "DateRange",
+    "ItemReviewBrowseNodeMetrics": "ItemReviewBrowseNodeMetrics",
+    "ItemReviewSubtopic": "ItemReviewSubtopic",
+    "ItemReviewSubtopicMetrics": "ItemReviewSubtopicMetrics",
+    "ItemReviewTopic": "ItemReviewTopic",
+    "ItemReviewTopicMetrics": "ItemReviewTopicMetrics",
+    "ItemReviewTopics": "ItemReviewTopics",
+    "ItemReviewTopicsResponse": "ItemReviewTopicsResponse",
+    "ItemReviewTrend": "ItemReviewTrend",
+    "ItemReviewTrendPoint": "ItemReviewTrendPoint",
+    "ItemReviewTrends": "ItemReviewTrends",
+    "ItemReviewTrendsResponse": "ItemReviewTrendsResponse",
+    "ReviewTrendMetrics": "ReviewTrendMetrics"
+  }
+}

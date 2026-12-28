@@ -1,0 +1,180 @@
+{
+  "calls": {
+    "POST /batches/products/pricing/2022-05-01/items/competitiveSummary": "items.competitiveSummary.get",
+    "POST /batches/products/pricing/2022-05-01/offer/featuredOfferExpectedPrice": "offer.featuredOfferExpectedPrice.get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.IncludedData": {
+      "featuredBuyingOptions": "featuredBuyingOptions",
+      "lowestPricedOffers": "lowestPricedOffers",
+      "referencePrices": "referencePrices",
+      "similarItems": "similarItems"
+    },
+    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.Method": {
+      "DELETE": "delete",
+      "GET": "get",
+      "PATCH": "patch",
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Amazon.SellingPartner.ProductPricing.FeaturedOffer.Condition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricing.FeaturedOfferExpectedPriceRequest.Method": {
+      "DELETE": "delete",
+      "GET": "get",
+      "PATCH": "patch",
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Amazon.SellingPartner.ProductPricing.FeaturedOfferSegment.CustomerMembership": {
+      "DEFAULT": "default",
+      "NON_PRIME": "nonPrime",
+      "PRIME": "prime"
+    },
+    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.OfferType": {
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricing.Offer.Condition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricing.Offer.FulfillmentType": {
+      "AFN": "afn",
+      "MFN": "mfn"
+    },
+    "Amazon.SellingPartner.ProductPricing.Offer.SubCondition": {
+      "Acceptable": "acceptable",
+      "Club": "club",
+      "Good": "good",
+      "Mint": "mint",
+      "New": "new",
+      "OEM": "oem",
+      "OpenBox": "openBox",
+      "Other": "other",
+      "Poor": "poor",
+      "Refurbished": "refurbished",
+      "RefurbishedWarranty": "refurbishedWarranty",
+      "VeryGood": "veryGood",
+      "Warranty": "warranty"
+    },
+    "Amazon.SellingPartner.ProductPricing.OfferIdentifier.FulfillmentType": {
+      "AFN": "afn",
+      "MFN": "mfn"
+    },
+    "Amazon.SellingPartner.ProductPricing.PrimeDetails.Eligibility": {
+      "NATIONAL": "national",
+      "NONE": "none",
+      "REGIONAL": "regional"
+    },
+    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.Condition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.FulfillmentType": {
+      "AFN": "afn",
+      "MFN": "mfn"
+    },
+    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.SubCondition": {
+      "Acceptable": "acceptable",
+      "Club": "club",
+      "Good": "good",
+      "Mint": "mint",
+      "New": "new",
+      "OEM": "oem",
+      "OpenBox": "openBox",
+      "Other": "other",
+      "Poor": "poor",
+      "Refurbished": "refurbished",
+      "RefurbishedWarranty": "refurbishedWarranty",
+      "VeryGood": "veryGood",
+      "Warranty": "warranty"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ProductPricing.API.Items.CompetitiveSummary.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricing.API.Items.CompetitiveSummary.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricing.API.Items.CompetitiveSummary.Request.Get",
+    "Amazon.SellingPartner.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Request.Get",
+    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.IncludedData",
+    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.Method",
+    "Amazon.SellingPartner.ProductPricing.FeaturedOffer.Condition",
+    "Amazon.SellingPartner.ProductPricing.FeaturedOfferExpectedPriceRequest.Method",
+    "Amazon.SellingPartner.ProductPricing.FeaturedOfferSegment.CustomerMembership",
+    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.ItemCondition",
+    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.OfferType",
+    "Amazon.SellingPartner.ProductPricing.Offer.Condition",
+    "Amazon.SellingPartner.ProductPricing.Offer.FulfillmentType",
+    "Amazon.SellingPartner.ProductPricing.Offer.SubCondition",
+    "Amazon.SellingPartner.ProductPricing.OfferIdentifier.FulfillmentType",
+    "Amazon.SellingPartner.ProductPricing.PrimeDetails.Eligibility",
+    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.Condition",
+    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.FulfillmentType",
+    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.SubCondition"
+  ],
+  "operations": {
+    "POST /batches/products/pricing/2022-05-01/items/competitiveSummary": "items.competitiveSummary.get(_:)",
+    "POST /batches/products/pricing/2022-05-01/offer/featuredOfferExpectedPrice": "offer.featuredOfferExpectedPrice.get(_:)"
+  },
+  "types": {
+    "AmountThreshold": "AmountThreshold",
+    "CompetitiveSummaryBatchResponse": "CompetitiveSummaryBatchResponse",
+    "CompetitiveSummaryRequest": "CompetitiveSummaryRequest",
+    "CompetitiveSummaryResponse": "CompetitiveSummaryResponse",
+    "CompetitiveSummaryResponseBody": "CompetitiveSummaryResponseBody",
+    "Error": "Error",
+    "FeaturedBuyingOption": "FeaturedBuyingOption",
+    "FeaturedOffer": "FeaturedOffer",
+    "FeaturedOfferExpectedPrice": "FeaturedOfferExpectedPrice",
+    "FeaturedOfferExpectedPriceRequest": "FeaturedOfferExpectedPriceRequest",
+    "FeaturedOfferExpectedPriceRequestParams": "FeaturedOfferExpectedPriceRequestParams",
+    "FeaturedOfferExpectedPriceResponse": "FeaturedOfferExpectedPriceResponse",
+    "FeaturedOfferExpectedPriceResponseBody": "FeaturedOfferExpectedPriceResponseBody",
+    "FeaturedOfferExpectedPriceResult": "FeaturedOfferExpectedPriceResult",
+    "FeaturedOfferSegment": "FeaturedOfferSegment",
+    "GetFeaturedOfferExpectedPriceBatchResponse": "GetFeaturedOfferExpectedPriceBatchResponse",
+    "HttpStatusLine": "HttpStatusLine",
+    "Item": "Item",
+    "LowestPricedOffer": "LowestPricedOffer",
+    "LowestPricedOffersInput": "LowestPricedOffersInput",
+    "MoneyType": "MoneyType",
+    "Offer": "Offer",
+    "OfferIdentifier": "OfferIdentifier",
+    "Points": "Points",
+    "PostalCode": "PostalCode",
+    "Price": "Price",
+    "PrimeDetails": "PrimeDetails",
+    "Promotion": "Promotion",
+    "PromotionDiscount": "PromotionDiscount",
+    "PromotionSavings": "PromotionSavings",
+    "PurchaseCondition": "PurchaseCondition",
+    "PurchaseRequirements": "PurchaseRequirements",
+    "QuantityThreshold": "QuantityThreshold",
+    "ReferencePrice": "ReferencePrice",
+    "SampleLocation": "SampleLocation",
+    "Segment": "Segment",
+    "SegmentDetails": "SegmentDetails",
+    "SegmentedFeaturedOffer": "SegmentedFeaturedOffer",
+    "ShippingOption": "ShippingOption",
+    "SimilarItems": "SimilarItems"
+  }
+}

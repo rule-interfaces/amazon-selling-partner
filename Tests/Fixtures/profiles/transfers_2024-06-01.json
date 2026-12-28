@@ -1,0 +1,75 @@
+{
+  "namespace": "Amazon.SellingPartner.Transfers",
+  "module": "Amazon Selling Partner Transfers",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Transfers Types",
+  "root": "/finances/transfers/2024-06-01",
+  "operations": {
+    "POST /finances/transfers/2024-06-01/payouts": "initiate",
+    "GET /finances/transfers/2024-06-01/payouts": "list",
+    "GET /finances/transfers/2024-06-01/paymentMethods": "list",
+    "GET /finances/transfers/2024-06-01/payouts/expected": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/finances/transfers/2024-06-01/payouts": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/2024-06-01/paymentMethods": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/transfers/2024-06-01/payouts/expected": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "RelatedIdentifierName": {
+        "enum": null
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/BigDecimal"
+  ]
+}

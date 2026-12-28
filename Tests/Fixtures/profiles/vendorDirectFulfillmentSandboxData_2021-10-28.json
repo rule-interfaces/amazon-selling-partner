@@ -1,0 +1,14 @@
+{
+  "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData",
+  "module": "Amazon Selling Partner Vendor Direct Fulfillment Sandbox Data",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Sandbox Data Types",
+  "root": "/vendor/directFulfillment/sandbox/2021-10-28",
+  "steps": {
+    "/vendor/directFulfillment/sandbox/2021-10-28/transactions/{transactionId}": "transaction"
+  },
+  "operations": {
+    "POST /vendor/directFulfillment/sandbox/2021-10-28/orders": "generate",
+    "GET /vendor/directFulfillment/sandbox/2021-10-28/transactions/{transactionId}": "get"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "namespace": "Amazon.SellingPartner.Sales",
+  "module": "Amazon Selling Partner Sales",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Sales Types",
+  "root": "/sales/v1",
+  "operations": {
+    "GET /sales/v1/orderMetrics": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/sales/v1/orderMetrics": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

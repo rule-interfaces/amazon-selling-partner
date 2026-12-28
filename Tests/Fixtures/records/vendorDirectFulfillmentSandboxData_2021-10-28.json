@@ -1,0 +1,35 @@
+{
+  "calls": {
+    "GET /vendor/directFulfillment/sandbox/2021-10-28/transactions/{transactionId}": "transaction(_:).get",
+    "POST /vendor/directFulfillment/sandbox/2021-10-28/orders": "orders.generate"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.Transaction.Status": {
+      "FAILURE": "failure",
+      "PROCESSING": "processing",
+      "SUCCESS": "success"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.API.Orders.Reply.GenerateHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.API.Orders.Reply.GenerateHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.API.Orders.Request.Generate",
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.API.Transactions.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.API.Transactions.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.Transaction.Status"
+  ],
+  "operations": {
+    "GET /vendor/directFulfillment/sandbox/2021-10-28/transactions/{transactionId}": "transactions.get(transactionId:)",
+    "POST /vendor/directFulfillment/sandbox/2021-10-28/orders": "orders.generate(_:)"
+  },
+  "types": {
+    "OrderScenarioRequest": "OrderScenarioRequest",
+    "PartyIdentification": "PartyIdentification",
+    "Scenario": "Scenario",
+    "TestCaseData": "TestCaseData",
+    "TestOrder": "TestOrder",
+    "Transaction": "Transaction",
+    "TransactionReference": "TransactionReference",
+    "TransactionStatus": "TransactionStatus"
+  }
+}

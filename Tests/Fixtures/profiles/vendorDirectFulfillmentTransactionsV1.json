@@ -1,0 +1,30 @@
+{
+  "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1",
+  "module": "Amazon Selling Partner Vendor Direct Fulfillment Transactions V1",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Transactions V1 Types",
+  "root": "/vendor/directFulfillment/transactions/v1",
+  "steps": {
+    "/vendor/directFulfillment/transactions/v1/transactions/{transactionId}": "transaction"
+  },
+  "operations": {
+    "GET /vendor/directFulfillment/transactions/v1/transactions/{transactionId}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/vendor/directFulfillment/transactions/v1/transactions/{transactionId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

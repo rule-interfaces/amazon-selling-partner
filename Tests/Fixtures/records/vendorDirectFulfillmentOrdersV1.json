@@ -1,0 +1,85 @@
+{
+  "calls": {
+    "GET /vendor/directFulfillment/orders/v1/purchaseOrders": "purchaseOrders.list",
+    "GET /vendor/directFulfillment/orders/v1/purchaseOrders/{purchaseOrderNumber}": "purchaseOrder(_:).get",
+    "POST /vendor/directFulfillment/orders/v1/acknowledgements": "acknowledgements.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Request.ListQuery.Status": {
+      "ACCEPTED": "accepted",
+      "CANCELLED": "cancelled",
+      "NEW": "new",
+      "SHIPPED": "shipped"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.OrderDetails.OrderStatus": {
+      "ACCEPTED": "accepted",
+      "CANCELLED": "cancelled",
+      "NEW": "new",
+      "SHIPPED": "shipped"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.TaxDetails.TypeValue": {
+      "CONSUMPTION": "consumption",
+      "GST": "gst",
+      "MwSt.": "mwSt",
+      "PST": "pst",
+      "TOTAL": "total",
+      "TVA": "tva",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "VAT": "vat"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.Acknowledgements.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.Acknowledgements.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.Acknowledgements.Request.Submit",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Request.ListQuery",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.PurchaseOrders.Request.ListQuery.Status",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.OrderDetails.OrderStatus",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.OrderDetails.TaxTotal",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.OrderItem.TaxDetails",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.TaxDetails.TypeValue",
+    "Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.TaxRegistrationDetails.TaxRegistrationType"
+  ],
+  "operations": {
+    "GET /vendor/directFulfillment/orders/v1/purchaseOrders": "purchaseOrders.list(_:)",
+    "GET /vendor/directFulfillment/orders/v1/purchaseOrders/{purchaseOrderNumber}": "purchaseOrders.get(purchaseOrderNumber:)",
+    "POST /vendor/directFulfillment/orders/v1/acknowledgements": "acknowledgements.submit(_:)"
+  },
+  "types": {
+    "AcknowledgementStatus": "AcknowledgementStatus",
+    "Address": "Address",
+    "Error": "Error",
+    "GetOrderResponse": "GetOrderResponse",
+    "GetOrdersResponse": "GetOrdersResponse",
+    "GiftDetails": "GiftDetails",
+    "ItemQuantity": "ItemQuantity",
+    "Money": "Money",
+    "Order": "Order",
+    "OrderAcknowledgementItem": "OrderAcknowledgementItem",
+    "OrderDetails": "OrderDetails",
+    "OrderItem": "OrderItem",
+    "OrderItemAcknowledgement": "OrderItemAcknowledgement",
+    "OrderList": "OrderList",
+    "Pagination": "Pagination",
+    "PartyIdentification": "PartyIdentification",
+    "ScheduledDeliveryShipment": "ScheduledDeliveryShipment",
+    "ShipmentDates": "ShipmentDates",
+    "ShipmentDetails": "ShipmentDetails",
+    "SubmitAcknowledgementResponse": "SubmitAcknowledgementResponse",
+    "TaxDetails": "TaxDetails",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TransactionId": "TransactionId"
+  }
+}

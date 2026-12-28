@@ -1,0 +1,255 @@
+{
+  "calls": {
+    "GET /fba/inbound/v0/prepInstructions": "prepInstructions.get",
+    "GET /fba/inbound/v0/shipmentItems": "shipmentItems.list",
+    "GET /fba/inbound/v0/shipments": "shipments.list",
+    "GET /fba/inbound/v0/shipments/{shipmentId}/billOfLading": "shipment(_:).billOfLading.get",
+    "GET /fba/inbound/v0/shipments/{shipmentId}/items": "shipment(_:).items.list",
+    "GET /fba/inbound/v0/shipments/{shipmentId}/labels": "shipment(_:).labels.get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.ShipmentItems.Request.ListQuery.QueryType": {
+      "DATE_RANGE": "dateRange",
+      "NEXT_TOKEN": "nextToken"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Request.GetQuery.LabelType": {
+      "BARCODE_2D": "barcode2D",
+      "PALLET": "pallet",
+      "UNIQUE": "unique"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Request.GetQuery.PageType": {
+      "PackageLabel_A4_2": "packageLabelA42",
+      "PackageLabel_A4_4": "packageLabelA44",
+      "PackageLabel_Letter_2": "packageLabelLetter2",
+      "PackageLabel_Letter_4": "packageLabelLetter4",
+      "PackageLabel_Letter_6": "packageLabelLetter6",
+      "PackageLabel_Letter_6_CarrierLeft": "packageLabelLetter6CarrierLeft",
+      "PackageLabel_Plain_Paper": "packageLabelPlainPaper",
+      "PackageLabel_Plain_Paper_CarrierBottom": "packageLabelPlainPaperCarrierBottom",
+      "PackageLabel_Thermal": "packageLabelThermal",
+      "PackageLabel_Thermal_No_Carrier_Rotation": "packageLabelThermalNoCarrierRotation",
+      "PackageLabel_Thermal_NonPCP": "packageLabelThermalNonPcp",
+      "PackageLabel_Thermal_Unified": "packageLabelThermalUnified"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Request.ListQuery.QueryType": {
+      "DATE_RANGE": "dateRange",
+      "NEXT_TOKEN": "nextToken",
+      "SHIPMENT": "shipment"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Request.ListQuery.ShipmentStatusList": {
+      "CANCELLED": "cancelled",
+      "CHECKED_IN": "checkedIn",
+      "CLOSED": "closed",
+      "DELETED": "deleted",
+      "DELIVERED": "delivered",
+      "ERROR": "error",
+      "IN_TRANSIT": "inTransit",
+      "READY_TO_SHIP": "readyToShip",
+      "RECEIVING": "receiving",
+      "SHIPPED": "shipped",
+      "WORKING": "working"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.ASINPrepInstructions.BarcodeInstruction": {
+      "CanUseOriginalBarcode": "canUseOriginalBarcode",
+      "MustProvideSellerSKU": "mustProvideSellerSku",
+      "RequiresFNSKULabel": "requiresFnskuLabel"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.ASINPrepInstructions.PrepGuidance": {
+      "ConsultHelpDocuments": "consultHelpDocuments",
+      "NoAdditionalPrepRequired": "noAdditionalPrepRequired",
+      "SeePrepInstructionsList": "seePrepInstructionsList"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.ASINPrepInstructions.PrepInstructionList": {
+      "BlackShrinkWrapping": "blackShrinkWrapping",
+      "BlankStickering": "blankStickering",
+      "Boxing": "boxing",
+      "BubbleWrapping": "bubbleWrapping",
+      "CapSealing": "capSealing",
+      "Debundle": "debundle",
+      "HangGarment": "hangGarment",
+      "Labeling": "labeling",
+      "NoPrep": "noPrep",
+      "Polybagging": "polybagging",
+      "RemoveFromHanger": "removeFromHanger",
+      "SetCreation": "setCreation",
+      "SetStickering": "setStickering",
+      "ShipsInProductPackaging": "shipsInProductPackaging",
+      "SuffocationStickering": "suffocationStickering",
+      "Taping": "taping"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.AmazonPrepFeesDetails.PrepInstruction": {
+      "BlackShrinkWrapping": "blackShrinkWrapping",
+      "BlankStickering": "blankStickering",
+      "Boxing": "boxing",
+      "BubbleWrapping": "bubbleWrapping",
+      "CapSealing": "capSealing",
+      "Debundle": "debundle",
+      "HangGarment": "hangGarment",
+      "Labeling": "labeling",
+      "NoPrep": "noPrep",
+      "Polybagging": "polybagging",
+      "RemoveFromHanger": "removeFromHanger",
+      "SetCreation": "setCreation",
+      "SetStickering": "setStickering",
+      "ShipsInProductPackaging": "shipsInProductPackaging",
+      "SuffocationStickering": "suffocationStickering",
+      "Taping": "taping"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.Amount.CurrencyCode": {
+      "GBP": "gbp",
+      "USD": "usd"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.InboundShipmentInfo.BoxContentsSource": {
+      "2D_BARCODE": "_2DBarcode",
+      "FEED": "feed",
+      "INTERACTIVE": "interactive",
+      "NONE": "none"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.InboundShipmentInfo.LabelPrepType": {
+      "AMAZON_LABEL": "amazonLabel",
+      "NO_LABEL": "noLabel",
+      "SELLER_LABEL": "sellerLabel"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.InboundShipmentInfo.ShipmentStatus": {
+      "CANCELLED": "cancelled",
+      "CHECKED_IN": "checkedIn",
+      "CLOSED": "closed",
+      "DELETED": "deleted",
+      "DELIVERED": "delivered",
+      "ERROR": "error",
+      "IN_TRANSIT": "inTransit",
+      "RECEIVING": "receiving",
+      "SHIPPED": "shipped",
+      "WORKING": "working"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.InvalidASIN.ErrorReason": {
+      "DoesNotExist": "doesNotExist",
+      "InvalidASIN": "invalidAsin"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.InvalidSKU.ErrorReason": {
+      "DoesNotExist": "doesNotExist",
+      "InvalidASIN": "invalidAsin"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.PrepDetails.PrepInstruction": {
+      "BlackShrinkWrapping": "blackShrinkWrapping",
+      "BlankStickering": "blankStickering",
+      "Boxing": "boxing",
+      "BubbleWrapping": "bubbleWrapping",
+      "CapSealing": "capSealing",
+      "Debundle": "debundle",
+      "HangGarment": "hangGarment",
+      "Labeling": "labeling",
+      "NoPrep": "noPrep",
+      "Polybagging": "polybagging",
+      "RemoveFromHanger": "removeFromHanger",
+      "SetCreation": "setCreation",
+      "SetStickering": "setStickering",
+      "ShipsInProductPackaging": "shipsInProductPackaging",
+      "SuffocationStickering": "suffocationStickering",
+      "Taping": "taping"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.PrepDetails.PrepOwner": {
+      "AMAZON": "amazon",
+      "SELLER": "seller"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.SKUPrepInstructions.BarcodeInstruction": {
+      "CanUseOriginalBarcode": "canUseOriginalBarcode",
+      "MustProvideSellerSKU": "mustProvideSellerSku",
+      "RequiresFNSKULabel": "requiresFnskuLabel"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.SKUPrepInstructions.PrepGuidance": {
+      "ConsultHelpDocuments": "consultHelpDocuments",
+      "NoAdditionalPrepRequired": "noAdditionalPrepRequired",
+      "SeePrepInstructionsList": "seePrepInstructionsList"
+    },
+    "Amazon.SellingPartner.FulfillmentInboundV0.SKUPrepInstructions.PrepInstructionList": {
+      "BlackShrinkWrapping": "blackShrinkWrapping",
+      "BlankStickering": "blankStickering",
+      "Boxing": "boxing",
+      "BubbleWrapping": "bubbleWrapping",
+      "CapSealing": "capSealing",
+      "Debundle": "debundle",
+      "HangGarment": "hangGarment",
+      "Labeling": "labeling",
+      "NoPrep": "noPrep",
+      "Polybagging": "polybagging",
+      "RemoveFromHanger": "removeFromHanger",
+      "SetCreation": "setCreation",
+      "SetStickering": "setStickering",
+      "ShipsInProductPackaging": "shipsInProductPackaging",
+      "SuffocationStickering": "suffocationStickering",
+      "Taping": "taping"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.PrepInstructions.Reply.GetHeaders",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.PrepInstructions.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.PrepInstructions.Request.GetQuery",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.ShipmentItems.Reply.ListHeaders",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.ShipmentItems.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.ShipmentItems.Request.ListQuery",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.ShipmentItems.Request.ListQuery.QueryType",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.BillOfLading.Reply.GetHeaders",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.BillOfLading.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Items.Reply.ListHeaders",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Items.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Items.Request.ListQuery",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Reply.GetHeaders",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Request.GetQuery",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Request.GetQuery.LabelType",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Labels.Request.GetQuery.PageType",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Reply.ListHeaders",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Request.ListQuery",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Request.ListQuery.QueryType",
+    "Amazon.SellingPartner.FulfillmentInboundV0.API.Shipments.Request.ListQuery.ShipmentStatusList",
+    "Amazon.SellingPartner.FulfillmentInboundV0.ASINPrepInstructions.BarcodeInstruction",
+    "Amazon.SellingPartner.FulfillmentInboundV0.ASINPrepInstructions.PrepGuidance",
+    "Amazon.SellingPartner.FulfillmentInboundV0.ASINPrepInstructions.PrepInstructionList",
+    "Amazon.SellingPartner.FulfillmentInboundV0.AmazonPrepFeesDetails.PrepInstruction",
+    "Amazon.SellingPartner.FulfillmentInboundV0.Amount.CurrencyCode",
+    "Amazon.SellingPartner.FulfillmentInboundV0.InboundShipmentInfo.BoxContentsSource",
+    "Amazon.SellingPartner.FulfillmentInboundV0.InboundShipmentInfo.LabelPrepType",
+    "Amazon.SellingPartner.FulfillmentInboundV0.InboundShipmentInfo.ShipmentStatus",
+    "Amazon.SellingPartner.FulfillmentInboundV0.InvalidASIN.ErrorReason",
+    "Amazon.SellingPartner.FulfillmentInboundV0.InvalidSKU.ErrorReason",
+    "Amazon.SellingPartner.FulfillmentInboundV0.PrepDetails.PrepInstruction",
+    "Amazon.SellingPartner.FulfillmentInboundV0.PrepDetails.PrepOwner",
+    "Amazon.SellingPartner.FulfillmentInboundV0.SKUPrepInstructions.BarcodeInstruction",
+    "Amazon.SellingPartner.FulfillmentInboundV0.SKUPrepInstructions.PrepGuidance",
+    "Amazon.SellingPartner.FulfillmentInboundV0.SKUPrepInstructions.PrepInstructionList"
+  ],
+  "operations": {
+    "GET /fba/inbound/v0/prepInstructions": "prepInstructions.get(_:)",
+    "GET /fba/inbound/v0/shipmentItems": "shipmentItems.list(_:)",
+    "GET /fba/inbound/v0/shipments": "shipments.list(_:)",
+    "GET /fba/inbound/v0/shipments/{shipmentId}/billOfLading": "shipments.billOfLading.get(shipmentId:)",
+    "GET /fba/inbound/v0/shipments/{shipmentId}/items": "shipments.items.list(shipmentId:_:)",
+    "GET /fba/inbound/v0/shipments/{shipmentId}/labels": "shipments.labels.get(shipmentId:_:)"
+  },
+  "types": {
+    "ASINPrepInstructions": "ASINPrepInstructions",
+    "Address": "Address",
+    "AmazonPrepFeesDetails": "AmazonPrepFeesDetails",
+    "Amount": "Amount",
+    "BillOfLadingDownloadURL": "BillOfLadingDownloadURL",
+    "BoxContentsFeeDetails": "BoxContentsFeeDetails",
+    "Error": "Error",
+    "GetBillOfLadingResponse": "GetBillOfLadingResponse",
+    "GetLabelsResponse": "GetLabelsResponse",
+    "GetPrepInstructionsResponse": "GetPrepInstructionsResponse",
+    "GetPrepInstructionsResult": "GetPrepInstructionsResult",
+    "GetShipmentItemsResponse": "GetShipmentItemsResponse",
+    "GetShipmentItemsResult": "GetShipmentItemsResult",
+    "GetShipmentsResponse": "GetShipmentsResponse",
+    "GetShipmentsResult": "GetShipmentsResult",
+    "InboundShipmentInfo": "InboundShipmentInfo",
+    "InboundShipmentItem": "InboundShipmentItem",
+    "InvalidASIN": "InvalidASIN",
+    "InvalidSKU": "InvalidSKU",
+    "LabelDownloadURL": "LabelDownloadURL",
+    "PrepDetails": "PrepDetails",
+    "SKUPrepInstructions": "SKUPrepInstructions"
+  }
+}

@@ -1,0 +1,120 @@
+public import Amazon_Selling_Partner_Fulfillment_Outbound_V2020_Types
+public import Coder
+import Coder_Macros
+public import Decimal
+public import Form
+import Form_Decimal
+public import Form_Macros
+public import HTTP
+public import HTTP_Router
+public import HTTP_Router_Form
+public import HTTP_Router_Interface
+public import HTTP_Router_JSON
+public import HTTP_Router_Reply
+public import IETF_RFC_9110
+public import Interface
+import JSON
+import JSON_Decimal
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API {
+    @Interface(.concrete, inputConformances: ["Swift.Hashable", "Swift.Sendable"])
+    public struct Features: Features.Interface, Sendable {
+        public protocol Interface {
+            var inventory: AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Inventory { get }
+            func list(
+                _ query: AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Request.ListQuery
+            ) async throws(Amazon.SellingPartner.FulfillmentOutboundV2020.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Reply.ListHeaders, Amazon.SellingPartner.FulfillmentOutboundV2020.GetFeaturesResponse>
+        }
+    }
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features: HTTP.Interface {}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.List: HTTP.Operation {
+    @HTTP.Route<Input>.Builder
+    public static var route: HTTP.Route<Input> {
+        .get
+        "fba/outbound/2020-07-01/features"
+        HTTP.Query.form(AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Request.ListQuery.self)
+    }
+
+    public static var reply:
+        HTTP.Reply.Answer<
+            HTTP.Reply.Parts<
+                HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Reply.ListHeaders>,
+                HTTP.Reply.JSON<Amazon.SellingPartner.FulfillmentOutboundV2020.GetFeaturesResponse.Codec>
+            >,
+            Amazon.SellingPartner.FulfillmentOutboundV2020.Failure.Refusal
+        >
+    {
+        .init(
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Reply.ListHeaders.self),
+                HTTP.Reply.JSON(Amazon.SellingPartner.FulfillmentOutboundV2020.GetFeaturesResponse.coder)
+            ),
+            or: Amazon.SellingPartner.FulfillmentOutboundV2020.Failure.refusal
+        )
+    }
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features {
+    public enum Request {}
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Request {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct ListQuery: Hashable, Sendable, Form.Coded {
+        @Named("marketplaceId")
+        public var marketplaceId: String
+
+        public init(marketplaceId: String) {
+            self.marketplaceId = marketplaceId
+        }
+    }
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features {
+    public enum Reply {}
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Reply {
+    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+        public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
+        public var xAmznRequestId: String?
+
+        public init(xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>? = nil, xAmznRequestId: String? = nil) {
+            self.xAmznRateLimitLimit = xAmznRateLimitLimit
+            self.xAmznRequestId = xAmznRequestId
+        }
+    }
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Reply.ListHeaders {
+    public static var names: [String] { ["x-amzn-RateLimit-Limit", "x-amzn-RequestId"] }
+    public static var lists: [String] { [] }
+    public static var prefixes: [String] { [] }
+
+    public init(values: Values, prefixed: [String: [String: String]]) {
+        self.init(xAmznRateLimitLimit: values.xAmznRateLimitLimit, xAmznRequestId: values.xAmznRequestId)
+    }
+
+    public var values: Values { .init(xAmznRateLimitLimit: xAmznRateLimitLimit, xAmznRequestId: xAmznRequestId) }
+
+    public var prefixed: [String: [String: String]] { [:] }
+}
+
+extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Reply.ListHeaders {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct Values: Hashable, Sendable, Form.Coded {
+        @Named("x-amzn-RateLimit-Limit")
+        public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
+        @Named("x-amzn-RequestId")
+        public var xAmznRequestId: String?
+
+        public init(xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>? = nil, xAmznRequestId: String? = nil) {
+            self.xAmznRateLimitLimit = xAmznRateLimitLimit
+            self.xAmznRequestId = xAmznRequestId
+        }
+    }
+}

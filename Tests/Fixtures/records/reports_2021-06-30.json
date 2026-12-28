@@ -1,0 +1,97 @@
+{
+  "calls": {
+    "DELETE /reports/2021-06-30/reports/{reportId}": "report(_:).cancel",
+    "DELETE /reports/2021-06-30/schedules/{reportScheduleId}": "schedule(_:).cancel",
+    "GET /reports/2021-06-30/documents/{reportDocumentId}": "document(_:).get",
+    "GET /reports/2021-06-30/reports": "reports.list",
+    "GET /reports/2021-06-30/reports/{reportId}": "report(_:).get",
+    "GET /reports/2021-06-30/schedules": "schedules.list",
+    "GET /reports/2021-06-30/schedules/{reportScheduleId}": "schedule(_:).get",
+    "POST /reports/2021-06-30/reports": "reports.create",
+    "POST /reports/2021-06-30/schedules": "schedules.create"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Reports.API.Reports.Request.ListQuery.ProcessingStatuses": {
+      "CANCELLED": "cancelled",
+      "DONE": "done",
+      "FATAL": "fatal",
+      "IN_PROGRESS": "inProgress",
+      "IN_QUEUE": "inQueue"
+    },
+    "Amazon.SellingPartner.Reports.API.Schedules.Request.Create.Period": {
+      "P14D": "p14d",
+      "P15D": "p15d",
+      "P18D": "p18d",
+      "P1D": "p1d",
+      "P1M": "p1m",
+      "P2D": "p2d",
+      "P30D": "p30d",
+      "P3D": "p3d",
+      "P7D": "p7d",
+      "PT12H": "pt12h",
+      "PT15M": "pt15m",
+      "PT1H": "pt1h",
+      "PT2H": "pt2h",
+      "PT30M": "pt30m",
+      "PT4H": "pt4h",
+      "PT5M": "pt5m",
+      "PT84H": "pt84h",
+      "PT8H": "pt8h"
+    },
+    "Amazon.SellingPartner.Reports.Report.ProcessingStatus": {
+      "CANCELLED": "cancelled",
+      "DONE": "done",
+      "FATAL": "fatal",
+      "IN_PROGRESS": "inProgress",
+      "IN_QUEUE": "inQueue"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Reports.API.Documents.Reply.GetHeaders",
+    "Amazon.SellingPartner.Reports.API.Documents.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Documents.Request.GetQuery",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.CancelHeaders",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.CancelHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.GetHeaders",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.ListHeaders",
+    "Amazon.SellingPartner.Reports.API.Reports.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Reports.Request.Create",
+    "Amazon.SellingPartner.Reports.API.Reports.Request.ListQuery",
+    "Amazon.SellingPartner.Reports.API.Reports.Request.ListQuery.ProcessingStatuses",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CancelHeaders",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CancelHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.GetHeaders",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.ListHeaders",
+    "Amazon.SellingPartner.Reports.API.Schedules.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Reports.API.Schedules.Request.Create",
+    "Amazon.SellingPartner.Reports.API.Schedules.Request.Create.Period",
+    "Amazon.SellingPartner.Reports.API.Schedules.Request.ListQuery",
+    "Amazon.SellingPartner.Reports.Report.ProcessingStatus"
+  ],
+  "operations": {
+    "DELETE /reports/2021-06-30/reports/{reportId}": "reports.cancel(reportId:)",
+    "DELETE /reports/2021-06-30/schedules/{reportScheduleId}": "schedules.cancel(reportScheduleId:)",
+    "GET /reports/2021-06-30/documents/{reportDocumentId}": "documents.get(reportDocumentId:_:)",
+    "GET /reports/2021-06-30/reports": "reports.list(_:)",
+    "GET /reports/2021-06-30/reports/{reportId}": "reports.get(reportId:)",
+    "GET /reports/2021-06-30/schedules": "schedules.list(_:)",
+    "GET /reports/2021-06-30/schedules/{reportScheduleId}": "schedules.get(reportScheduleId:)",
+    "POST /reports/2021-06-30/reports": "reports.create(_:)",
+    "POST /reports/2021-06-30/schedules": "schedules.create(_:)"
+  },
+  "types": {
+    "CreateReportResponse": "CreateReportResponse",
+    "CreateReportScheduleResponse": "CreateReportScheduleResponse",
+    "GetReportsResponse": "GetReportsResponse",
+    "Report": "Report",
+    "ReportDocument": "ReportDocument",
+    "ReportSchedule": "ReportSchedule",
+    "ReportScheduleList": "ReportScheduleList"
+  }
+}

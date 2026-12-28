@@ -1,0 +1,61 @@
+{
+  "calls": {
+    "DELETE /feeds/2021-06-30/feeds/{feedId}": "feed(_:).cancel",
+    "GET /feeds/2021-06-30/documents/{feedDocumentId}": "document(_:).get",
+    "GET /feeds/2021-06-30/feeds": "feeds.list",
+    "GET /feeds/2021-06-30/feeds/{feedId}": "feed(_:).get",
+    "POST /feeds/2021-06-30/documents": "documents.create",
+    "POST /feeds/2021-06-30/feeds": "feeds.create"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Feeds.API.Feeds.Request.ListQuery.ProcessingStatuses": {
+      "CANCELLED": "cancelled",
+      "DONE": "done",
+      "FATAL": "fatal",
+      "IN_PROGRESS": "inProgress",
+      "IN_QUEUE": "inQueue"
+    },
+    "Amazon.SellingPartner.Feeds.Feed.ProcessingStatus": {
+      "CANCELLED": "cancelled",
+      "DONE": "done",
+      "FATAL": "fatal",
+      "IN_PROGRESS": "inProgress",
+      "IN_QUEUE": "inQueue"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Feeds.API.Documents.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Feeds.API.Documents.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Feeds.API.Documents.Reply.GetHeaders",
+    "Amazon.SellingPartner.Feeds.API.Documents.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Feeds.API.Documents.Request.Create",
+    "Amazon.SellingPartner.Feeds.API.Documents.Request.GetQuery",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.CancelHeaders",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.CancelHeaders.Values",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.GetHeaders",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.ListHeaders",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Request.Create",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Request.ListQuery",
+    "Amazon.SellingPartner.Feeds.API.Feeds.Request.ListQuery.ProcessingStatuses",
+    "Amazon.SellingPartner.Feeds.Feed.ProcessingStatus"
+  ],
+  "operations": {
+    "DELETE /feeds/2021-06-30/feeds/{feedId}": "feeds.cancel(feedId:)",
+    "GET /feeds/2021-06-30/documents/{feedDocumentId}": "documents.get(feedDocumentId:_:)",
+    "GET /feeds/2021-06-30/feeds": "feeds.list(_:)",
+    "GET /feeds/2021-06-30/feeds/{feedId}": "feeds.get(feedId:)",
+    "POST /feeds/2021-06-30/documents": "documents.create(_:)",
+    "POST /feeds/2021-06-30/feeds": "feeds.create(_:)"
+  },
+  "types": {
+    "CreateFeedDocumentResponse": "CreateFeedDocumentResponse",
+    "CreateFeedResponse": "CreateFeedResponse",
+    "Feed": "Feed",
+    "FeedDocument": "FeedDocument",
+    "GetFeedsResponse": "GetFeedsResponse"
+  }
+}

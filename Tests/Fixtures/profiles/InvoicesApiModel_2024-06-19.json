@@ -1,0 +1,155 @@
+{
+  "namespace": "Amazon.SellingPartner.Invoices",
+  "module": "Amazon Selling Partner Invoices",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Invoices Types",
+  "root": "/tax/invoices/2024-06-19",
+  "steps": {
+    "/tax/invoices/2024-06-19/documents/{invoicesDocumentId}": "document",
+    "/tax/invoices/2024-06-19/exports/{exportId}": "export",
+    "/tax/invoices/2024-06-19/governmentInvoiceRequests/{shipmentId}": "governmentInvoiceRequest",
+    "/tax/invoices/2024-06-19/invoices/{invoiceId}": "invoice"
+  },
+  "operations": {
+    "GET /tax/invoices/2024-06-19/attributes": "get",
+    "GET /tax/invoices/2024-06-19/documents/{invoicesDocumentId}": "get",
+    "POST /tax/invoices/2024-06-19/exports": "create",
+    "GET /tax/invoices/2024-06-19/exports": "list",
+    "GET /tax/invoices/2024-06-19/exports/{exportId}": "get",
+    "POST /tax/invoices/2024-06-19/governmentInvoiceRequests": "create",
+    "GET /tax/invoices/2024-06-19/governmentInvoiceRequests": "get",
+    "GET /tax/invoices/2024-06-19/governmentInvoiceRequests/{shipmentId}": "get",
+    "GET /tax/invoices/2024-06-19/invoices": "list",
+    "GET /tax/invoices/2024-06-19/invoices/{invoiceId}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/tax/invoices/2024-06-19/attributes": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/documents/{invoicesDocumentId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/exports": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/exports/{exportId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/governmentInvoiceRequests": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/governmentInvoiceRequests/{shipmentId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/invoices": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tax/invoices/2024-06-19/invoices/{invoiceId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

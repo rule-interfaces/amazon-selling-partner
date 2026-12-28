@@ -1,0 +1,26 @@
+{
+  "calls": {
+    "GET /vendor/directFulfillment/transactions/v1/transactions/{transactionId}": "transaction(_:).get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.Transaction.Status": {
+      "Failure": "failure",
+      "Processing": "processing",
+      "Success": "success"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.API.Transactions.Reply.GetHeaders",
+    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.API.Transactions.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.Transaction.Status"
+  ],
+  "operations": {
+    "GET /vendor/directFulfillment/transactions/v1/transactions/{transactionId}": "transactions.get(transactionId:)"
+  },
+  "types": {
+    "Error": "Error",
+    "GetTransactionResponse": "GetTransactionResponse",
+    "Transaction": "Transaction",
+    "TransactionStatus": "TransactionStatus"
+  }
+}

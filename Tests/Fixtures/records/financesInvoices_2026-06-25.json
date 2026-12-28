@@ -1,0 +1,97 @@
+{
+  "calls": {
+    "GET /finances/invoices/2026-06-25/invoices": "invoices.list",
+    "GET /finances/invoices/2026-06-25/invoices/{invoiceIdentifier}": "invoice(_:).get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceStatus": {
+      "DEDUCTED": "deducted",
+      "IN_PROGRESS": "inProgress",
+      "PAID": "paid",
+      "PARTIALLY_DEDUCTED": "partiallyDeducted",
+      "PARTIALLY_PAID": "partiallyPaid",
+      "REJECTED": "rejected"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceType": {
+      "AP_INVENTORY": "apInventory",
+      "OTHER": "other"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.ItemIdentifierName": {
+      "ASIN": "asin",
+      "EAN": "ean",
+      "EXTERNAL_ID": "externalId",
+      "ISBN": "isbn",
+      "SKU": "sku",
+      "UPC": "upc"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.LineItemType": {
+      "GOODS": "goods",
+      "OTHERS": "others",
+      "SERVICES": "services"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.ServiceChargeType": {
+      "DAMAGE_ALLOWANCE": "damageAllowance",
+      "FBA_INVENTORY_STORAGE_FEE": "fbaInventoryStorageFee",
+      "OTHER": "other",
+      "PRICE_PROTECTION": "priceProtection"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.PartnerMetadata.PartnerType": {
+      "AMAZON": "amazon",
+      "SELLER": "seller",
+      "VENDOR": "vendor"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.RelatedIdentifier.RelatedIdentifierName": {
+      "AGREEMENT_IDS": "agreementIds",
+      "ASN_IDS": "asnIds",
+      "PAYEE_CODE": "payeeCode",
+      "PRODUCT_LINE": "productLine",
+      "PURCHASE_ORDER_IDS": "purchaseOrderIds",
+      "RETURN_IDS": "returnIds",
+      "SHORTAGE_INVOICE_IDS": "shortageInvoiceIds",
+      "UNIQUE_PAYMENT_IDS": "uniquePaymentIds",
+      "VENDOR_CODE": "vendorCode",
+      "WAREHOUSE_ID": "warehouseId"
+    },
+    "Amazon.SellingPartner.FinancesInvoices.VarianceReason.VarianceType": {
+      "OTHER": "other",
+      "PPV": "ppv",
+      "PQV": "pqv"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.GetHeaders",
+    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.ListHeaders",
+    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Request.GetQuery",
+    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Request.ListQuery",
+    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceStatus",
+    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceType",
+    "Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.ItemIdentifierName",
+    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.LineItemType",
+    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.ServiceChargeType",
+    "Amazon.SellingPartner.FinancesInvoices.PartnerMetadata.PartnerType",
+    "Amazon.SellingPartner.FinancesInvoices.RelatedIdentifier.RelatedIdentifierName",
+    "Amazon.SellingPartner.FinancesInvoices.VarianceReason.VarianceType"
+  ],
+  "operations": {
+    "GET /finances/invoices/2026-06-25/invoices": "invoices.list(_:)",
+    "GET /finances/invoices/2026-06-25/invoices/{invoiceIdentifier}": "invoices.get(invoiceIdentifier:_:)"
+  },
+  "types": {
+    "BillingPeriod": "BillingPeriod",
+    "Breakdown": "Breakdown",
+    "Currency": "Currency",
+    "GetInvoiceResponse": "GetInvoiceResponse",
+    "GetInvoicesResponse": "GetInvoicesResponse",
+    "InvoiceHeader": "InvoiceHeader",
+    "InvoiceItem": "InvoiceItem",
+    "ItemIdentifier": "ItemIdentifier",
+    "LineItemContext": "LineItemContext",
+    "MatchingContext": "MatchingContext",
+    "PartnerMetadata": "PartnerMetadata",
+    "RelatedIdentifier": "RelatedIdentifier",
+    "ServiceChargePeriod": "ServiceChargePeriod",
+    "VarianceReason": "VarianceReason"
+  }
+}

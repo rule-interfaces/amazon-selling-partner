@@ -1,0 +1,253 @@
+{
+  "calls": {
+    "GET /vendor/shipping/v1/shipments": "shipments.list",
+    "GET /vendor/shipping/v1/transportLabels": "transportLabels.list",
+    "POST /vendor/shipping/v1/shipmentConfirmations": "shipmentConfirmations.submit",
+    "POST /vendor/shipping/v1/shipments": "shipments.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorShipments.API.TransportLabels.Request.ListQuery.SortOrder": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Amazon.SellingPartner.VendorShipments.ContainerIdentification.ContainerIdentificationType": {
+      "AMZNCC": "amzncc",
+      "BPS": "bps",
+      "CID": "cid",
+      "GTIN": "gtin",
+      "SSCC": "sscc"
+    },
+    "Amazon.SellingPartner.VendorShipments.Containers.ContainerType": {
+      "carton": "carton",
+      "pallet": "pallet"
+    },
+    "Amazon.SellingPartner.VendorShipments.Dimensions.UnitOfMeasure": {
+      "Ft": "ft",
+      "In": "in",
+      "Meter": "meter",
+      "Yard": "yard"
+    },
+    "Amazon.SellingPartner.VendorShipments.Duration.DurationUnit": {
+      "Days": "days",
+      "Months": "months"
+    },
+    "Amazon.SellingPartner.VendorShipments.ImportDetails.HandlingInstructions": {
+      "Food": "food",
+      "Fragile": "fragile",
+      "HandleWithCare": "handleWithCare",
+      "Oversized": "oversized"
+    },
+    "Amazon.SellingPartner.VendorShipments.ImportDetails.MethodOfPayment": {
+      "CollectOnDelivery": "collectOnDelivery",
+      "DefinedByBuyerAndSeller": "definedByBuyerAndSeller",
+      "FOBPortOfCall": "fobPortOfCall",
+      "PaidByBuyer": "paidByBuyer",
+      "PaidBySeller": "paidBySeller",
+      "PrepaidBySeller": "prepaidBySeller"
+    },
+    "Amazon.SellingPartner.VendorShipments.ItemDetails.HandlingCode": {
+      "Food": "food",
+      "Fragile": "fragile",
+      "HandleWithCare": "handleWithCare",
+      "Oversized": "oversized"
+    },
+    "Amazon.SellingPartner.VendorShipments.ItemDetails.LotNumberSourceType": {
+      "FFRN": "ffrn",
+      "GLN": "gln",
+      "URL": "url",
+      "USDA_E": "usdaE"
+    },
+    "Amazon.SellingPartner.VendorShipments.ItemQuantity.UnitOfMeasure": {
+      "Cases": "cases",
+      "Eaches": "eaches"
+    },
+    "Amazon.SellingPartner.VendorShipments.Shipment.CurrentShipmentStatus": {
+      "CarrierAssigned": "carrierAssigned",
+      "Created": "created",
+      "Shipped": "shipped",
+      "TransportationRequested": "transportationRequested"
+    },
+    "Amazon.SellingPartner.VendorShipments.Shipment.ShipmentFreightTerm": {
+      "Collect": "collect",
+      "Prepaid": "prepaid"
+    },
+    "Amazon.SellingPartner.VendorShipments.Shipment.TransactionType": {
+      "Cancel": "cancel",
+      "New": "new"
+    },
+    "Amazon.SellingPartner.VendorShipments.ShipmentConfirmation.ShipmentConfirmationType": {
+      "Original": "original",
+      "Replace": "replace"
+    },
+    "Amazon.SellingPartner.VendorShipments.ShipmentConfirmation.ShipmentStructure": {
+      "LooseAssortmentCase": "looseAssortmentCase",
+      "LooseStandardCase": "looseStandardCase",
+      "MasterCase": "masterCase",
+      "MasterPallet": "masterPallet",
+      "PalletOfItems": "palletOfItems",
+      "PalletizedAssortmentCase": "palletizedAssortmentCase",
+      "PalletizedStandardCase": "palletizedStandardCase"
+    },
+    "Amazon.SellingPartner.VendorShipments.ShipmentConfirmation.ShipmentType": {
+      "LessThanTruckLoad": "lessThanTruckLoad",
+      "SmallParcel": "smallParcel",
+      "TruckLoad": "truckLoad"
+    },
+    "Amazon.SellingPartner.VendorShipments.ShipmentInformation.ShipMode": {
+      "LTL": "ltl",
+      "SmallParcel": "smallParcel"
+    },
+    "Amazon.SellingPartner.VendorShipments.ShipmentStatusDetails.ShipmentStatus": {
+      "CarrierAssigned": "carrierAssigned",
+      "Created": "created",
+      "Shipped": "shipped",
+      "TransportationRequested": "transportationRequested"
+    },
+    "Amazon.SellingPartner.VendorShipments.Stop.FunctionCode": {
+      "FreightPayableAt": "freightPayableAt",
+      "PortOfDischarge": "portOfDischarge",
+      "PortOfLoading": "portOfLoading"
+    },
+    "Amazon.SellingPartner.VendorShipments.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorShipments.TotalWeight.UnitOfMeasure": {
+      "GRAMS": "grams",
+      "KILOGRAMS": "kilograms",
+      "OUNCES": "ounces",
+      "POUNDS": "pounds"
+    },
+    "Amazon.SellingPartner.VendorShipments.TransportationDetails.ShipMode": {
+      "LessThanTruckLoad": "lessThanTruckLoad",
+      "SmallParcel": "smallParcel",
+      "TruckLoad": "truckLoad"
+    },
+    "Amazon.SellingPartner.VendorShipments.TransportationDetails.TransportationMode": {
+      "Air": "air",
+      "Ocean": "ocean",
+      "Road": "road"
+    },
+    "Amazon.SellingPartner.VendorShipments.TransportationDetailsForShipmentConfirmation.TransportationMode": {
+      "Air": "air",
+      "Ocean": "ocean",
+      "Road": "road"
+    },
+    "Amazon.SellingPartner.VendorShipments.Volume.UnitOfMeasure": {
+      "CuFt": "cuFt",
+      "CuIn": "cuIn",
+      "CuM": "cuM",
+      "CuY": "cuY"
+    },
+    "Amazon.SellingPartner.VendorShipments.Weight.UnitOfMeasure": {
+      "G": "g",
+      "Kg": "kg",
+      "Lb": "lb",
+      "Oz": "oz"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorShipments.API.ShipmentConfirmations.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorShipments.API.ShipmentConfirmations.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorShipments.API.ShipmentConfirmations.Request.Submit",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Request.ListQuery",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorShipments.API.Shipments.Request.Submit",
+    "Amazon.SellingPartner.VendorShipments.API.TransportLabels.Reply.ListHeaders",
+    "Amazon.SellingPartner.VendorShipments.API.TransportLabels.Reply.ListHeaders.Values",
+    "Amazon.SellingPartner.VendorShipments.API.TransportLabels.Request.ListQuery",
+    "Amazon.SellingPartner.VendorShipments.API.TransportLabels.Request.ListQuery.SortOrder",
+    "Amazon.SellingPartner.VendorShipments.ContainerIdentification.ContainerIdentificationType",
+    "Amazon.SellingPartner.VendorShipments.Containers.ContainerType",
+    "Amazon.SellingPartner.VendorShipments.Dimensions.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorShipments.Duration.DurationUnit",
+    "Amazon.SellingPartner.VendorShipments.ImportDetails.HandlingInstructions",
+    "Amazon.SellingPartner.VendorShipments.ImportDetails.MethodOfPayment",
+    "Amazon.SellingPartner.VendorShipments.ItemDetails.HandlingCode",
+    "Amazon.SellingPartner.VendorShipments.ItemDetails.LotNumberSourceType",
+    "Amazon.SellingPartner.VendorShipments.ItemQuantity.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorShipments.Shipment.CurrentShipmentStatus",
+    "Amazon.SellingPartner.VendorShipments.Shipment.ShipmentFreightTerm",
+    "Amazon.SellingPartner.VendorShipments.Shipment.TransactionType",
+    "Amazon.SellingPartner.VendorShipments.ShipmentConfirmation.ShipmentConfirmationType",
+    "Amazon.SellingPartner.VendorShipments.ShipmentConfirmation.ShipmentStructure",
+    "Amazon.SellingPartner.VendorShipments.ShipmentConfirmation.ShipmentType",
+    "Amazon.SellingPartner.VendorShipments.ShipmentInformation.ShipMode",
+    "Amazon.SellingPartner.VendorShipments.ShipmentStatusDetails.ShipmentStatus",
+    "Amazon.SellingPartner.VendorShipments.Stop.FunctionCode",
+    "Amazon.SellingPartner.VendorShipments.TaxRegistrationDetails.TaxRegistrationType",
+    "Amazon.SellingPartner.VendorShipments.TotalWeight.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorShipments.TransportationDetails.ShipMode",
+    "Amazon.SellingPartner.VendorShipments.TransportationDetails.TransportationMode",
+    "Amazon.SellingPartner.VendorShipments.TransportationDetailsForShipmentConfirmation.TransportationMode",
+    "Amazon.SellingPartner.VendorShipments.Volume.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorShipments.Weight.UnitOfMeasure"
+  ],
+  "operations": {
+    "GET /vendor/shipping/v1/shipments": "shipments.list(_:)",
+    "GET /vendor/shipping/v1/transportLabels": "transportLabels.list(_:)",
+    "POST /vendor/shipping/v1/shipmentConfirmations": "shipmentConfirmations.submit(_:)",
+    "POST /vendor/shipping/v1/shipments": "shipments.submit(_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "CarrierDetails": "CarrierDetails",
+    "Carton": "Carton",
+    "CartonReferenceDetails": "CartonReferenceDetails",
+    "CollectFreightPickupDetails": "CollectFreightPickupDetails",
+    "ContainerIdentification": "ContainerIdentification",
+    "ContainerItem": "ContainerItem",
+    "ContainerSequenceNumbers": "ContainerSequenceNumbers",
+    "Containers": "Containers",
+    "Dimensions": "Dimensions",
+    "Duration": "Duration",
+    "Error": "Error",
+    "Expiry": "Expiry",
+    "GetShipmentDetailsResponse": "GetShipmentDetailsResponse",
+    "GetShipmentLabels": "GetShipmentLabels",
+    "ImportDetails": "ImportDetails",
+    "InnerContainersDetails": "InnerContainersDetails",
+    "Item": "Item",
+    "ItemDetails": "ItemDetails",
+    "ItemQuantity": "ItemQuantity",
+    "LabelData": "LabelData",
+    "Location": "Location",
+    "Money": "Money",
+    "PackageItemDetails": "PackageItemDetails",
+    "PackedItems": "PackedItems",
+    "Pagination": "Pagination",
+    "Pallet": "Pallet",
+    "PartyIdentification": "PartyIdentification",
+    "PurchaseOrderItems": "PurchaseOrderItems",
+    "PurchaseOrders": "PurchaseOrders",
+    "RegulationReferences": "RegulationReferences",
+    "Route": "Route",
+    "Shipment": "Shipment",
+    "ShipmentConfirmation": "ShipmentConfirmation",
+    "ShipmentDetails": "ShipmentDetails",
+    "ShipmentInformation": "ShipmentInformation",
+    "ShipmentMeasurements": "ShipmentMeasurements",
+    "ShipmentStatusDetails": "ShipmentStatusDetails",
+    "Stop": "Stop",
+    "SubmitShipmentConfirmationsResponse": "SubmitShipmentConfirmationsResponse",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TotalWeight": "TotalWeight",
+    "TransactionReference": "TransactionReference",
+    "TransportLabel": "TransportLabel",
+    "TransportShipmentMeasurements": "TransportShipmentMeasurements",
+    "TransportationDetails": "TransportationDetails",
+    "TransportationDetailsForShipmentConfirmation": "TransportationDetailsForShipmentConfirmation",
+    "TransportationLabels": "TransportationLabels",
+    "VendorDetails": "VendorDetails",
+    "Volume": "Volume",
+    "Weight": "Weight"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentShipping",
+  "module": "Amazon Selling Partner Vendor Direct Fulfillment Shipping",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Shipping Types",
+  "root": "/vendor/directFulfillment/shipping/2021-12-28",
+  "steps": {
+    "/vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "shippingLabel",
+    "/vendor/directFulfillment/shipping/2021-12-28/customerInvoices/{purchaseOrderNumber}": "customerInvoice",
+    "/vendor/directFulfillment/shipping/2021-12-28/packingSlips/{purchaseOrderNumber}": "packingSlip"
+  },
+  "operations": {
+    "GET /vendor/directFulfillment/shipping/2021-12-28/shippingLabels": "list",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shippingLabels": "submit",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "get",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": "create",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shipmentConfirmations": "submit",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/shipmentStatusUpdates": "submit",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices": "list",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices/{purchaseOrderNumber}": "get",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/packingSlips": "list",
+    "GET /vendor/directFulfillment/shipping/2021-12-28/packingSlips/{purchaseOrderNumber}": "get",
+    "POST /vendor/directFulfillment/shipping/2021-12-28/containerLabel": "create"
+  },
+  "corrections": {
+    "paths": {
+      "/vendor/directFulfillment/shipping/2021-12-28/shippingLabels": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/shippingLabels/{purchaseOrderNumber}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/shipmentConfirmations": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/shipmentStatusUpdates": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/customerInvoices": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/customerInvoices/{purchaseOrderNumber}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/packingSlips": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/packingSlips/{purchaseOrderNumber}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/directFulfillment/shipping/2021-12-28/containerLabel": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

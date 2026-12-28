@@ -1,0 +1,128 @@
+{
+  "calls": {
+    "POST /vendor/payments/v1/invoices": "invoices.submit"
+  },
+  "cases": {
+    "Amazon.SellingPartner.VendorInvoices.AdditionalDetails.TypeValue": {
+      "CartonCount": "cartonCount",
+      "LegalTerms": "legalTerms",
+      "OCR": "ocr",
+      "RegulatoryNote": "regulatoryNote",
+      "SUR": "sur",
+      "TaxExemptReason": "taxExemptReason"
+    },
+    "Amazon.SellingPartner.VendorInvoices.AdditionalPartyIdentification.IdentificationType": {
+      "DE_WIDNR": "deWidnr",
+      "FR_SIREN": "frSiren"
+    },
+    "Amazon.SellingPartner.VendorInvoices.AllowanceDetails.TypeValue": {
+      "Defective": "defective",
+      "Discount": "discount",
+      "DiscountIncentive": "discountIncentive",
+      "Promotional": "promotional",
+      "Special": "special",
+      "UnsaleableMerchandise": "unsaleableMerchandise"
+    },
+    "Amazon.SellingPartner.VendorInvoices.ChargeDetails.TypeValue": {
+      "CollectionAndRecyclingService": "collectionAndRecyclingService",
+      "Duty": "duty",
+      "EnvironmentalProtectionService": "environmentalProtectionService",
+      "Freight": "freight",
+      "InsuranceFee": "insuranceFee",
+      "InsurancePlacementCost": "insurancePlacementCost",
+      "Packing": "packing",
+      "Service": "service",
+      "SmallOrder": "smallOrder",
+      "SpecialHandlingService": "specialHandlingService",
+      "TaxCollectedAtSource": "taxCollectedAtSource"
+    },
+    "Amazon.SellingPartner.VendorInvoices.Invoice.InvoiceType": {
+      "CreditNote": "creditNote",
+      "Invoice": "invoice"
+    },
+    "Amazon.SellingPartner.VendorInvoices.InvoiceItem.NetCostUnitOfMeasure": {
+      "GRAMS": "grams",
+      "KILOGRAMS": "kilograms",
+      "OUNCES": "ounces",
+      "POUNDS": "pounds"
+    },
+    "Amazon.SellingPartner.VendorInvoices.ItemQuantity.UnitOfMeasure": {
+      "Cases": "cases",
+      "Eaches": "eaches"
+    },
+    "Amazon.SellingPartner.VendorInvoices.PaymentTerms.TypeValue": {
+      "Basic": "basic",
+      "EndOfMonth": "endOfMonth",
+      "FixedDate": "fixedDate",
+      "LetterofCredit": "letterofCredit",
+      "PaymentDueUponReceiptOfInvoice": "paymentDueUponReceiptOfInvoice",
+      "Proximo": "proximo"
+    },
+    "Amazon.SellingPartner.VendorInvoices.TaxDetails.TaxType": {
+      "CESS": "cess",
+      "CGST": "cgst",
+      "Consumption": "consumption",
+      "DomesticVAT": "domesticVat",
+      "GST": "gst",
+      "IGST": "igst",
+      "MutuallyDefined": "mutuallyDefined",
+      "MwSt.": "mwSt",
+      "PST": "pst",
+      "SGST": "sgst",
+      "ST": "st",
+      "TVA": "tva",
+      "UTGST": "utgst",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorInvoices.TaxRegistrationDetails.TaxRegistrationType": {
+      "GST": "gst",
+      "LocalTaxNumber": "localTaxNumber",
+      "VAT": "vat"
+    },
+    "Amazon.SellingPartner.VendorInvoices.TotalWeight.UnitOfMeasure": {
+      "GRAMS": "grams",
+      "KILOGRAMS": "kilograms",
+      "OUNCES": "ounces",
+      "POUNDS": "pounds"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.VendorInvoices.API.Invoices.Reply.SubmitHeaders",
+    "Amazon.SellingPartner.VendorInvoices.API.Invoices.Reply.SubmitHeaders.Values",
+    "Amazon.SellingPartner.VendorInvoices.API.Invoices.Request.Submit",
+    "Amazon.SellingPartner.VendorInvoices.AdditionalDetails.TypeValue",
+    "Amazon.SellingPartner.VendorInvoices.AdditionalPartyIdentification.IdentificationType",
+    "Amazon.SellingPartner.VendorInvoices.AllowanceDetails.TypeValue",
+    "Amazon.SellingPartner.VendorInvoices.ChargeDetails.TypeValue",
+    "Amazon.SellingPartner.VendorInvoices.Invoice.InvoiceType",
+    "Amazon.SellingPartner.VendorInvoices.InvoiceItem.NetCostUnitOfMeasure",
+    "Amazon.SellingPartner.VendorInvoices.ItemQuantity.UnitOfMeasure",
+    "Amazon.SellingPartner.VendorInvoices.PaymentTerms.TypeValue",
+    "Amazon.SellingPartner.VendorInvoices.TaxDetails.TaxType",
+    "Amazon.SellingPartner.VendorInvoices.TaxRegistrationDetails.TaxRegistrationType",
+    "Amazon.SellingPartner.VendorInvoices.TotalWeight.UnitOfMeasure"
+  ],
+  "operations": {
+    "POST /vendor/payments/v1/invoices": "invoices.submit(_:)"
+  },
+  "types": {
+    "AdditionalDetails": "AdditionalDetails",
+    "AdditionalPartyIdentification": "AdditionalPartyIdentification",
+    "Address": "Address",
+    "AllowanceDetails": "AllowanceDetails",
+    "ChargeDetails": "ChargeDetails",
+    "CreditNoteDetails": "CreditNoteDetails",
+    "Error": "Error",
+    "Invoice": "Invoice",
+    "InvoiceItem": "InvoiceItem",
+    "ItemQuantity": "ItemQuantity",
+    "Money": "Money",
+    "PartyIdentification": "PartyIdentification",
+    "PaymentTerms": "PaymentTerms",
+    "SubmitInvoicesResponse": "SubmitInvoicesResponse",
+    "TaxDetails": "TaxDetails",
+    "TaxRegistrationDetails": "TaxRegistrationDetails",
+    "TotalWeight": "TotalWeight",
+    "TransactionId": "TransactionId"
+  }
+}

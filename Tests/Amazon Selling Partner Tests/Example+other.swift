@@ -1,0 +1,28 @@
+extension Example {
+    static let other: Set<String> = [
+        "POST /feeds/2021-06-30/feeds 202 x-amzn-api-sandbox body 2",
+        "POST /shipping/v1/shipments 200 x-amzn-api-sandbox body",
+        "POST /shipping/v1/purchaseShipment 200 x-amzn-api-sandbox body",
+        "POST /vendor/directFulfillment/shipping/v1/shipmentStatusUpdates 202 x-amzn-api-sandbox body",
+        "DELETE /notifications/v1/subscriptions/{notificationType}/{subscriptionId} 200 by property",
+        "POST /notifications/v1/subscriptions/{notificationType}/testNotification 200 by property",
+        "DELETE /notifications/v1/destinations/{destinationId} 200 by property",
+        "GET /sales/v1/orderMetrics 200 by property",
+        "GET /vendor/directFulfillment/shipping/2021-12-28/customerInvoices 200 by property",
+        "POST /vendor/shipping/v1/shipmentConfirmations 202 application/json",
+        "POST /shipping/v1/shipments 200 application/json",
+        "GET /shipping/v1/shipments/{shipmentId} 200 application/json",
+        "POST /shipping/v1/shipments/{shipmentId}/purchaseLabels 200 application/json",
+        "POST /shipping/v1/shipments/{shipmentId}/containers/{trackingId}/label 200 application/json",
+        "POST /shipping/v1/purchaseShipment 200 application/json",
+        "POST /shipping/v1/rates 200 application/json",
+        "GET /shipping/v1/account 200 application/json",
+        "GET /shipping/v1/tracking/{trackingId} 200 application/json",
+        "GET /vendor/orders/v1/purchaseOrders 200 by property",
+        "POST /fba/outbound/2020-07-01/deliveryOffers 200 by property",
+        "GET /fba/outbound/2020-07-01/tracking 200 by property",
+        "GET /catalog/2020-12-01/items 200 application/json",
+        "GET /catalog/2020-12-01/items/{asin} 200 application/json",
+        "GET /vendor/shipping/v1/shipments 200 application/json",
+    ]
+}

@@ -1,0 +1,254 @@
+{
+  "calls": {
+    "GET /products/pricing/v0/competitivePrice": "competitivePrice.get",
+    "GET /products/pricing/v0/items/{Asin}/offers": "item(_:).offers.get",
+    "GET /products/pricing/v0/listings/{SellerSKU}/offers": "listing(_:).offers.get",
+    "GET /products/pricing/v0/price": "price.get",
+    "POST /batches/products/pricing/v0/itemOffers": "batches.products.pricing.v0.itemOffers.get",
+    "POST /batches/products/pricing/v0/listingOffers": "batches.products.pricing.v0.listingOffers.get"
+  },
+  "cases": {
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Request.GetQuery.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Request.GetQuery.ItemType": {
+      "Asin": "asin",
+      "Sku": "sku"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Request.GetQuery.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Request.GetQuery.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Request.GetQuery.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Request.GetQuery.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery.ItemType": {
+      "Asin": "asin",
+      "Sku": "sku"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery.OfferType": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.BuyBoxPriceType.OfferType": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.CompetitivePriceType.OfferType": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.DetailedShippingTimeType.AvailabilityType": {
+      "FUTURE_WITHOUT_DATE": "futureWithoutDate",
+      "FUTURE_WITH_DATE": "futureWithDate",
+      "NOW": "now"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.GetOffersResult.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ItemIdentifier.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequest.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequest.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequest.Method": {
+      "DELETE": "delete",
+      "GET": "get",
+      "PATCH": "patch",
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequestParams.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequestParams.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequest.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequest.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequest.Method": {
+      "DELETE": "delete",
+      "GET": "get",
+      "PATCH": "patch",
+      "POST": "post",
+      "PUT": "put"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequestParams.CustomerType": {
+      "Business": "business",
+      "Consumer": "consumer"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequestParams.ItemCondition": {
+      "Club": "club",
+      "Collectible": "collectible",
+      "New": "new",
+      "Refurbished": "refurbished",
+      "Used": "used"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.LowestPriceType.OfferType": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.OfferCountType.FulfillmentChannel": {
+      "Amazon": "amazon",
+      "Merchant": "merchant"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.OfferDetail.OfferType": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    },
+    "Amazon.SellingPartner.ProductPricingV0.OfferType.OfferTypeValue": {
+      "B2B": "b2b",
+      "B2C": "b2c"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.ProductPricingV0.API.Batches.Products.Pricing.V0.ItemOffers.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricingV0.API.Batches.Products.Pricing.V0.ItemOffers.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricingV0.API.Batches.Products.Pricing.V0.ItemOffers.Request.Get",
+    "Amazon.SellingPartner.ProductPricingV0.API.Batches.Products.Pricing.V0.ListingOffers.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricingV0.API.Batches.Products.Pricing.V0.ListingOffers.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricingV0.API.Batches.Products.Pricing.V0.ListingOffers.Request.Get",
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Request.GetQuery",
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Request.GetQuery.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.API.CompetitivePrice.Request.GetQuery.ItemType",
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Request.GetQuery",
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Request.GetQuery.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.API.Items.Offers.Request.GetQuery.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Request.GetQuery",
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Request.GetQuery.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.API.Listings.Offers.Request.GetQuery.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Reply.GetHeaders",
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery",
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery.ItemType",
+    "Amazon.SellingPartner.ProductPricingV0.API.Price.Request.GetQuery.OfferType",
+    "Amazon.SellingPartner.ProductPricingV0.BuyBoxPriceType.OfferType",
+    "Amazon.SellingPartner.ProductPricingV0.CompetitivePriceType.OfferType",
+    "Amazon.SellingPartner.ProductPricingV0.DetailedShippingTimeType.AvailabilityType",
+    "Amazon.SellingPartner.ProductPricingV0.GetOffersResult.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.ItemIdentifier.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequest.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequest.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequest.Method",
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequestParams.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.ItemOffersRequestParams.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequest.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequest.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequest.Method",
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequestParams.CustomerType",
+    "Amazon.SellingPartner.ProductPricingV0.ListingOffersRequestParams.ItemCondition",
+    "Amazon.SellingPartner.ProductPricingV0.LowestPriceType.OfferType",
+    "Amazon.SellingPartner.ProductPricingV0.OfferCountType.FulfillmentChannel",
+    "Amazon.SellingPartner.ProductPricingV0.OfferDetail.OfferType",
+    "Amazon.SellingPartner.ProductPricingV0.OfferType.OfferTypeValue"
+  ],
+  "operations": {
+    "GET /products/pricing/v0/competitivePrice": "competitivePrice.get(_:)",
+    "GET /products/pricing/v0/items/{Asin}/offers": "items.offers.get(asin:_:)",
+    "GET /products/pricing/v0/listings/{SellerSKU}/offers": "listings.offers.get(sellerSku:_:)",
+    "GET /products/pricing/v0/price": "price.get(_:)",
+    "POST /batches/products/pricing/v0/itemOffers": "batches.products.pricing.v0.itemOffers.get(_:)",
+    "POST /batches/products/pricing/v0/listingOffers": "batches.products.pricing.v0.listingOffers.get(_:)"
+  },
+  "types": {
+    "ASINIdentifier": "ASINIdentifier",
+    "BuyBoxPriceType": "BuyBoxPriceType",
+    "CompetitivePriceType": "CompetitivePriceType",
+    "CompetitivePricingType": "CompetitivePricingType",
+    "DetailedShippingTimeType": "DetailedShippingTimeType",
+    "Error": "Error",
+    "GetItemOffersBatchResponse": "GetItemOffersBatchResponse",
+    "GetListingOffersBatchResponse": "GetListingOffersBatchResponse",
+    "GetOffersHttpStatusLine": "GetOffersHttpStatusLine",
+    "GetOffersResponse": "GetOffersResponse",
+    "GetOffersResult": "GetOffersResult",
+    "GetPricingResponse": "GetPricingResponse",
+    "HttpResponseHeaders": "HttpResponseHeaders",
+    "IdentifierType": "IdentifierType",
+    "ItemIdentifier": "ItemIdentifier",
+    "ItemOffersRequest": "ItemOffersRequest",
+    "ItemOffersRequestParams": "ItemOffersRequestParams",
+    "ItemOffersResponse": "ItemOffersResponse",
+    "ListingOffersRequest": "ListingOffersRequest",
+    "ListingOffersRequestParams": "ListingOffersRequestParams",
+    "ListingOffersResponse": "ListingOffersResponse",
+    "LowestPriceType": "LowestPriceType",
+    "MoneyType": "MoneyType",
+    "OfferCountType": "OfferCountType",
+    "OfferDetail": "OfferDetail",
+    "OfferListingCountType": "OfferListingCountType",
+    "OfferType": "OfferType",
+    "Points": "Points",
+    "Price": "Price",
+    "PriceType": "PriceType",
+    "PrimeInformationType": "PrimeInformationType",
+    "Product": "Product",
+    "QuantityDiscountPriceType": "QuantityDiscountPriceType",
+    "SalesRankType": "SalesRankType",
+    "SellerFeedbackType": "SellerFeedbackType",
+    "SellerSKUIdentifier": "SellerSKUIdentifier",
+    "ShipsFromType": "ShipsFromType",
+    "Summary": "Summary"
+  }
+}

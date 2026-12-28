@@ -1,0 +1,133 @@
+{
+  "calls": {
+    "GET /shipping/v1/account": "account.get",
+    "GET /shipping/v1/shipments/{shipmentId}": "shipment(_:).get",
+    "GET /shipping/v1/tracking/{trackingId}": "trackingId(_:).get",
+    "POST /shipping/v1/purchaseShipment": "purchaseShipment.callAsFunction",
+    "POST /shipping/v1/rates": "rates.get",
+    "POST /shipping/v1/shipments": "shipments.create",
+    "POST /shipping/v1/shipments/{shipmentId}/cancel": "shipment(_:).cancel",
+    "POST /shipping/v1/shipments/{shipmentId}/containers/{trackingId}/label": "shipment(_:).container(_:).label",
+    "POST /shipping/v1/shipments/{shipmentId}/purchaseLabels": "shipment(_:).purchaseLabels"
+  },
+  "cases": {
+    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction.ServiceType": {
+      "Amazon Shipping Ground": "amazonShippingGround",
+      "Amazon Shipping Premium": "amazonShippingPremium",
+      "Amazon Shipping Standard": "amazonShippingStandard"
+    },
+    "Amazon.SellingPartner.Shipping.API.Rates.Request.Get.ServiceTypes": {
+      "Amazon Shipping Ground": "amazonShippingGround",
+      "Amazon Shipping Premium": "amazonShippingPremium",
+      "Amazon Shipping Standard": "amazonShippingStandard"
+    },
+    "Amazon.SellingPartner.Shipping.AcceptedRate.ServiceType": {
+      "Amazon Shipping Ground": "amazonShippingGround",
+      "Amazon Shipping Premium": "amazonShippingPremium",
+      "Amazon Shipping Standard": "amazonShippingStandard"
+    },
+    "Amazon.SellingPartner.Shipping.Dimensions.Unit": {
+      "CM": "cm",
+      "IN": "in"
+    },
+    "Amazon.SellingPartner.Shipping.Rate.ServiceType": {
+      "Amazon Shipping Ground": "amazonShippingGround",
+      "Amazon Shipping Premium": "amazonShippingPremium",
+      "Amazon Shipping Standard": "amazonShippingStandard"
+    },
+    "Amazon.SellingPartner.Shipping.ServiceRate.ServiceType": {
+      "Amazon Shipping Ground": "amazonShippingGround",
+      "Amazon Shipping Premium": "amazonShippingPremium",
+      "Amazon Shipping Standard": "amazonShippingStandard"
+    },
+    "Amazon.SellingPartner.Shipping.Weight.Unit": {
+      "g": "g",
+      "kg": "kg",
+      "lb": "lb",
+      "oz": "oz"
+    }
+  },
+  "nested": [
+    "Amazon.SellingPartner.Shipping.API.Account.Reply.GetHeaders",
+    "Amazon.SellingPartner.Shipping.API.Account.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.Reply.CallAsFunctionHeaders",
+    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction",
+    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction.ServiceType",
+    "Amazon.SellingPartner.Shipping.API.Rates.Reply.GetHeaders",
+    "Amazon.SellingPartner.Shipping.API.Rates.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.Rates.Request.Get",
+    "Amazon.SellingPartner.Shipping.API.Rates.Request.Get.ServiceTypes",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Containers.Reply.LabelHeaders",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Containers.Reply.LabelHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Containers.Request.Label",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CancelHeaders",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CancelHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CreateHeaders",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CreateHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.GetHeaders",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.PurchaseLabelsHeaders",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.PurchaseLabelsHeaders.Values",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Request.Create",
+    "Amazon.SellingPartner.Shipping.API.Shipments.Request.PurchaseLabels",
+    "Amazon.SellingPartner.Shipping.API.Tracking.Reply.GetHeaders",
+    "Amazon.SellingPartner.Shipping.API.Tracking.Reply.GetHeaders.Values",
+    "Amazon.SellingPartner.Shipping.AcceptedRate.ServiceType",
+    "Amazon.SellingPartner.Shipping.Dimensions.Unit",
+    "Amazon.SellingPartner.Shipping.Rate.ServiceType",
+    "Amazon.SellingPartner.Shipping.ServiceRate.ServiceType",
+    "Amazon.SellingPartner.Shipping.Weight.Unit"
+  ],
+  "operations": {
+    "GET /shipping/v1/account": "account.get()",
+    "GET /shipping/v1/shipments/{shipmentId}": "shipments.get(shipmentId:)",
+    "GET /shipping/v1/tracking/{trackingId}": "tracking.get(trackingId:)",
+    "POST /shipping/v1/purchaseShipment": "purchaseShipment.callAsFunction(_:)",
+    "POST /shipping/v1/rates": "rates.get(_:)",
+    "POST /shipping/v1/shipments": "shipments.create(_:)",
+    "POST /shipping/v1/shipments/{shipmentId}/cancel": "shipments.cancel(shipmentId:)",
+    "POST /shipping/v1/shipments/{shipmentId}/containers/{trackingId}/label": "shipments.containers.label(shipmentId:trackingId:_:)",
+    "POST /shipping/v1/shipments/{shipmentId}/purchaseLabels": "shipments.purchaseLabels(shipmentId:_:)"
+  },
+  "types": {
+    "AcceptedRate": "AcceptedRate",
+    "Account": "Account",
+    "Address": "Address",
+    "CancelShipmentResponse": "CancelShipmentResponse",
+    "Container": "Container",
+    "ContainerItem": "ContainerItem",
+    "ContainerSpecification": "ContainerSpecification",
+    "CreateShipmentResponse": "CreateShipmentResponse",
+    "CreateShipmentResult": "CreateShipmentResult",
+    "Currency": "Currency",
+    "Dimensions": "Dimensions",
+    "Error": "Error",
+    "Event": "Event",
+    "GetAccountResponse": "GetAccountResponse",
+    "GetRatesResponse": "GetRatesResponse",
+    "GetRatesResult": "GetRatesResult",
+    "GetShipmentResponse": "GetShipmentResponse",
+    "GetTrackingInformationResponse": "GetTrackingInformationResponse",
+    "Label": "Label",
+    "LabelResult": "LabelResult",
+    "LabelSpecification": "LabelSpecification",
+    "Location": "Location",
+    "Party": "Party",
+    "PurchaseLabelsResponse": "PurchaseLabelsResponse",
+    "PurchaseLabelsResult": "PurchaseLabelsResult",
+    "PurchaseShipmentResponse": "PurchaseShipmentResponse",
+    "PurchaseShipmentResult": "PurchaseShipmentResult",
+    "Rate": "Rate",
+    "RetrieveShippingLabelResponse": "RetrieveShippingLabelResponse",
+    "RetrieveShippingLabelResult": "RetrieveShippingLabelResult",
+    "ServiceRate": "ServiceRate",
+    "Shipment": "Shipment",
+    "ShipmentAddress": "ShipmentAddress",
+    "ShippingPromiseSet": "ShippingPromiseSet",
+    "TimeRange": "TimeRange",
+    "TrackingInformation": "TrackingInformation",
+    "TrackingSummary": "TrackingSummary",
+    "Weight": "Weight"
+  }
+}

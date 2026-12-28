@@ -1,0 +1,27 @@
+{
+  "namespace": "Amazon.SellingPartner.Tracking",
+  "module": "Amazon Selling Partner Tracking",
+  "outer": "Amazon Selling Partner",
+  "typesModule": "Amazon Selling Partner Tracking Types",
+  "root": "/tracking/2026-01-30",
+  "operations": {
+    "GET /tracking/2026-01-30/shipments/track": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/tracking/2026-01-30/shipments/track": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
