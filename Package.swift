@@ -90,9 +90,8 @@ let package = Package(
         .trait(name: "Generator", description: "Amazon Selling Partner Generator: writes the Generated folders from the pinned descriptions"),
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-interfaces/amazon-login", branch: "main"),
+        .package(url: "https://github.com/rule-interfaces/amazon-login", branch: "main", traits: [.trait(name: "HTTPClient", condition: .when(traits: ["HTTPClient"]))]),
         .package(url: "https://github.com/rule-codes/amazon-publications", branch: "main"),
-        .package(url: "https://github.com/rule-codes/amazon-signature", branch: "main"),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/clock", branch: "main"),
         .package(url: "https://github.com/rule-codes/coder", branch: "main", traits: ["Macros", "Syntax"]),
@@ -111,7 +110,6 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/ietf-rfc-3986", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-4648", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-6749", branch: "main"),
-        .package(url: "https://github.com/rule-codes/ietf-rfc-6750", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-9110", branch: "main"),
         .package(url: "https://github.com/rule-codes/interface", branch: "main"),
         .package(url: "https://github.com/rule-codes/json", branch: "main", traits: ["Decimal", "IETF_RFC_3339", "IETF_RFC_3986", "IETF_RFC_4648", "Macros"]),
@@ -2501,17 +2499,14 @@ let package = Package(
             dependencies: [
                 .target(name: "Amazon Selling Partner"),
                 .product(name: "Amazon Login", package: "amazon-login", condition: .when(traits: ["HTTPClient"])),
-                .product(name: "Amazon Signature", package: "amazon-signature", condition: .when(traits: ["HTTPClient"])),
-                .product(name: "Byte", package: "byte", condition: .when(traits: ["HTTPClient"])),
+                .product(name: "Amazon Login HTTP Client", package: "amazon-login", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "Clock Concurrency", package: "clock", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP", package: "http", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP Client", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP Client Interface", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986", condition: .when(traits: ["HTTPClient"])),
-                .product(name: "IETF RFC 6750", package: "ietf-rfc-6750", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "OAuth", package: "oauth", condition: .when(traits: ["HTTPClient"])),
-                .product(name: "Time", package: "time", condition: .when(traits: ["HTTPClient"])),
             ]
         ),
         .target(
