@@ -43,11 +43,11 @@ extension AmazonSellingPartnerWarehousingAndDistributionContracts.API {
             func cancel(
                 orderId: String
             ) async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders, JSON>
+                -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders, HTTP.Reply.Nothing>
             func confirm(
                 orderId: String
             ) async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders, JSON>
+                -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders, HTTP.Reply.Nothing>
         }
     }
 }
@@ -141,12 +141,12 @@ extension AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrd
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders>, HTTP.Reply.JSON<JSON.Codec>>,
+            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders>, HTTP.Reply.Nothing>,
             Amazon.SellingPartner.WarehousingAndDistribution.Failure.Refusal
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders.self), HTTP.Reply.JSON(JSON.coder)),
+            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders.self), HTTP.Reply.Nothing()),
             or: Amazon.SellingPartner.WarehousingAndDistribution.Failure.refusal
         )
     }
@@ -163,12 +163,12 @@ extension AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrd
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders>, HTTP.Reply.JSON<JSON.Codec>>,
+            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders>, HTTP.Reply.Nothing>,
             Amazon.SellingPartner.WarehousingAndDistribution.Failure.Refusal
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders.self), HTTP.Reply.JSON(JSON.coder)),
+            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders.self), HTTP.Reply.Nothing()),
             or: Amazon.SellingPartner.WarehousingAndDistribution.Failure.refusal
         )
     }

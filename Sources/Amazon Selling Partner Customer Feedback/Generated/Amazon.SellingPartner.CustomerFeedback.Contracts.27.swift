@@ -14,7 +14,7 @@ extension Amazon.SellingPartner.CustomerFeedback.Path.BrowseNode.Returns {
 }
 
 extension Amazon.SellingPartner.CustomerFeedback.Path.BrowseNode.Returns.Topics {
-    public func get(marketplaceId: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> AmazonSellingPartnerCustomerFeedbackContracts.API.BrowseNodes.Returns.Topics.Reply.GetReply {
+    public func get(marketplaceId: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> Amazon.SellingPartner.CustomerFeedback.BrowseNodeReturnTopicsResponse? {
         try await self.contract.browseNodes.returns.topics.get(
             browseNodeId: self.browseNodeId,
             AmazonSellingPartnerCustomerFeedbackContracts.API.BrowseNodes.Returns.Topics.Request.GetQuery(marketplaceId: marketplaceId)
@@ -24,10 +24,7 @@ extension Amazon.SellingPartner.CustomerFeedback.Path.BrowseNode.Returns.Topics 
     public func getReply(
         marketplaceId: String
     ) async throws(Amazon.SellingPartner.CustomerFeedback.Failure)
-        -> HTTP.Reply.Message<
-            AmazonSellingPartnerCustomerFeedbackContracts.API.BrowseNodes.Returns.Topics.Reply.GetHeaders,
-            AmazonSellingPartnerCustomerFeedbackContracts.API.BrowseNodes.Returns.Topics.Reply.GetReply
-        >
+        -> HTTP.Reply.Message<AmazonSellingPartnerCustomerFeedbackContracts.API.BrowseNodes.Returns.Topics.Reply.GetHeaders, Amazon.SellingPartner.CustomerFeedback.BrowseNodeReturnTopicsResponse?>
     {
         try await self.contract.browseNodes.returns.topics.get(
             browseNodeId: self.browseNodeId,

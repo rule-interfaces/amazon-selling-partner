@@ -9,7 +9,7 @@ public import HTTP
 public import HTTP_Router
 public import HTTP_Router_Form
 public import HTTP_Router_Interface
-public import HTTP_Router_JSON
+import HTTP_Router_JSON
 public import HTTP_Router_Reply
 public import IETF_RFC_9110
 public import Interface
@@ -24,7 +24,7 @@ extension AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications
             func callAsFunction(
                 _ request: AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.RequestValues.CallAsFunction
             ) async throws(Amazon.SellingPartner.ApplicationIntegrations.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.Reply.CallAsFunctionHeaders, JSON>
+                -> HTTP.Reply.Message<AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.Reply.CallAsFunctionHeaders, HTTP.Reply.Nothing>
         }
     }
 }
@@ -41,15 +41,12 @@ extension AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<
-                HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.Reply.CallAsFunctionHeaders>,
-                HTTP.Reply.JSON<JSON.Codec>
-            >,
+            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.Reply.CallAsFunctionHeaders>, HTTP.Reply.Nothing>,
             Amazon.SellingPartner.ApplicationIntegrations.Failure.Refusal
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.Reply.CallAsFunctionHeaders.self), HTTP.Reply.JSON(JSON.coder)),
+            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Deletion.Reply.CallAsFunctionHeaders.self), HTTP.Reply.Nothing()),
             or: Amazon.SellingPartner.ApplicationIntegrations.Failure.refusal
         )
     }
