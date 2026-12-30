@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Replenishment",
   "module": "Amazon Selling Partner Replenishment",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Replenishment Types",
   "root": "/replenishment/2022-11-07",
   "operations": {

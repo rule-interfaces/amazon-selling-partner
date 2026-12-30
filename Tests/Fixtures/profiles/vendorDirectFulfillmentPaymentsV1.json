@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentPayments",
   "module": "Amazon Selling Partner Vendor Direct Fulfillment Payments",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Payments Types",
   "root": "/vendor/directFulfillment/payments/v1",
   "operations": {

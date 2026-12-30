@@ -9,7 +9,6 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 ## Install
 
 - `.package(url: "https://github.com/rule-interfaces/amazon-selling-partner", branch: "main")`
-- `.product(name: "Amazon Selling Partner", package: "amazon-selling-partner")`
 - `.product(name: "Amazon Selling Partner Action Items", package: "amazon-selling-partner")`
 - `.product(name: "Amazon Selling Partner Action Plans", package: "amazon-selling-partner")`
 - `.product(name: "Amazon Selling Partner Warehousing and Distribution", package: "amazon-selling-partner")`

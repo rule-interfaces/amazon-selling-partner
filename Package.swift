@@ -12,7 +12,6 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Amazon Selling Partner", targets: ["Amazon Selling Partner"]),
         .library(name: "Amazon Selling Partner Action Items", targets: ["Amazon Selling Partner Action Items"]),
         .library(name: "Amazon Selling Partner Action Plans", targets: ["Amazon Selling Partner Action Plans"]),
         .library(name: "Amazon Selling Partner Warehousing and Distribution", targets: ["Amazon Selling Partner Warehousing and Distribution"]),
@@ -91,7 +90,6 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/rule-interfaces/amazon-login", branch: "main", traits: ["SellingPartner", .trait(name: "HTTPClient", condition: .when(traits: ["HTTPClient"]))]),
-        .package(url: "https://github.com/rule-codes/amazon-publications", branch: "main"),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/clock", branch: "main"),
         .package(url: "https://github.com/rule-codes/coder", branch: "main", traits: ["Macros", "Syntax"]),
@@ -123,23 +121,9 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "Amazon Selling Partner",
-            dependencies: [
-                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
-                .product(name: "Amazon", package: "amazon-publications"),
-                .product(name: "Coder", package: "coder"),
-                .product(name: "Decimal", package: "decimal"),
-                .product(name: "HTTP", package: "http"),
-                .product(name: "HTTP Router", package: "http-router"),
-                .product(name: "HTTP Router Interface", package: "http-router"),
-                .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
-                .product(name: "Interface", package: "interface"),
-            ]
-        ),
-        .target(
             name: "Amazon Selling Partner Action Items Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -179,7 +163,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Action Plans Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -217,7 +201,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Warehousing and Distribution Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -255,7 +239,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner A Plus Content Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -290,7 +274,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Application Integrations Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -322,7 +306,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Application Management Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner")
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login")
             ]
         ),
         .target(
@@ -347,7 +331,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Catalog Items V2020 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -378,7 +362,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Catalog Items Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -412,7 +396,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Customer Feedback Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -446,7 +430,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Data Kiosk Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -484,7 +468,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Delivery Shipment Invoicing Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -519,7 +503,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Easy Ship Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -554,7 +538,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner FBA Inbound Eligibility Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -585,7 +569,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner FBA Inventory Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -623,7 +607,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Feeds Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -661,7 +645,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Finance Remittance Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -696,7 +680,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Finances Invoices Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -734,7 +718,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Finances V0 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -772,7 +756,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Finances Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -810,7 +794,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Transfers Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -849,7 +833,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Fulfillment Inbound V0 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -887,7 +871,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Fulfillment Inbound Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -926,7 +910,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Fulfillment Outbound V2020 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -964,7 +948,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Fulfillment Outbound Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1002,7 +986,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Invoices Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1040,7 +1024,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Listings Items V2020 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1072,7 +1056,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Listings Items Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1110,7 +1094,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Listings Restrictions Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
@@ -1144,7 +1128,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Merchant Fulfillment Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1180,7 +1164,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Messaging V1 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1215,7 +1199,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Messaging Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1250,7 +1234,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Notifications Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1282,7 +1266,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Orders V0 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1317,7 +1301,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Orders Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1355,7 +1339,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Product Fees Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1391,7 +1375,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Product Pricing V0 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1427,7 +1411,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Product Pricing Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Decimal", package: "json"),
@@ -1460,7 +1444,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Product Type Definitions Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1491,7 +1475,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Promotions Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1529,7 +1513,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Replenishment Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1565,7 +1549,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Reports Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1603,7 +1587,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Sales Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1634,7 +1618,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Seller Wallet Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1673,7 +1657,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Sellers Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1704,7 +1688,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Services Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1743,7 +1727,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Shipment Invoicing Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1781,7 +1765,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Shipping Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1820,7 +1804,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Solicitations Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1851,7 +1835,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Supply Sources Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1883,7 +1867,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Support Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -1918,7 +1902,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Tokens Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1950,7 +1934,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Tracking Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -1981,7 +1965,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Uploads Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2012,7 +1996,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vehicles Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2043,7 +2027,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Inventory Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2075,7 +2059,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Orders V1 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2113,7 +2097,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Orders Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2151,7 +2135,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Payments Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2186,7 +2170,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Sandbox Data Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2214,7 +2198,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Shipping V1 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2252,7 +2236,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Shipping Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2290,7 +2274,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Transactions V1 Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2321,7 +2305,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Direct Fulfillment Transactions Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2352,7 +2336,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Invoices Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2387,7 +2371,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Orders Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2425,7 +2409,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Shipments Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
@@ -2463,7 +2447,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner Vendor Transaction Status Types",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
@@ -2494,7 +2478,7 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner HTTP Client",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "Amazon Login", package: "amazon-login", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "Amazon Login HTTP Client", package: "amazon-login", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "Clock Concurrency", package: "clock", condition: .when(traits: ["HTTPClient"])),
@@ -2509,7 +2493,6 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner GS1",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
                 .target(name: "Amazon Selling Partner Catalog Items"),
                 .target(name: "Amazon Selling Partner Catalog Items V2020"),
                 .target(name: "Amazon Selling Partner Finances Invoices"),
@@ -2606,7 +2589,6 @@ let package = Package(
         .testTarget(
             name: "Amazon Selling Partner Tests",
             dependencies: [
-                .target(name: "Amazon Selling Partner"),
                 .target(name: "Amazon Selling Partner A Plus Content"),
                 .target(name: "Amazon Selling Partner Action Items"),
                 .target(name: "Amazon Selling Partner Action Plans"),
@@ -2675,6 +2657,7 @@ let package = Package(
                 .target(name: "Amazon Selling Partner Vendor Transaction Status"),
                 .target(name: "Amazon Selling Partner Warehousing and Distribution"),
                 .product(name: "Amazon Login", package: "amazon-login", condition: .when(traits: ["HTTPClient"])),
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Byte", package: "byte"),
                 .product(name: "Clock Concurrency", package: "clock", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "File System", package: "file-system"),

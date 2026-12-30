@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Finances",
   "module": "Amazon Selling Partner Finances",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Finances Types",
   "root": "/finances/2024-06-19",
   "operations": {

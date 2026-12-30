@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.DataKiosk",
   "module": "Amazon Selling Partner Data Kiosk",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Data Kiosk Types",
   "root": "/dataKiosk/2023-11-15",
   "steps": {

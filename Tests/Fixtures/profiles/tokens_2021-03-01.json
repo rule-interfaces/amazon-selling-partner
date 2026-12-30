@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Tokens",
   "module": "Amazon Selling Partner Tokens",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Tokens Types",
   "root": "/tokens/2021-03-01",
   "operations": {

@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.DeliveryShipmentInvoicing",
   "module": "Amazon Selling Partner Delivery Shipment Invoicing",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Delivery Shipment Invoicing Types",
   "root": "/delivery/2022-07-01",
   "operations": {

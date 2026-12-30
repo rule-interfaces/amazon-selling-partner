@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.EasyShip",
   "module": "Amazon Selling Partner Easy Ship",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Easy Ship Types",
   "root": "/easyShip/2022-03-23",
   "operations": {

@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Messaging",
   "module": "Amazon Selling Partner Messaging",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Messaging Types",
   "root": "/messaging/2026-04-20",
   "steps": {

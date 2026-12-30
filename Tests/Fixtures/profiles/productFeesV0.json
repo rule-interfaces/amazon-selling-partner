@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ProductFees",
   "module": "Amazon Selling Partner Product Fees",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Product Fees Types",
   "root": "/products/fees/v0",
   "steps": {

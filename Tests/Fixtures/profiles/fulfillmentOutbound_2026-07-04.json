@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.FulfillmentOutbound",
   "module": "Amazon Selling Partner Fulfillment Outbound",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Fulfillment Outbound Types",
   "root": "/fulfillment/outbound/2026-07-04",
   "steps": {

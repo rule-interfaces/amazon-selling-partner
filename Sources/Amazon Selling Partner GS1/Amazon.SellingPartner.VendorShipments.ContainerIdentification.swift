@@ -1,5 +1,4 @@
 #if GS1
-    public import Amazon_Selling_Partner
     public import Amazon_Selling_Partner_Vendor_Shipments
     public import GS1_General_Specifications_Standard
 

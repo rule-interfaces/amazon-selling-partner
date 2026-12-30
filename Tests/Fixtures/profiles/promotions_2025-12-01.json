@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Promotions",
   "module": "Amazon Selling Partner Promotions",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Promotions Types",
   "root": "/promotions/2025-12-01",
   "steps": {

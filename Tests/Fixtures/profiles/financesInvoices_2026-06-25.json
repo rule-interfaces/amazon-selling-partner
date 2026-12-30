@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.FinancesInvoices",
   "module": "Amazon Selling Partner Finances Invoices",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Finances Invoices Types",
   "root": "/finances/invoices/2026-06-25",
   "steps": {

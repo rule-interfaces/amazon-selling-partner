@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ListingsRestrictions",
   "module": "Amazon Selling Partner Listings Restrictions",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Listings Restrictions Types",
   "root": "/listings/2021-08-01",
   "operations": {

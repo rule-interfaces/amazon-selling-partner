@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Uploads",
   "module": "Amazon Selling Partner Uploads",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Uploads Types",
   "root": "/uploads/2020-11-01",
   "steps": {

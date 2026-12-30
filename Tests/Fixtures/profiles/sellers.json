@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Sellers",
   "module": "Amazon Selling Partner Sellers",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Sellers Types",
   "root": "/sellers/v1",
   "operations": {

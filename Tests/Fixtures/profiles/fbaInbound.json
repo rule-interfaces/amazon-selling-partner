@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.FBAInboundEligibility",
   "module": "Amazon Selling Partner FBA Inbound Eligibility",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner FBA Inbound Eligibility Types",
   "root": "/fba/inbound/v1",
   "operations": {

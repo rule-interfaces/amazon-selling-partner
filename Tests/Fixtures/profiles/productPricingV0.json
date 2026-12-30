@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ProductPricingV0",
   "module": "Amazon Selling Partner Product Pricing V0",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Product Pricing V0 Types",
   "steps": {
     "/products/pricing/v0/listings/{SellerSKU}": "listing",

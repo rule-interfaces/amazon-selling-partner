@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.VendorTransactionStatus",
   "module": "Amazon Selling Partner Vendor Transaction Status",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Transaction Status Types",
   "root": "/vendor/transactions/v1",
   "steps": {

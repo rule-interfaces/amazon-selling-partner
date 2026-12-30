@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ActionItems",
   "module": "Amazon Selling Partner Action Items",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Action Items Types",
   "root": "/actionItems/2026-06-01",
   "steps": {

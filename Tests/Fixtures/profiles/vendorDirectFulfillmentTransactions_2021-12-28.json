@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentTransactions",
   "module": "Amazon Selling Partner Vendor Direct Fulfillment Transactions",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Transactions Types",
   "root": "/vendor/directFulfillment/transactions/2021-12-28",
   "steps": {

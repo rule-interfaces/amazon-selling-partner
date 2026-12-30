@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ApplicationIntegrations",
   "module": "Amazon Selling Partner Application Integrations",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Application Integrations Types",
   "root": "/appIntegrations/2024-04-01",
   "steps": {

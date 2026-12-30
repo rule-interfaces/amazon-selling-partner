@@ -1,4 +1,4 @@
-@_exported public import Amazon_Selling_Partner
+@_exported public import Amazon_Login_Selling_Partner_Failure
 @_exported public import Coder
 @_exported public import IETF_RFC_3986
 @_exported public import JSON

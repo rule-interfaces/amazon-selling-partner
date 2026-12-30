@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.CustomerFeedback",
   "module": "Amazon Selling Partner Customer Feedback",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Customer Feedback Types",
   "root": "/customerFeedback/2024-06-01",
   "steps": {

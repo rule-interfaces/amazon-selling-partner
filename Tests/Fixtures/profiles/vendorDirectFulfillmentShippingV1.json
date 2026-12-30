@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentShippingV1",
   "module": "Amazon Selling Partner Vendor Direct Fulfillment Shipping V1",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Shipping V1 Types",
   "root": "/vendor/directFulfillment/shipping/v1",
   "steps": {

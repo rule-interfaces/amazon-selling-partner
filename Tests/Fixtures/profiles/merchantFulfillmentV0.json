@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.MerchantFulfillment",
   "module": "Amazon Selling Partner Merchant Fulfillment",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Merchant Fulfillment Types",
   "root": "/mfn/v0",
   "steps": {

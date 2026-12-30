@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.SupplySources",
   "module": "Amazon Selling Partner Supply Sources",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Supply Sources Types",
   "root": "/supplySources/2020-07-01",
   "steps": {

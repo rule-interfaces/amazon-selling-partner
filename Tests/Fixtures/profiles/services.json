@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Services",
   "module": "Amazon Selling Partner Services",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Services Types",
   "root": "/service/v1",
   "steps": {

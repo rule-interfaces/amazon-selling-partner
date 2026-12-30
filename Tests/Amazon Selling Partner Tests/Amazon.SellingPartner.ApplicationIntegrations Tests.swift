@@ -3,7 +3,6 @@ import JSON
 import Testing
 #if HTTPClient
     import Amazon_Login
-    import Amazon_Selling_Partner
     import Amazon_Selling_Partner_HTTP_Client
     import Byte
     import Clock_Concurrency

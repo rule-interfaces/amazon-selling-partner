@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentInventory",
   "module": "Amazon Selling Partner Vendor Direct Fulfillment Inventory",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Inventory Types",
   "root": "/vendor/directFulfillment/inventory/v1",
   "steps": {

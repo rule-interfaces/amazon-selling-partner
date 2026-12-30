@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Reports",
   "module": "Amazon Selling Partner Reports",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Reports Types",
   "root": "/reports/2021-06-30",
   "steps": {

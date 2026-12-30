@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Vehicles",
   "module": "Amazon Selling Partner Vehicles",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vehicles Types",
   "root": "/catalog/2024-11-01",
   "operations": {

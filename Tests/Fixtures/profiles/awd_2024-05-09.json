@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.WarehousingAndDistribution",
   "module": "Amazon Selling Partner Warehousing and Distribution",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Warehousing and Distribution Types",
   "root": "/awd/2024-05-09",
   "steps": {

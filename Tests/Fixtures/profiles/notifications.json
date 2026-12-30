@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Notifications",
   "module": "Amazon Selling Partner Notifications",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Notifications Types",
   "root": "/notifications/v1",
   "steps": {

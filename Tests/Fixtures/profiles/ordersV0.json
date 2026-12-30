@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.OrdersV0",
   "module": "Amazon Selling Partner Orders V0",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Orders V0 Types",
   "root": "/orders/v0",
   "steps": {

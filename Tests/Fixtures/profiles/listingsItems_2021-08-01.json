@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ListingsItems",
   "module": "Amazon Selling Partner Listings Items",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Listings Items Types",
   "root": "/listings/2021-08-01",
   "steps": {

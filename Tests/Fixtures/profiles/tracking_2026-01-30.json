@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Tracking",
   "module": "Amazon Selling Partner Tracking",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Tracking Types",
   "root": "/tracking/2026-01-30",
   "operations": {

@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ApplicationManagement",
   "module": "Amazon Selling Partner Application Management",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Application Management Types",
   "root": "/applications/2023-11-30",
   "operations": {

@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ProductPricing",
   "module": "Amazon Selling Partner Product Pricing",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Product Pricing Types",
   "root": "/batches/products/pricing/2022-05-01",
   "operations": {

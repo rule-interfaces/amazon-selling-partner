@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ShipmentInvoicing",
   "module": "Amazon Selling Partner Shipment Invoicing",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Shipment Invoicing Types",
   "root": "/fba/outbound/brazil/v0",
   "steps": {

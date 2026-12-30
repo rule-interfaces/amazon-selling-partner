@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.Support",
   "module": "Amazon Selling Partner Support",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Support Types",
   "root": "/support/2025-02-01",
   "steps": {

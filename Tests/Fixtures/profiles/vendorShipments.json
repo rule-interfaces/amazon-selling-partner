@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.VendorShipments",
   "module": "Amazon Selling Partner Vendor Shipments",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Shipments Types",
   "root": "/vendor/shipping/v1",
   "operations": {

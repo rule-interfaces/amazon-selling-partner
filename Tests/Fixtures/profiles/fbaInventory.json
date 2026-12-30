@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.FBAInventory",
   "module": "Amazon Selling Partner FBA Inventory",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner FBA Inventory Types",
   "root": "/fba/inventory/v1",
   "steps": {

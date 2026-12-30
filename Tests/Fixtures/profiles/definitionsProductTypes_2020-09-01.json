@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.ProductTypeDefinitions",
   "module": "Amazon Selling Partner Product Type Definitions",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Product Type Definitions Types",
   "root": "/definitions/2020-09-01",
   "steps": {

@@ -1,7 +1,7 @@
 {
   "namespace": "Amazon.SellingPartner.SellerWallet",
   "module": "Amazon Selling Partner Seller Wallet",
-  "outer": "Amazon Selling Partner",
+  "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Seller Wallet Types",
   "root": "/finances/transfers/wallet/2024-03-01",
   "steps": {
