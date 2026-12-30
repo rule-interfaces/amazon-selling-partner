@@ -3,7 +3,6 @@ public import Coder
 public import HTTP
 public import HTTP_Router_Reply
 public import IETF_RFC_3339
-public import JSON
 
 extension Amazon.SellingPartner.WarehousingAndDistribution.Path {
     public struct OutboundOrder: Sendable {
@@ -58,7 +57,7 @@ extension Amazon.SellingPartner.WarehousingAndDistribution.Path.OutboundOrder {
         ).body
     }
 
-    public func confirm() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure) -> JSON { try await self.contract.outboundOrders.confirm(orderId: self.orderId).body }
+    public func confirm() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure) { _ = try await self.contract.outboundOrders.confirm(orderId: self.orderId) }
 
     public func getReply() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.GetHeaders, Amazon.SellingPartner.WarehousingAndDistribution.OutboundOrder>
@@ -106,7 +105,7 @@ extension Amazon.SellingPartner.WarehousingAndDistribution.Path.OutboundOrder {
     }
 
     public func confirmReply() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.ConfirmHeaders, JSON>
+        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.ConfirmHeaders, HTTP.Reply.Nothing>
     {
         try await self.contract.outboundOrders.confirm(orderId: self.orderId)
     }

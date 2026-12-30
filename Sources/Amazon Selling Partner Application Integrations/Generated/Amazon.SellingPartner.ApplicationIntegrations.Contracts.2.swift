@@ -33,7 +33,7 @@ extension AmazonSellingPartnerApplicationIntegrationsContracts.API {
                 notificationId: String,
                 _ request: AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Request.RecordFeedback
             ) async throws(Amazon.SellingPartner.ApplicationIntegrations.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Reply.RecordFeedbackHeaders, JSON>
+                -> HTTP.Reply.Message<AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Reply.RecordFeedbackHeaders, HTTP.Reply.Nothing>
         }
     }
 }
@@ -79,12 +79,12 @@ extension AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Reply.RecordFeedbackHeaders>, HTTP.Reply.JSON<JSON.Codec>>,
+            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Reply.RecordFeedbackHeaders>, HTTP.Reply.Nothing>,
             Amazon.SellingPartner.ApplicationIntegrations.Failure.Refusal
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Reply.RecordFeedbackHeaders.self), HTTP.Reply.JSON(JSON.coder)),
+            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerApplicationIntegrationsContracts.API.Notifications.Reply.RecordFeedbackHeaders.self), HTTP.Reply.Nothing()),
             or: Amazon.SellingPartner.ApplicationIntegrations.Failure.refusal
         )
     }

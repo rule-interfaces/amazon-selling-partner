@@ -14,14 +14,14 @@ extension Amazon.SellingPartner.CustomerFeedback.Path.Item {
 }
 
 extension Amazon.SellingPartner.CustomerFeedback.Path.Item.BrowseNode {
-    public func get(marketplaceId: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> AmazonSellingPartnerCustomerFeedbackContracts.API.Items.BrowseNode.Reply.GetReply {
+    public func get(marketplaceId: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> Amazon.SellingPartner.CustomerFeedback.BrowseNodeResponse? {
         try await self.contract.items.browseNode.get(asin: self.asin, AmazonSellingPartnerCustomerFeedbackContracts.API.Items.BrowseNode.Request.GetQuery(marketplaceId: marketplaceId)).body
     }
 
     public func getReply(
         marketplaceId: String
     ) async throws(Amazon.SellingPartner.CustomerFeedback.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.BrowseNode.Reply.GetHeaders, AmazonSellingPartnerCustomerFeedbackContracts.API.Items.BrowseNode.Reply.GetReply>
+        -> HTTP.Reply.Message<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.BrowseNode.Reply.GetHeaders, Amazon.SellingPartner.CustomerFeedback.BrowseNodeResponse?>
     {
         try await self.contract.items.browseNode.get(asin: self.asin, AmazonSellingPartnerCustomerFeedbackContracts.API.Items.BrowseNode.Request.GetQuery(marketplaceId: marketplaceId))
     }

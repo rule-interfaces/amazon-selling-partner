@@ -14,17 +14,14 @@ extension Amazon.SellingPartner.CustomerFeedback.Path.Item.Reviews {
 }
 
 extension Amazon.SellingPartner.CustomerFeedback.Path.Item.Reviews.Trends {
-    public func get(marketplaceId: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply {
+    public func get(marketplaceId: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse? {
         try await self.contract.items.reviews.trends.get(asin: self.asin, AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Request.GetQuery(marketplaceId: marketplaceId)).body
     }
 
     public func getReply(
         marketplaceId: String
     ) async throws(Amazon.SellingPartner.CustomerFeedback.Failure)
-        -> HTTP.Reply.Message<
-            AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders,
-            AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply
-        >
+        -> HTTP.Reply.Message<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders, Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse?>
     {
         try await self.contract.items.reviews.trends.get(asin: self.asin, AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Request.GetQuery(marketplaceId: marketplaceId))
     }

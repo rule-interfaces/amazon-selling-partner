@@ -9,11 +9,11 @@ public import HTTP
 public import HTTP_Router
 public import HTTP_Router_Form
 public import HTTP_Router_Interface
-import HTTP_Router_JSON
+public import HTTP_Router_JSON
 public import HTTP_Router_Reply
 public import IETF_RFC_9110
 public import Interface
-public import JSON
+import JSON
 import JSON_Decimal
 
 extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews {
@@ -24,10 +24,7 @@ extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews {
                 asin: String,
                 _ query: AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Request.GetQuery
             ) async throws(Amazon.SellingPartner.CustomerFeedback.Failure)
-                -> HTTP.Reply.Message<
-                    AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders,
-                    AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply
-                >
+                -> HTTP.Reply.Message<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders, Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse?>
         }
     }
 }
@@ -48,7 +45,7 @@ extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends
         HTTP.Reply.Answer<
             HTTP.Reply.Parts<
                 HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders>,
-                HTTP.Reply.Cases<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply>
+                HTTP.Reply.Optional<HTTP.Reply.JSON<Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse.Codec>>
             >,
             Amazon.SellingPartner.CustomerFeedback.Failure.Refusal
         >
@@ -56,7 +53,7 @@ extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends
         .init(
             HTTP.Reply.Parts(
                 HTTP.Header.reply(AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders.self),
-                AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply.coder
+                HTTP.Reply.Optional(HTTP.Reply.JSON(Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse.coder))
             ),
             or: Amazon.SellingPartner.CustomerFeedback.Failure.refusal
         )
@@ -95,13 +92,6 @@ extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends
     }
 }
 
-extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply {
-    public enum GetReply: Hashable, Sendable {
-        case ok(Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse)
-        case noContent(JSON)
-    }
-}
-
 extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetHeaders {
     public static var names: [String] { ["x-amzn-RateLimit-Limit", "x-amzn-RequestId"] }
     public static var lists: [String] { [] }
@@ -128,27 +118,5 @@ extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends
             self.xAmznRateLimitLimit = xAmznRateLimitLimit
             self.xAmznRequestId = xAmznRequestId
         }
-    }
-}
-
-extension AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply {
-    static var coder: HTTP.Reply.Cases<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply> {
-        .init(
-            reading: { (status: HTTP.Status, reply: inout HTTP.Router.Response) throws(HTTP.Router.Error) in
-                switch status.code {
-                case 200: .ok(try HTTP.Reply.JSON(Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse.coder).parse(&reply))
-                case 204: .noContent(try HTTP.Reply.JSON(JSON.coder).parse(&reply))
-                default: throw .malformed
-                }
-            },
-            writing: {
-                (value: AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Trends.Reply.GetReply, status: HTTP.Status, reply: inout HTTP.Router.Response) throws(HTTP.Router.Error) in
-                switch (value, status.code) {
-                case (.ok(let value), 200): try HTTP.Reply.JSON(Amazon.SellingPartner.CustomerFeedback.ItemReviewTrendsResponse.coder).serialize(value, into: &reply)
-                case (.noContent(let value), 204): try HTTP.Reply.JSON(JSON.coder).serialize(value, into: &reply)
-                default: throw .unprintable
-                }
-            }
-        )
     }
 }

@@ -14,10 +14,7 @@ extension Amazon.SellingPartner.CustomerFeedback.Path.Item.Reviews {
 }
 
 extension Amazon.SellingPartner.CustomerFeedback.Path.Item.Reviews.Topics {
-    public func get(
-        marketplaceId: String,
-        sortBy: String
-    ) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Topics.Reply.GetReply {
+    public func get(marketplaceId: String, sortBy: String) async throws(Amazon.SellingPartner.CustomerFeedback.Failure) -> Amazon.SellingPartner.CustomerFeedback.ItemReviewTopicsResponse? {
         try await self.contract.items.reviews.topics.get(
             asin: self.asin,
             AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Topics.Request.GetQuery(marketplaceId: marketplaceId, sortBy: sortBy)
@@ -28,10 +25,7 @@ extension Amazon.SellingPartner.CustomerFeedback.Path.Item.Reviews.Topics {
         marketplaceId: String,
         sortBy: String
     ) async throws(Amazon.SellingPartner.CustomerFeedback.Failure)
-        -> HTTP.Reply.Message<
-            AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Topics.Reply.GetHeaders,
-            AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Topics.Reply.GetReply
-        >
+        -> HTTP.Reply.Message<AmazonSellingPartnerCustomerFeedbackContracts.API.Items.Reviews.Topics.Reply.GetHeaders, Amazon.SellingPartner.CustomerFeedback.ItemReviewTopicsResponse?>
     {
         try await self.contract.items.reviews.topics.get(
             asin: self.asin,

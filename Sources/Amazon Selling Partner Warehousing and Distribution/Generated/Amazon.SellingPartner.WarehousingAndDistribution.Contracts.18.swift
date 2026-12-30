@@ -3,7 +3,6 @@ public import Coder
 public import HTTP
 public import HTTP_Router_Reply
 public import IETF_RFC_3339
-public import JSON
 
 extension Amazon.SellingPartner.WarehousingAndDistribution.Path {
     public struct InboundOrder: Sendable {
@@ -48,9 +47,9 @@ extension Amazon.SellingPartner.WarehousingAndDistribution.Path.InboundOrder {
         )
     }
 
-    public func cancel() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure) -> JSON { try await self.contract.inboundOrders.cancel(orderId: self.orderId).body }
+    public func cancel() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure) { _ = try await self.contract.inboundOrders.cancel(orderId: self.orderId) }
 
-    public func confirm() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure) -> JSON { try await self.contract.inboundOrders.confirm(orderId: self.orderId).body }
+    public func confirm() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure) { _ = try await self.contract.inboundOrders.confirm(orderId: self.orderId) }
 
     public func getReply() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.GetHeaders, Amazon.SellingPartner.WarehousingAndDistribution.InboundOrder>
@@ -88,13 +87,13 @@ extension Amazon.SellingPartner.WarehousingAndDistribution.Path.InboundOrder {
     }
 
     public func cancelReply() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders, JSON>
+        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.CancelHeaders, HTTP.Reply.Nothing>
     {
         try await self.contract.inboundOrders.cancel(orderId: self.orderId)
     }
 
     public func confirmReply() async throws(Amazon.SellingPartner.WarehousingAndDistribution.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders, JSON>
+        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundOrders.Reply.ConfirmHeaders, HTTP.Reply.Nothing>
     {
         try await self.contract.inboundOrders.confirm(orderId: self.orderId)
     }
