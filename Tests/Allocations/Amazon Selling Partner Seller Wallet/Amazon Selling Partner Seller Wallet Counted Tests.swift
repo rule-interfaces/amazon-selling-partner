@@ -45,20 +45,25 @@
                         baseAmount: amount,
                         marketplaceId: "A1RKKUPIHCS9HS"
                     )
-                    Benchmark.consume(try? await api.transferPreview.get(query).body)
+                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                        Benchmark.consume(try await api.transferPreview.get(query).body)
+                    } catch {}
+                },
+                {
+                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                        Benchmark.consume(
+                            try await preview.get(
+                                sourceCountryCode: "EU",
+                                sourceCurrencyCode: "EUR",
+                                destinationCountryCode: "CN",
+                                destinationCurrencyCode: "CNY",
+                                baseAmount: amount,
+                                marketplaceId: "A1RKKUPIHCS9HS"
+                            )
+                        )
+                    } catch {}
                 }
-            ) {
-                Benchmark.consume(
-                    try? await preview.get(
-                        sourceCountryCode: "EU",
-                        sourceCurrencyCode: "EUR",
-                        destinationCountryCode: "CN",
-                        destinationCurrencyCode: "CNY",
-                        baseAmount: amount,
-                        marketplaceId: "A1RKKUPIHCS9HS"
-                    )
-                )
-            }
+            )
             Self.record(
                 "Amazon.SellingPartner.SellerWallet.Path.TransferPreview.getReply(sourceCountryCode:sourceCurrencyCode:destinationCountryCode:destinationCurrencyCode:baseAmount:marketplaceId:)",
                 within: {
@@ -70,20 +75,25 @@
                         baseAmount: amount,
                         marketplaceId: "A1RKKUPIHCS9HS"
                     )
-                    Benchmark.consume(try? await api.transferPreview.get(query))
+                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                        Benchmark.consume(try await api.transferPreview.get(query))
+                    } catch {}
+                },
+                {
+                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                        Benchmark.consume(
+                            try await preview.getReply(
+                                sourceCountryCode: "EU",
+                                sourceCurrencyCode: "EUR",
+                                destinationCountryCode: "CN",
+                                destinationCurrencyCode: "CNY",
+                                baseAmount: amount,
+                                marketplaceId: "A1RKKUPIHCS9HS"
+                            )
+                        )
+                    } catch {}
                 }
-            ) {
-                Benchmark.consume(
-                    try? await preview.getReply(
-                        sourceCountryCode: "EU",
-                        sourceCurrencyCode: "EUR",
-                        destinationCountryCode: "CN",
-                        destinationCurrencyCode: "CNY",
-                        baseAmount: amount,
-                        marketplaceId: "A1RKKUPIHCS9HS"
-                    )
-                )
-            }
+            )
         }
     }
 #endif
