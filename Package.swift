@@ -2587,7 +2587,7 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "Amazon Selling Partner Tests",
+            name: "Integration Tests",
             dependencies: [
                 .target(name: "Amazon Selling Partner A Plus Content"),
                 .target(name: "Amazon Selling Partner Action Items"),
