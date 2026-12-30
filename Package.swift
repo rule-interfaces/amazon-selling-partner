@@ -90,7 +90,7 @@ let package = Package(
         .trait(name: "Generator", description: "Amazon Selling Partner Generator: writes the Generated folders from the pinned descriptions"),
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-interfaces/amazon-login", branch: "main", traits: [.trait(name: "HTTPClient", condition: .when(traits: ["HTTPClient"]))]),
+        .package(url: "https://github.com/rule-interfaces/amazon-login", branch: "main", traits: ["SellingPartner", .trait(name: "HTTPClient", condition: .when(traits: ["HTTPClient"]))]),
         .package(url: "https://github.com/rule-codes/amazon-publications", branch: "main"),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/clock", branch: "main"),
@@ -125,18 +125,15 @@ let package = Package(
         .target(
             name: "Amazon Selling Partner",
             dependencies: [
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
                 .product(name: "Amazon", package: "amazon-publications"),
-                .product(name: "Byte", package: "byte"),
                 .product(name: "Coder", package: "coder"),
-                .product(name: "Coder Macros", package: "coder"),
                 .product(name: "Decimal", package: "decimal"),
                 .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
                 .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
                 .product(name: "Interface", package: "interface"),
-                .product(name: "JSON", package: "json"),
-                .product(name: "JSON Macros", package: "json"),
             ]
         ),
         .target(

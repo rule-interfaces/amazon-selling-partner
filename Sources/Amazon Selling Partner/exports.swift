@@ -1,4 +1,5 @@
 @_exported public import Amazon
+@_exported public import Amazon_Login_Selling_Partner_Failure
 @_exported public import Coder
 @_exported public import Decimal
 @_exported public import HTTP
