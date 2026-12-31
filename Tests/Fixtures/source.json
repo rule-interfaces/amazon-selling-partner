@@ -1,0 +1,280 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/action-items-api-model/actionItems_2026-06-01.json",
+    "file": "Tests/Fixtures/models/action-items-api-model/actionItems_2026-06-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/action-plans-api-model/actionPlans_2026-06-01.json",
+    "file": "Tests/Fixtures/models/action-plans-api-model/actionPlans_2026-06-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/amazon-warehousing-and-distribution-model/awd_2024-05-09.json",
+    "file": "Tests/Fixtures/models/amazon-warehousing-and-distribution-model/awd_2024-05-09.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/aplus-content-api-model/aplusContent_2020-11-01.json",
+    "file": "Tests/Fixtures/models/aplus-content-api-model/aplusContent_2020-11-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/application-integrations-api-model/appIntegrations-2024-04-01.json",
+    "file": "Tests/Fixtures/models/application-integrations-api-model/appIntegrations-2024-04-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/application-management-api-model/application_2023-11-30.json",
+    "file": "Tests/Fixtures/models/application-management-api-model/application_2023-11-30.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/catalog-items-api-model/catalogItems_2020-12-01.json",
+    "file": "Tests/Fixtures/models/catalog-items-api-model/catalogItems_2020-12-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/catalog-items-api-model/catalogItems_2022-04-01.json",
+    "file": "Tests/Fixtures/models/catalog-items-api-model/catalogItems_2022-04-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/customer-feedback-api-model/customerFeedback_2024-06-01.json",
+    "file": "Tests/Fixtures/models/customer-feedback-api-model/customerFeedback_2024-06-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/data-kiosk-api-model/dataKiosk_2023-11-15.json",
+    "file": "Tests/Fixtures/models/data-kiosk-api-model/dataKiosk_2023-11-15.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/delivery-by-amazon/deliveryShipmentInvoiceV2022-07-01.json",
+    "file": "Tests/Fixtures/models/delivery-by-amazon/deliveryShipmentInvoiceV2022-07-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/easy-ship-model/easyShip_2022-03-23.json",
+    "file": "Tests/Fixtures/models/easy-ship-model/easyShip_2022-03-23.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/fba-inbound-eligibility-api-model/fbaInbound.json",
+    "file": "Tests/Fixtures/models/fba-inbound-eligibility-api-model/fbaInbound.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/fba-inventory-api-model/fbaInventory.json",
+    "file": "Tests/Fixtures/models/fba-inventory-api-model/fbaInventory.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/feeds-api-model/feeds_2021-06-30.json",
+    "file": "Tests/Fixtures/models/feeds-api-model/feeds_2021-06-30.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/finance-remittance-api-model/financeRemittance-2026-03-17.json",
+    "file": "Tests/Fixtures/models/finance-remittance-api-model/financeRemittance-2026-03-17.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/finances-api-model/financesInvoices_2026-06-25.json",
+    "file": "Tests/Fixtures/models/finances-api-model/financesInvoices_2026-06-25.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/finances-api-model/financesV0.json",
+    "file": "Tests/Fixtures/models/finances-api-model/financesV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/finances-api-model/finances_2024-06-19.json",
+    "file": "Tests/Fixtures/models/finances-api-model/finances_2024-06-19.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/finances-api-model/transfers_2024-06-01.json",
+    "file": "Tests/Fixtures/models/finances-api-model/transfers_2024-06-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/fulfillment-inbound-api-model/fulfillmentInboundV0.json",
+    "file": "Tests/Fixtures/models/fulfillment-inbound-api-model/fulfillmentInboundV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/fulfillment-inbound-api-model/fulfillmentInbound_2024-03-20.json",
+    "file": "Tests/Fixtures/models/fulfillment-inbound-api-model/fulfillmentInbound_2024-03-20.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/fulfillment-outbound-api-model/fulfillmentOutbound_2020-07-01.json",
+    "file": "Tests/Fixtures/models/fulfillment-outbound-api-model/fulfillmentOutbound_2020-07-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/fulfillment-outbound-api-model/fulfillmentOutbound_2026-07-04.json",
+    "file": "Tests/Fixtures/models/fulfillment-outbound-api-model/fulfillmentOutbound_2026-07-04.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/invoices-api-model/InvoicesApiModel_2024-06-19.json",
+    "file": "Tests/Fixtures/models/invoices-api-model/InvoicesApiModel_2024-06-19.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/listings-items-api-model/listingsItems_2020-09-01.json",
+    "file": "Tests/Fixtures/models/listings-items-api-model/listingsItems_2020-09-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/listings-items-api-model/listingsItems_2021-08-01.json",
+    "file": "Tests/Fixtures/models/listings-items-api-model/listingsItems_2021-08-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/listings-restrictions-api-model/listingsRestrictions_2021-08-01.json",
+    "file": "Tests/Fixtures/models/listings-restrictions-api-model/listingsRestrictions_2021-08-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/merchant-fulfillment-api-model/merchantFulfillmentV0.json",
+    "file": "Tests/Fixtures/models/merchant-fulfillment-api-model/merchantFulfillmentV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/messaging-api-model/messaging.json",
+    "file": "Tests/Fixtures/models/messaging-api-model/messaging.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/messaging-api-model/messaging_2026-04-20.json",
+    "file": "Tests/Fixtures/models/messaging-api-model/messaging_2026-04-20.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/notifications-api-model/notifications.json",
+    "file": "Tests/Fixtures/models/notifications-api-model/notifications.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/orders-api-model/ordersV0.json",
+    "file": "Tests/Fixtures/models/orders-api-model/ordersV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/orders-api-model/orders_2026-01-01.json",
+    "file": "Tests/Fixtures/models/orders-api-model/orders_2026-01-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/product-fees-api-model/productFeesV0.json",
+    "file": "Tests/Fixtures/models/product-fees-api-model/productFeesV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/product-pricing-api-model/productPricingV0.json",
+    "file": "Tests/Fixtures/models/product-pricing-api-model/productPricingV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/product-pricing-api-model/productPricing_2022-05-01.json",
+    "file": "Tests/Fixtures/models/product-pricing-api-model/productPricing_2022-05-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/product-type-definitions-api-model/definitionsProductTypes_2020-09-01.json",
+    "file": "Tests/Fixtures/models/product-type-definitions-api-model/definitionsProductTypes_2020-09-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/promotions-api-model/promotions_2025-12-01.json",
+    "file": "Tests/Fixtures/models/promotions-api-model/promotions_2025-12-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/replenishment-api-model/replenishment-2022-11-07.json",
+    "file": "Tests/Fixtures/models/replenishment-api-model/replenishment-2022-11-07.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/reports-api-model/reports_2021-06-30.json",
+    "file": "Tests/Fixtures/models/reports-api-model/reports_2021-06-30.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/sales-api-model/sales.json",
+    "file": "Tests/Fixtures/models/sales-api-model/sales.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/seller-wallet-api-model/sellerWallet_2024-03-01.json",
+    "file": "Tests/Fixtures/models/seller-wallet-api-model/sellerWallet_2024-03-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/sellers-api-model/sellers.json",
+    "file": "Tests/Fixtures/models/sellers-api-model/sellers.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/services-api-model/services.json",
+    "file": "Tests/Fixtures/models/services-api-model/services.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/shipment-invoicing-api-model/shipmentInvoicingV0.json",
+    "file": "Tests/Fixtures/models/shipment-invoicing-api-model/shipmentInvoicingV0.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/shipping-api-model/shipping.json",
+    "file": "Tests/Fixtures/models/shipping-api-model/shipping.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/solicitations-api-model/solicitations.json",
+    "file": "Tests/Fixtures/models/solicitations-api-model/solicitations.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/supply-sources-api-model/supplySources_2020-07-01.json",
+    "file": "Tests/Fixtures/models/supply-sources-api-model/supplySources_2020-07-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/support-api-model/support_2025-02-01.json",
+    "file": "Tests/Fixtures/models/support-api-model/support_2025-02-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/tokens-api-model/tokens_2021-03-01.json",
+    "file": "Tests/Fixtures/models/tokens-api-model/tokens_2021-03-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/tracking-api-model/tracking_2026-01-30.json",
+    "file": "Tests/Fixtures/models/tracking-api-model/tracking_2026-01-30.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/uploads-api-model/uploads_2020-11-01.json",
+    "file": "Tests/Fixtures/models/uploads-api-model/uploads_2020-11-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vehicles-api-model/vehicles_2024-11-01.json",
+    "file": "Tests/Fixtures/models/vehicles-api-model/vehicles_2024-11-01.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-inventory-api-model/vendorDirectFulfillmentInventoryV1.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-inventory-api-model/vendorDirectFulfillmentInventoryV1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-orders-api-model/vendorDirectFulfillmentOrdersV1.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-orders-api-model/vendorDirectFulfillmentOrdersV1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-orders-api-model/vendorDirectFulfillmentOrders_2021-12-28.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-orders-api-model/vendorDirectFulfillmentOrders_2021-12-28.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-payments-api-model/vendorDirectFulfillmentPaymentsV1.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-payments-api-model/vendorDirectFulfillmentPaymentsV1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-sandbox-test-data-api-model/vendorDirectFulfillmentSandboxData_2021-10-28.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-sandbox-test-data-api-model/vendorDirectFulfillmentSandboxData_2021-10-28.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-shipping-api-model/vendorDirectFulfillmentShippingV1.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-shipping-api-model/vendorDirectFulfillmentShippingV1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-shipping-api-model/vendorDirectFulfillmentShipping_2021-12-28.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-shipping-api-model/vendorDirectFulfillmentShipping_2021-12-28.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-transactions-api-model/vendorDirectFulfillmentTransactionsV1.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-transactions-api-model/vendorDirectFulfillmentTransactionsV1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-direct-fulfillment-transactions-api-model/vendorDirectFulfillmentTransactions_2021-12-28.json",
+    "file": "Tests/Fixtures/models/vendor-direct-fulfillment-transactions-api-model/vendorDirectFulfillmentTransactions_2021-12-28.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-invoices-api-model/vendorInvoices.json",
+    "file": "Tests/Fixtures/models/vendor-invoices-api-model/vendorInvoices.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-orders-api-model/vendorOrders.json",
+    "file": "Tests/Fixtures/models/vendor-orders-api-model/vendorOrders.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-shipments-api-model/vendorShipments.json",
+    "file": "Tests/Fixtures/models/vendor-shipments-api-model/vendorShipments.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/vendor-transaction-status-api-model/vendorTransactionStatus.json",
+    "file": "Tests/Fixtures/models/vendor-transaction-status-api-model/vendorTransactionStatus.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/NOTICE",
+    "file": "Tests/Fixtures/NOTICE",
+    "unchanged": true
+  }
+]

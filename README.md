@@ -1286,7 +1286,7 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Notice
 
-`Tests/Fixtures/models/` holds 67 of Amazon's own descriptions, 358 operations, copied unchanged from [amzn/selling-partner-api-models](https://github.com/amzn/selling-partner-api-models/tree/036245af936731d2e4157d04ad1af93671988b69/models). They keep their own licence, the Apache License 2.0 in `Tests/Fixtures/LICENSE`, with the notice in `Tests/Fixtures/NOTICE`: Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. The licences of this package cover only what we add. This package is independent of Amazon, which neither makes nor endorses it.
+`Tests/Fixtures/models/` holds 67 of Amazon's own descriptions, copied unchanged each week from [amzn/selling-partner-api-models](https://github.com/amzn/selling-partner-api-models/tree/main/models). They keep their own licence, the Apache License 2.0 in `Tests/Fixtures/LICENSE`, with the notice in `Tests/Fixtures/NOTICE`: Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. The licences of this package cover only what we add. This package is independent of Amazon, which neither makes nor endorses it.
 
 ### Before the first call
 

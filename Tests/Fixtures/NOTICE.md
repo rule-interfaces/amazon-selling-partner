@@ -1,9 +1,10 @@
 # Notice
 
 The 67 files in `models` are Amazon's descriptions of its Selling Partner API, copied from
-https://github.com/amzn/selling-partner-api-models at commit `036245af936731d2e4157d04ad1af93671988b69`
-(22 December 2026), where they stand under the same folders and names. They were copied on 28 December 2026. They are
-unchanged.
+https://github.com/amzn/selling-partner-api-models on `main`, where they stand under the same folders and names. They are
+unchanged. The weekly update (`.github/workflows/update.yml`) copies these files again, from the addresses in
+`source.json`, so the history of each file says when its copy was made. A file that Amazon adds is not taken by itself.
+The update stops when `LICENSE` or `NOTICE` changes there, and a test fails when a description names another licence.
 
 That repository is under the Apache License, Version 2.0, and each of these files names that licence in `info.license`.
 Its text stands in `LICENSE`, and the repository's notice in `NOTICE`:
