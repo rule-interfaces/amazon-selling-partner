@@ -1,5 +1,6 @@
 #if GS1
     import Amazon_Selling_Partner_Catalog_Items
+    import Amazon_Selling_Partner_Catalog_Items_V2020
     import Amazon_Selling_Partner_Finances_Invoices
     import Amazon_Selling_Partner_GS1
     import Amazon_Selling_Partner_Vendor_Shipments
@@ -19,6 +20,12 @@
 
             #expect(item.gtin?.value == gtin)
             #expect(item.identifier == text)
+        }
+
+        @Test
+        func `an identifier of an item in the 2020 catalog is a GTIN where its type says so`() {
+            #expect(Amazon.SellingPartner.CatalogItemsV2020.ItemIdentifier(identifierType: "EAN", identifier: "4006381333931").gtin?.value == "4006381333931")
+            #expect(Amazon.SellingPartner.CatalogItemsV2020.ItemIdentifier(identifierType: "ASIN", identifier: "B000000000").gtin == nil)
         }
 
         @Test
