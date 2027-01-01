@@ -27,12 +27,11 @@ extension Amazon.SellingPartner.CatalogItems.Indirect {
 extension Amazon.SellingPartner.CatalogItems.Indirect.Codec {
     public typealias Input = JSON.Span.Stream
     public typealias Output = Amazon.SellingPartner.CatalogItems.Indirect<Value>
-    public typealias Buffer = [UInt8]
     public typealias Failure = JSON.Error
 
     public func parse(_ input: inout JSON.Span.Stream) throws(JSON.Error) -> Amazon.SellingPartner.CatalogItems.Indirect<Value> { .init(try Value.coder.parse(&input)) }
 
-    public func serialize(_ output: borrowing Amazon.SellingPartner.CatalogItems.Indirect<Value>, into buffer: inout [UInt8]) throws(JSON.Error) {
+    public func serialize(_ output: borrowing Amazon.SellingPartner.CatalogItems.Indirect<Value>, into buffer: inout Buffer) throws(JSON.Error) {
         try Value.coder.serialize(output.value, into: &buffer)
     }
 }
