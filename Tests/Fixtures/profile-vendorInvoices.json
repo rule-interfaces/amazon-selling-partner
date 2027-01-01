@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/vendor-invoices-api-model/vendorInvoices.json",
-  "namespace": "Amazon.SellingPartner.VendorInvoices",
+  "namespace": "Amazon.`Selling Partner`.VendorInvoices",
   "module": "Amazon Selling Partner Vendor Invoices",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Invoices Types",

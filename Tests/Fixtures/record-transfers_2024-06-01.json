@@ -6,27 +6,27 @@
     "POST /finances/transfers/2024-06-01/payouts": "payouts.initiate"
   },
   "cases": {
-    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Request.ListQuery.PaymentMethodTypes": {
+    "Amazon.`Selling Partner`.Transfers.API.PaymentMethods.Request.ListQuery.PaymentMethodTypes": {
       "BANK_ACCOUNT": "bankAccount",
       "CARD": "card",
       "SELLER_WALLET": "sellerWallet"
     },
-    "Amazon.SellingPartner.Transfers.ExpectedPayout.PaymentMethod": {
+    "Amazon.`Selling Partner`.Transfers.ExpectedPayout.PaymentMethod": {
       "BANK_ACCOUNT": "bankAccount",
       "DEBIT_CARD": "debitCard"
     },
-    "Amazon.SellingPartner.Transfers.ExpectedPayout.Status": {
+    "Amazon.`Selling Partner`.Transfers.ExpectedPayout.Status": {
       "AT_RISK": "atRisk",
       "DISABLED": "disabled",
       "NO_PAYOUT_EXPECTED": "noPayoutExpected",
       "SCHEDULED": "scheduled"
     },
-    "Amazon.SellingPartner.Transfers.PaymentMethodDetails.PaymentMethodType": {
+    "Amazon.`Selling Partner`.Transfers.PaymentMethodDetails.PaymentMethodType": {
       "BANK_ACCOUNT": "bankAccount",
       "CARD": "card",
       "SELLER_WALLET": "sellerWallet"
     },
-    "Amazon.SellingPartner.Transfers.Payout.CurrentStatus": {
+    "Amazon.`Selling Partner`.Transfers.Payout.CurrentStatus": {
       "CANCELLED": "cancelled",
       "FAILED": "failed",
       "IN_TRANSIT": "inTransit",
@@ -34,15 +34,15 @@
       "PAID": "paid",
       "STARTED": "started"
     },
-    "Amazon.SellingPartner.Transfers.Payout.PaymentMethod": {
+    "Amazon.`Selling Partner`.Transfers.Payout.PaymentMethod": {
       "BANK_ACCOUNT": "bankAccount",
       "DEBIT_CARD": "debitCard"
     },
-    "Amazon.SellingPartner.Transfers.Payout.TypeValue": {
+    "Amazon.`Selling Partner`.Transfers.Payout.TypeValue": {
       "ON_DEMAND": "onDemand",
       "SCHEDULED": "scheduled"
     },
-    "Amazon.SellingPartner.Transfers.PayoutStatusEntry.Status": {
+    "Amazon.`Selling Partner`.Transfers.PayoutStatusEntry.Status": {
       "CANCELLED": "cancelled",
       "FAILED": "failed",
       "IN_TRANSIT": "inTransit",
@@ -52,26 +52,26 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Reply.ListHeaders",
-    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Request.ListQuery",
-    "Amazon.SellingPartner.Transfers.API.PaymentMethods.Request.ListQuery.PaymentMethodTypes",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Expected.Reply.ListHeaders",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Expected.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Expected.Request.ListQuery",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.InitiateHeaders",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.InitiateHeaders.Values",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.ListHeaders",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Request.Initiate",
-    "Amazon.SellingPartner.Transfers.API.Payouts.Request.ListQuery",
-    "Amazon.SellingPartner.Transfers.ExpectedPayout.PaymentMethod",
-    "Amazon.SellingPartner.Transfers.ExpectedPayout.Status",
-    "Amazon.SellingPartner.Transfers.PaymentMethodDetails.PaymentMethodType",
-    "Amazon.SellingPartner.Transfers.Payout.CurrentStatus",
-    "Amazon.SellingPartner.Transfers.Payout.PaymentMethod",
-    "Amazon.SellingPartner.Transfers.Payout.TypeValue",
-    "Amazon.SellingPartner.Transfers.PayoutStatusEntry.Status"
+    "Amazon.`Selling Partner`.Transfers.API.PaymentMethods.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Transfers.API.PaymentMethods.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Transfers.API.PaymentMethods.Request.ListQuery",
+    "Amazon.`Selling Partner`.Transfers.API.PaymentMethods.Request.ListQuery.PaymentMethodTypes",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Expected.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Expected.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Expected.Request.ListQuery",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Reply.InitiateHeaders",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Reply.InitiateHeaders.Values",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Request.Initiate",
+    "Amazon.`Selling Partner`.Transfers.API.Payouts.Request.ListQuery",
+    "Amazon.`Selling Partner`.Transfers.ExpectedPayout.PaymentMethod",
+    "Amazon.`Selling Partner`.Transfers.ExpectedPayout.Status",
+    "Amazon.`Selling Partner`.Transfers.PaymentMethodDetails.PaymentMethodType",
+    "Amazon.`Selling Partner`.Transfers.Payout.CurrentStatus",
+    "Amazon.`Selling Partner`.Transfers.Payout.PaymentMethod",
+    "Amazon.`Selling Partner`.Transfers.Payout.TypeValue",
+    "Amazon.`Selling Partner`.Transfers.PayoutStatusEntry.Status"
   ],
   "operations": {
     "GET /finances/transfers/2024-06-01/paymentMethods": "paymentMethods.list(_:)",

@@ -3,16 +3,16 @@
     "GET /sales/v1/orderMetrics": "orderMetrics.list"
   },
   "cases": {
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.BuyerType": {
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery.BuyerType": {
       "All": "all",
       "B2B": "b2b",
       "B2C": "b2c"
     },
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.FirstDayOfWeek": {
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery.FirstDayOfWeek": {
       "Monday": "monday",
       "Sunday": "sunday"
     },
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.Granularity": {
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery.Granularity": {
       "Day": "day",
       "Hour": "hour",
       "Month": "month",
@@ -22,12 +22,12 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Reply.ListHeaders",
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery",
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.BuyerType",
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.FirstDayOfWeek",
-    "Amazon.SellingPartner.Sales.API.OrderMetrics.Request.ListQuery.Granularity"
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery",
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery.BuyerType",
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery.FirstDayOfWeek",
+    "Amazon.`Selling Partner`.Sales.API.OrderMetrics.Request.ListQuery.Granularity"
   ],
   "operations": {
     "GET /sales/v1/orderMetrics": "orderMetrics.list(_:)"

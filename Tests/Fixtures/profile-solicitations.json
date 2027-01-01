@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/solicitations-api-model/solicitations.json",
-  "namespace": "Amazon.SellingPartner.Solicitations",
+  "namespace": "Amazon.`Selling Partner`.Solicitations",
   "module": "Amazon Selling Partner Solicitations",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Solicitations Types",

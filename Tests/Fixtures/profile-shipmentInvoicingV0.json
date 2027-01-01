@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/shipment-invoicing-api-model/shipmentInvoicingV0.json",
-  "namespace": "Amazon.SellingPartner.ShipmentInvoicing",
+  "namespace": "Amazon.`Selling Partner`.ShipmentInvoicing",
   "module": "Amazon Selling Partner Shipment Invoicing",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Shipment Invoicing Types",

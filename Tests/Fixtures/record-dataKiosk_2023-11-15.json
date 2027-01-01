@@ -7,14 +7,14 @@
     "POST /dataKiosk/2023-11-15/queries": "queries.create"
   },
   "cases": {
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Request.ListQuery.ProcessingStatuses": {
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Request.ListQuery.ProcessingStatuses": {
       "CANCELLED": "cancelled",
       "DONE": "done",
       "FATAL": "fatal",
       "IN_PROGRESS": "inProgress",
       "IN_QUEUE": "inQueue"
     },
-    "Amazon.SellingPartner.DataKiosk.Query.ProcessingStatus": {
+    "Amazon.`Selling Partner`.DataKiosk.Query.ProcessingStatus": {
       "CANCELLED": "cancelled",
       "DONE": "done",
       "FATAL": "fatal",
@@ -23,22 +23,22 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.DataKiosk.API.Documents.Reply.GetHeaders",
-    "Amazon.SellingPartner.DataKiosk.API.Documents.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.CancelHeaders",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.CancelHeaders.Values",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.CreateHeaders",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.GetHeaders",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.ListHeaders",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Request.Create",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Request.ListQuery",
-    "Amazon.SellingPartner.DataKiosk.API.Queries.Request.ListQuery.ProcessingStatuses",
-    "Amazon.SellingPartner.DataKiosk.GetQueriesResponse.Pagination",
-    "Amazon.SellingPartner.DataKiosk.Query.Pagination",
-    "Amazon.SellingPartner.DataKiosk.Query.ProcessingStatus"
+    "Amazon.`Selling Partner`.DataKiosk.API.Documents.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.DataKiosk.API.Documents.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.CancelHeaders",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.CancelHeaders.Values",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Request.Create",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Request.ListQuery",
+    "Amazon.`Selling Partner`.DataKiosk.API.Queries.Request.ListQuery.ProcessingStatuses",
+    "Amazon.`Selling Partner`.DataKiosk.GetQueriesResponse.Pagination",
+    "Amazon.`Selling Partner`.DataKiosk.Query.Pagination",
+    "Amazon.`Selling Partner`.DataKiosk.Query.ProcessingStatus"
   ],
   "operations": {
     "DELETE /dataKiosk/2023-11-15/queries/{queryId}": "queries.cancel(queryId:)",

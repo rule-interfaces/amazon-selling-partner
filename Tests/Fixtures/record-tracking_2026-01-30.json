@@ -3,7 +3,7 @@
     "GET /tracking/2026-01-30/shipments/track": "shipments.track.get"
   },
   "cases": {
-    "Amazon.SellingPartner.Tracking.TrackingMilestoneStatus.Code": {
+    "Amazon.`Selling Partner`.Tracking.TrackingMilestoneStatus.Code": {
       "ARRIVED": "arrived",
       "ARRIVED_AT_DESTINATION_YARD": "arrivedAtDestinationYard",
       "ARRIVED_AT_RAIL_TERMINAL": "arrivedAtRailTerminal",
@@ -79,7 +79,7 @@
       "UNLOADED": "unloaded",
       "UNLOADED_TRAIN": "unloadedTrain"
     },
-    "Amazon.SellingPartner.Tracking.TrackingMilestoneStatus.SubCode": {
+    "Amazon.`Selling Partner`.Tracking.TrackingMilestoneStatus.SubCode": {
       "ACCIDENT": "accident",
       "ADDRESS_CHANGE": "addressChange",
       "ADDRESS_ISSUE": "addressIssue",
@@ -324,13 +324,13 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Tracking.API.Shipments.Track.Reply.GetHeaders",
-    "Amazon.SellingPartner.Tracking.API.Shipments.Track.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Tracking.API.Shipments.Track.Request.GetHeaders",
-    "Amazon.SellingPartner.Tracking.API.Shipments.Track.Request.GetHeaders.Values",
-    "Amazon.SellingPartner.Tracking.API.Shipments.Track.Request.GetQuery",
-    "Amazon.SellingPartner.Tracking.TrackingMilestoneStatus.Code",
-    "Amazon.SellingPartner.Tracking.TrackingMilestoneStatus.SubCode"
+    "Amazon.`Selling Partner`.Tracking.API.Shipments.Track.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Tracking.API.Shipments.Track.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Tracking.API.Shipments.Track.Request.GetHeaders",
+    "Amazon.`Selling Partner`.Tracking.API.Shipments.Track.Request.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Tracking.API.Shipments.Track.Request.GetQuery",
+    "Amazon.`Selling Partner`.Tracking.TrackingMilestoneStatus.Code",
+    "Amazon.`Selling Partner`.Tracking.TrackingMilestoneStatus.SubCode"
   ],
   "operations": {
     "GET /tracking/2026-01-30/shipments/track": "shipments.track.get(_:_:)"

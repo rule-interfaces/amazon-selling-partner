@@ -4,60 +4,60 @@
     "POST /batches/products/pricing/2022-05-01/offer/featuredOfferExpectedPrice": "offer.featuredOfferExpectedPrice.get"
   },
   "cases": {
-    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.IncludedData": {
+    "Amazon.`Selling Partner`.ProductPricing.CompetitiveSummaryRequest.IncludedData": {
       "featuredBuyingOptions": "featuredBuyingOptions",
       "lowestPricedOffers": "lowestPricedOffers",
       "referencePrices": "referencePrices",
       "similarItems": "similarItems"
     },
-    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.Method": {
+    "Amazon.`Selling Partner`.ProductPricing.CompetitiveSummaryRequest.Method": {
       "DELETE": "delete",
       "GET": "get",
       "PATCH": "patch",
       "POST": "post",
       "PUT": "put"
     },
-    "Amazon.SellingPartner.ProductPricing.FeaturedOffer.Condition": {
+    "Amazon.`Selling Partner`.ProductPricing.FeaturedOffer.Condition": {
       "Club": "club",
       "Collectible": "collectible",
       "New": "new",
       "Refurbished": "refurbished",
       "Used": "used"
     },
-    "Amazon.SellingPartner.ProductPricing.FeaturedOfferExpectedPriceRequest.Method": {
+    "Amazon.`Selling Partner`.ProductPricing.FeaturedOfferExpectedPriceRequest.Method": {
       "DELETE": "delete",
       "GET": "get",
       "PATCH": "patch",
       "POST": "post",
       "PUT": "put"
     },
-    "Amazon.SellingPartner.ProductPricing.FeaturedOfferSegment.CustomerMembership": {
+    "Amazon.`Selling Partner`.ProductPricing.FeaturedOfferSegment.CustomerMembership": {
       "DEFAULT": "default",
       "NON_PRIME": "nonPrime",
       "PRIME": "prime"
     },
-    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.ItemCondition": {
+    "Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.ItemCondition": {
       "Club": "club",
       "Collectible": "collectible",
       "New": "new",
       "Refurbished": "refurbished",
       "Used": "used"
     },
-    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.OfferType": {
+    "Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.OfferType": {
       "Consumer": "consumer"
     },
-    "Amazon.SellingPartner.ProductPricing.Offer.Condition": {
+    "Amazon.`Selling Partner`.ProductPricing.Offer.Condition": {
       "Club": "club",
       "Collectible": "collectible",
       "New": "new",
       "Refurbished": "refurbished",
       "Used": "used"
     },
-    "Amazon.SellingPartner.ProductPricing.Offer.FulfillmentType": {
+    "Amazon.`Selling Partner`.ProductPricing.Offer.FulfillmentType": {
       "AFN": "afn",
       "MFN": "mfn"
     },
-    "Amazon.SellingPartner.ProductPricing.Offer.SubCondition": {
+    "Amazon.`Selling Partner`.ProductPricing.Offer.SubCondition": {
       "Acceptable": "acceptable",
       "Club": "club",
       "Good": "good",
@@ -72,27 +72,27 @@
       "VeryGood": "veryGood",
       "Warranty": "warranty"
     },
-    "Amazon.SellingPartner.ProductPricing.OfferIdentifier.FulfillmentType": {
+    "Amazon.`Selling Partner`.ProductPricing.OfferIdentifier.FulfillmentType": {
       "AFN": "afn",
       "MFN": "mfn"
     },
-    "Amazon.SellingPartner.ProductPricing.PrimeDetails.Eligibility": {
+    "Amazon.`Selling Partner`.ProductPricing.PrimeDetails.Eligibility": {
       "NATIONAL": "national",
       "NONE": "none",
       "REGIONAL": "regional"
     },
-    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.Condition": {
+    "Amazon.`Selling Partner`.ProductPricing.SegmentedFeaturedOffer.Condition": {
       "Club": "club",
       "Collectible": "collectible",
       "New": "new",
       "Refurbished": "refurbished",
       "Used": "used"
     },
-    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.FulfillmentType": {
+    "Amazon.`Selling Partner`.ProductPricing.SegmentedFeaturedOffer.FulfillmentType": {
       "AFN": "afn",
       "MFN": "mfn"
     },
-    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.SubCondition": {
+    "Amazon.`Selling Partner`.ProductPricing.SegmentedFeaturedOffer.SubCondition": {
       "Acceptable": "acceptable",
       "Club": "club",
       "Good": "good",
@@ -109,27 +109,27 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.ProductPricing.API.Items.CompetitiveSummary.Reply.GetHeaders",
-    "Amazon.SellingPartner.ProductPricing.API.Items.CompetitiveSummary.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.ProductPricing.API.Items.CompetitiveSummary.Request.Get",
-    "Amazon.SellingPartner.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Reply.GetHeaders",
-    "Amazon.SellingPartner.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Request.Get",
-    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.IncludedData",
-    "Amazon.SellingPartner.ProductPricing.CompetitiveSummaryRequest.Method",
-    "Amazon.SellingPartner.ProductPricing.FeaturedOffer.Condition",
-    "Amazon.SellingPartner.ProductPricing.FeaturedOfferExpectedPriceRequest.Method",
-    "Amazon.SellingPartner.ProductPricing.FeaturedOfferSegment.CustomerMembership",
-    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.ItemCondition",
-    "Amazon.SellingPartner.ProductPricing.LowestPricedOffersInput.OfferType",
-    "Amazon.SellingPartner.ProductPricing.Offer.Condition",
-    "Amazon.SellingPartner.ProductPricing.Offer.FulfillmentType",
-    "Amazon.SellingPartner.ProductPricing.Offer.SubCondition",
-    "Amazon.SellingPartner.ProductPricing.OfferIdentifier.FulfillmentType",
-    "Amazon.SellingPartner.ProductPricing.PrimeDetails.Eligibility",
-    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.Condition",
-    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.FulfillmentType",
-    "Amazon.SellingPartner.ProductPricing.SegmentedFeaturedOffer.SubCondition"
+    "Amazon.`Selling Partner`.ProductPricing.API.Items.CompetitiveSummary.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.ProductPricing.API.Items.CompetitiveSummary.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.ProductPricing.API.Items.CompetitiveSummary.Request.Get",
+    "Amazon.`Selling Partner`.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.ProductPricing.API.Offer.FeaturedOfferExpectedPrice.Request.Get",
+    "Amazon.`Selling Partner`.ProductPricing.CompetitiveSummaryRequest.IncludedData",
+    "Amazon.`Selling Partner`.ProductPricing.CompetitiveSummaryRequest.Method",
+    "Amazon.`Selling Partner`.ProductPricing.FeaturedOffer.Condition",
+    "Amazon.`Selling Partner`.ProductPricing.FeaturedOfferExpectedPriceRequest.Method",
+    "Amazon.`Selling Partner`.ProductPricing.FeaturedOfferSegment.CustomerMembership",
+    "Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.ItemCondition",
+    "Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.OfferType",
+    "Amazon.`Selling Partner`.ProductPricing.Offer.Condition",
+    "Amazon.`Selling Partner`.ProductPricing.Offer.FulfillmentType",
+    "Amazon.`Selling Partner`.ProductPricing.Offer.SubCondition",
+    "Amazon.`Selling Partner`.ProductPricing.OfferIdentifier.FulfillmentType",
+    "Amazon.`Selling Partner`.ProductPricing.PrimeDetails.Eligibility",
+    "Amazon.`Selling Partner`.ProductPricing.SegmentedFeaturedOffer.Condition",
+    "Amazon.`Selling Partner`.ProductPricing.SegmentedFeaturedOffer.FulfillmentType",
+    "Amazon.`Selling Partner`.ProductPricing.SegmentedFeaturedOffer.SubCondition"
   ],
   "operations": {
     "POST /batches/products/pricing/2022-05-01/items/competitiveSummary": "items.competitiveSummary.get(_:)",

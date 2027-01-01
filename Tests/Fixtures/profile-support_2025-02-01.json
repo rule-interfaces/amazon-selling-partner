@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/support-api-model/support_2025-02-01.json",
-  "namespace": "Amazon.SellingPartner.Support",
+  "namespace": "Amazon.`Selling Partner`.Support",
   "module": "Amazon Selling Partner Support",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Support Types",

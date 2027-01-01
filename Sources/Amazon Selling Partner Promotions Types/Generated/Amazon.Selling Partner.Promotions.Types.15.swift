@@ -1,0 +1,179 @@
+public import Coder
+import Coder_Macros
+public import IETF_RFC_3339
+public import JSON
+import JSON_IETF_RFC_3339
+public import JSON_Macros
+
+extension Amazon.`Selling Partner`.Promotions {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct LatestRevision: Hashable, Sendable, JSON.Coded {
+        @Named("promotionTitle")
+        public var promotionTitle: String
+        public var selection: Amazon.`Selling Partner`.Promotions.Selection
+        public var schedule: Amazon.`Selling Partner`.Promotions.Schedule
+        @Named("createdDate")
+        public var createdDate: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>
+        @Named("lastUpdatedDate")
+        public var lastUpdatedDate: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>
+        @Named("marketplaceId")
+        public var marketplaceId: String
+        @Named("promotionId")
+        public var promotionId: String
+        @Named("promotionType")
+        public var promotionType: Amazon.`Selling Partner`.Promotions.LatestRevision.PromotionType
+        @Named("trackingId")
+        public var trackingId: String
+        @Named("revisionStatus")
+        public var revisionStatus: Amazon.`Selling Partner`.Promotions.LatestRevision.RevisionStatus
+        public var issues: [Amazon.`Selling Partner`.Promotions.PromotionIssue]?
+        @Named("purchaseRequirements")
+        public var purchaseRequirements: Amazon.`Selling Partner`.Promotions.PurchaseRequirements?
+        public var budget: Amazon.`Selling Partner`.Promotions.Budget?
+        @Named("customerSegments")
+        public var customerSegments: [Amazon.`Selling Partner`.Promotions.CustomerSegment]?
+        public var benefit: Amazon.`Selling Partner`.Promotions.PromotionBenefit?
+        public var merchandising: Amazon.`Selling Partner`.Promotions.Merchandising?
+        @Named("feeSnapshot")
+        public var feeSnapshot: Amazon.`Selling Partner`.Promotions.PromotionFeeSnapshot?
+        @Named("couponType")
+        public var couponType: Amazon.`Selling Partner`.Promotions.LatestRevision.CouponType?
+
+        @inline(never)
+        public init(
+            promotionTitle: String,
+            selection: Amazon.`Selling Partner`.Promotions.Selection,
+            schedule: Amazon.`Selling Partner`.Promotions.Schedule,
+            createdDate: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+            lastUpdatedDate: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+            marketplaceId: String,
+            promotionId: String,
+            promotionType: Amazon.`Selling Partner`.Promotions.LatestRevision.PromotionType,
+            trackingId: String,
+            revisionStatus: Amazon.`Selling Partner`.Promotions.LatestRevision.RevisionStatus,
+            issues: [Amazon.`Selling Partner`.Promotions.PromotionIssue]? = nil,
+            purchaseRequirements: Amazon.`Selling Partner`.Promotions.PurchaseRequirements? = nil,
+            budget: Amazon.`Selling Partner`.Promotions.Budget? = nil,
+            customerSegments: [Amazon.`Selling Partner`.Promotions.CustomerSegment]? = nil,
+            benefit: Amazon.`Selling Partner`.Promotions.PromotionBenefit? = nil,
+            merchandising: Amazon.`Selling Partner`.Promotions.Merchandising? = nil,
+            feeSnapshot: Amazon.`Selling Partner`.Promotions.PromotionFeeSnapshot? = nil,
+            couponType: Amazon.`Selling Partner`.Promotions.LatestRevision.CouponType? = nil
+        ) {
+            self.promotionTitle = promotionTitle
+            self.selection = selection
+            self.schedule = schedule
+            self.createdDate = createdDate
+            self.lastUpdatedDate = lastUpdatedDate
+            self.marketplaceId = marketplaceId
+            self.promotionId = promotionId
+            self.promotionType = promotionType
+            self.trackingId = trackingId
+            self.revisionStatus = revisionStatus
+            self.issues = issues
+            self.purchaseRequirements = purchaseRequirements
+            self.budget = budget
+            self.customerSegments = customerSegments
+            self.benefit = benefit
+            self.merchandising = merchandising
+            self.feeSnapshot = feeSnapshot
+            self.couponType = couponType
+        }
+    }
+}
+
+extension Amazon.`Selling Partner`.Promotions.LatestRevision.PromotionType {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "BASKET_BUILDING": .basketBuilding
+            case "DEAL": .deal
+            case "PRICE_DISCOUNT": .priceDiscount
+            case "COUPON": .coupon
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .basketBuilding: "BASKET_BUILDING"
+        case .deal: "DEAL"
+        case .priceDiscount: "PRICE_DISCOUNT"
+        case .coupon: "COUPON"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Amazon.`Selling Partner`.Promotions.LatestRevision.CouponType {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "STANDARD": .standard
+            case "SUBSCRIBE_AND_SAVE": .subscribeAndSave
+            case "REORDER_REWARDS": .reorderRewards
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .standard: "STANDARD"
+        case .subscribeAndSave: "SUBSCRIBE_AND_SAVE"
+        case .reorderRewards: "REORDER_REWARDS"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Amazon.`Selling Partner`.Promotions.LatestRevision.RevisionStatus {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "PROCESSING": .processing
+            case "FAILED": .failed
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .processing: "PROCESSING"
+        case .failed: "FAILED"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Amazon.`Selling Partner`.Promotions.LatestRevision {
+    public enum PromotionType: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case basketBuilding
+        case deal
+        case priceDiscount
+        case coupon
+        case other(String)
+    }
+}
+
+extension Amazon.`Selling Partner`.Promotions.LatestRevision {
+    public enum CouponType: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case standard
+        case subscribeAndSave
+        case reorderRewards
+        case other(String)
+    }
+}
+
+extension Amazon.`Selling Partner`.Promotions.LatestRevision {
+    public enum RevisionStatus: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case processing
+        case failed
+        case other(String)
+    }
+}

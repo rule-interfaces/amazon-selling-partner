@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/uploads-api-model/uploads_2020-11-01.json",
-  "namespace": "Amazon.SellingPartner.Uploads",
+  "namespace": "Amazon.`Selling Partner`.Uploads",
   "module": "Amazon Selling Partner Uploads",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Uploads Types",

@@ -5,14 +5,14 @@
     "PUT /orders/2026-01-01/orders/{orderId}/cancellation": "order(_:).cancellation.callAsFunction"
   },
   "cases": {
-    "Amazon.SellingPartner.Orders.API.Orders.Cancellation.RequestValues.CallAsFunction.CancelReasonCode": {
+    "Amazon.`Selling Partner`.Orders.API.Orders.Cancellation.RequestValues.CallAsFunction.CancelReasonCode": {
       "BUYER_CANCELLED": "buyerCancelled",
       "CUSTOMER_EXCHANGE": "customerExchange",
       "NO_INVENTORY": "noInventory",
       "PRICING_ERROR": "pricingError",
       "SHIPPING_ADDRESS_UNDELIVERABLE": "shippingAddressUndeliverable"
     },
-    "Amazon.SellingPartner.Orders.API.Orders.Request.GetQuery.IncludedData": {
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.GetQuery.IncludedData": {
       "BUYER": "buyer",
       "CANCELLATION": "cancellation",
       "EXPENSE": "expense",
@@ -25,11 +25,11 @@
       "RECIPIENT": "recipient",
       "TAX": "tax"
     },
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery.FulfilledBy": {
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery.FulfilledBy": {
       "AMAZON": "amazon",
       "MERCHANT": "merchant"
     },
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery.FulfillmentStatuses": {
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery.FulfillmentStatuses": {
       "CANCELLED": "cancelled",
       "PARTIALLY_SHIPPED": "partiallyShipped",
       "PENDING": "pending",
@@ -38,7 +38,7 @@
       "UNFULFILLABLE": "unfulfillable",
       "UNSHIPPED": "unshipped"
     },
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery.IncludedData": {
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery.IncludedData": {
       "BUYER": "buyer",
       "CANCELLATION": "cancellation",
       "EXPENSE": "expense",
@@ -51,7 +51,7 @@
       "RECIPIENT": "recipient",
       "TAX": "tax"
     },
-    "Amazon.SellingPartner.Orders.BusinessHour.DayOfWeek": {
+    "Amazon.`Selling Partner`.Orders.BusinessHour.DayOfWeek": {
       "FRI": "fri",
       "MON": "mon",
       "SAT": "sat",
@@ -60,16 +60,16 @@
       "TUE": "tue",
       "WED": "wed"
     },
-    "Amazon.SellingPartner.Orders.ExceptionDate.ExceptionDateType": {
+    "Amazon.`Selling Partner`.Orders.ExceptionDate.ExceptionDateType": {
       "CLOSED": "closed",
       "OPEN": "open"
     },
-    "Amazon.SellingPartner.Orders.ItemSubstitutionPreference.SubstitutionType": {
+    "Amazon.`Selling Partner`.Orders.ItemSubstitutionPreference.SubstitutionType": {
       "AMAZON_RECOMMENDED": "amazonRecommended",
       "CUSTOMER_PREFERENCE": "customerPreference",
       "DO_NOT_SUBSTITUTE": "doNotSubstitute"
     },
-    "Amazon.SellingPartner.Orders.Measurement.Unit": {
+    "Amazon.`Selling Partner`.Orders.Measurement.Unit": {
       "CENTIMETERS": "centimeters",
       "COUNT": "count",
       "CUBIC_CENTIMETERS": "cubicCentimeters",
@@ -95,7 +95,7 @@
       "SQUARE_INCHES": "squareInches",
       "SQUARE_METERS": "squareMeters"
     },
-    "Amazon.SellingPartner.Orders.OrderFulfillment.FulfillmentStatus": {
+    "Amazon.`Selling Partner`.Orders.OrderFulfillment.FulfillmentStatus": {
       "CANCELLED": "cancelled",
       "PARTIALLY_SHIPPED": "partiallyShipped",
       "PENDING": "pending",
@@ -104,14 +104,14 @@
       "UNFULFILLABLE": "unfulfillable",
       "UNSHIPPED": "unshipped"
     },
-    "Amazon.SellingPartner.Orders.OrderPreFulfillment.PreFulfillmentStatus": {
+    "Amazon.`Selling Partner`.Orders.OrderPreFulfillment.PreFulfillmentStatus": {
       "ACKNOWLEDGED": "acknowledged",
       "AWAITING_SELLER_ACTION": "awaitingSellerAction",
       "MODIFICATION_LOCKED": "modificationLocked",
       "PENDING": "pending",
       "REJECTED": "rejected"
     },
-    "Amazon.SellingPartner.Orders.PackageStatus.Status": {
+    "Amazon.`Selling Partner`.Orders.PackageStatus.Status": {
       "CANCELLED": "cancelled",
       "DELIVERED": "delivered",
       "IN_TRANSIT": "inTransit",
@@ -119,7 +119,7 @@
       "SHIPPED": "shipped",
       "UNDELIVERABLE": "undeliverable"
     },
-    "Amazon.SellingPartner.Orders.UsageMeasurement.Unit": {
+    "Amazon.`Selling Partner`.Orders.UsageMeasurement.Unit": {
       "COUNT": "count",
       "KILOMETERS": "kilometers",
       "MILES": "miles",
@@ -127,28 +127,28 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Orders.API.Orders.Cancellation.Reply.CallAsFunctionHeaders",
-    "Amazon.SellingPartner.Orders.API.Orders.Cancellation.Reply.CallAsFunctionHeaders.Values",
-    "Amazon.SellingPartner.Orders.API.Orders.Cancellation.RequestValues.CallAsFunction",
-    "Amazon.SellingPartner.Orders.API.Orders.Cancellation.RequestValues.CallAsFunction.CancelReasonCode",
-    "Amazon.SellingPartner.Orders.API.Orders.Reply.GetHeaders",
-    "Amazon.SellingPartner.Orders.API.Orders.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Orders.API.Orders.Reply.ListHeaders",
-    "Amazon.SellingPartner.Orders.API.Orders.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Orders.API.Orders.Request.GetQuery",
-    "Amazon.SellingPartner.Orders.API.Orders.Request.GetQuery.IncludedData",
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery",
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery.FulfilledBy",
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery.FulfillmentStatuses",
-    "Amazon.SellingPartner.Orders.API.Orders.Request.ListQuery.IncludedData",
-    "Amazon.SellingPartner.Orders.BusinessHour.DayOfWeek",
-    "Amazon.SellingPartner.Orders.ExceptionDate.ExceptionDateType",
-    "Amazon.SellingPartner.Orders.ItemSubstitutionPreference.SubstitutionType",
-    "Amazon.SellingPartner.Orders.Measurement.Unit",
-    "Amazon.SellingPartner.Orders.OrderFulfillment.FulfillmentStatus",
-    "Amazon.SellingPartner.Orders.OrderPreFulfillment.PreFulfillmentStatus",
-    "Amazon.SellingPartner.Orders.PackageStatus.Status",
-    "Amazon.SellingPartner.Orders.UsageMeasurement.Unit"
+    "Amazon.`Selling Partner`.Orders.API.Orders.Cancellation.Reply.CallAsFunctionHeaders",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Cancellation.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Cancellation.RequestValues.CallAsFunction",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Cancellation.RequestValues.CallAsFunction.CancelReasonCode",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.GetQuery",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.GetQuery.IncludedData",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery.FulfilledBy",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery.FulfillmentStatuses",
+    "Amazon.`Selling Partner`.Orders.API.Orders.Request.ListQuery.IncludedData",
+    "Amazon.`Selling Partner`.Orders.BusinessHour.DayOfWeek",
+    "Amazon.`Selling Partner`.Orders.ExceptionDate.ExceptionDateType",
+    "Amazon.`Selling Partner`.Orders.ItemSubstitutionPreference.SubstitutionType",
+    "Amazon.`Selling Partner`.Orders.Measurement.Unit",
+    "Amazon.`Selling Partner`.Orders.OrderFulfillment.FulfillmentStatus",
+    "Amazon.`Selling Partner`.Orders.OrderPreFulfillment.PreFulfillmentStatus",
+    "Amazon.`Selling Partner`.Orders.PackageStatus.Status",
+    "Amazon.`Selling Partner`.Orders.UsageMeasurement.Unit"
   ],
   "operations": {
     "GET /orders/2026-01-01/orders": "orders.list(_:)",

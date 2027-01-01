@@ -4,7 +4,7 @@
     "GET /catalog/2020-12-01/items/{asin}": "item(_:).get"
   },
   "cases": {
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Request.GetQuery.IncludedData": {
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Request.GetQuery.IncludedData": {
       "attributes": "attributes",
       "identifiers": "identifiers",
       "images": "images",
@@ -14,7 +14,7 @@
       "variations": "variations",
       "vendorDetails": "vendorDetails"
     },
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Request.ListQuery.IncludedData": {
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Request.ListQuery.IncludedData": {
       "identifiers": "identifiers",
       "images": "images",
       "productTypes": "productTypes",
@@ -23,7 +23,7 @@
       "variations": "variations",
       "vendorDetails": "vendorDetails"
     },
-    "Amazon.SellingPartner.CatalogItemsV2020.ItemImage.Variant": {
+    "Amazon.`Selling Partner`.CatalogItemsV2020.ItemImage.Variant": {
       "MAIN": "main",
       "PT01": "pt01",
       "PT02": "pt02",
@@ -35,11 +35,11 @@
       "PT08": "pt08",
       "SWCH": "swch"
     },
-    "Amazon.SellingPartner.CatalogItemsV2020.ItemVariationsByMarketplace.VariationType": {
+    "Amazon.`Selling Partner`.CatalogItemsV2020.ItemVariationsByMarketplace.VariationType": {
       "CHILD": "child",
       "PARENT": "parent"
     },
-    "Amazon.SellingPartner.CatalogItemsV2020.ItemVendorDetailsByMarketplace.ReplenishmentCategory": {
+    "Amazon.`Selling Partner`.CatalogItemsV2020.ItemVendorDetailsByMarketplace.ReplenishmentCategory": {
       "ALLOCATED": "allocated",
       "BASIC_REPLENISHMENT": "basicReplenishment",
       "IN_SEASON": "inSeason",
@@ -53,17 +53,17 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Reply.GetHeaders",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Reply.ListHeaders",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Request.GetQuery",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Request.GetQuery.IncludedData",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Request.ListQuery",
-    "Amazon.SellingPartner.CatalogItemsV2020.API.Items.Request.ListQuery.IncludedData",
-    "Amazon.SellingPartner.CatalogItemsV2020.ItemImage.Variant",
-    "Amazon.SellingPartner.CatalogItemsV2020.ItemVariationsByMarketplace.VariationType",
-    "Amazon.SellingPartner.CatalogItemsV2020.ItemVendorDetailsByMarketplace.ReplenishmentCategory"
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Request.GetQuery",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Request.GetQuery.IncludedData",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Request.ListQuery",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.API.Items.Request.ListQuery.IncludedData",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.ItemImage.Variant",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.ItemVariationsByMarketplace.VariationType",
+    "Amazon.`Selling Partner`.CatalogItemsV2020.ItemVendorDetailsByMarketplace.ReplenishmentCategory"
   ],
   "operations": {
     "GET /catalog/2020-12-01/items": "items.list(_:)",

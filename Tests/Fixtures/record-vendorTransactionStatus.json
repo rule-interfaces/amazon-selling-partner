@@ -3,16 +3,16 @@
     "GET /vendor/transactions/v1/transactions/{transactionId}": "transaction(_:).get"
   },
   "cases": {
-    "Amazon.SellingPartner.VendorTransactionStatus.Transaction.Status": {
+    "Amazon.`Selling Partner`.VendorTransactionStatus.Transaction.Status": {
       "Failure": "failure",
       "Processing": "processing",
       "Success": "success"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.VendorTransactionStatus.API.Transactions.Reply.GetHeaders",
-    "Amazon.SellingPartner.VendorTransactionStatus.API.Transactions.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.VendorTransactionStatus.Transaction.Status"
+    "Amazon.`Selling Partner`.VendorTransactionStatus.API.Transactions.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.VendorTransactionStatus.API.Transactions.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.VendorTransactionStatus.Transaction.Status"
   ],
   "operations": {
     "GET /vendor/transactions/v1/transactions/{transactionId}": "transactions.get(transactionId:)"

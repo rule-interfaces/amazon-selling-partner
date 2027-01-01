@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/finances-api-model/financesV0.json",
-  "namespace": "Amazon.SellingPartner.FinancesV0",
+  "namespace": "Amazon.`Selling Partner`.FinancesV0",
   "module": "Amazon Selling Partner Finances V0",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Finances V0 Types",

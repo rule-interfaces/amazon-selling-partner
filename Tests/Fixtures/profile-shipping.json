@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/shipping-api-model/shipping.json",
-  "namespace": "Amazon.SellingPartner.Shipping",
+  "namespace": "Amazon.`Selling Partner`.Shipping",
   "module": "Amazon Selling Partner Shipping",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Shipping Types",

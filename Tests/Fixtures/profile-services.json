@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/services-api-model/services.json",
-  "namespace": "Amazon.SellingPartner.Services",
+  "namespace": "Amazon.`Selling Partner`.Services",
   "module": "Amazon Selling Partner Services",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Services Types",

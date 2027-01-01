@@ -5,26 +5,26 @@
     "POST /appIntegrations/2024-04-01/notifications/{notificationId}/feedback": "notification(_:).recordFeedback"
   },
   "cases": {
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Deletion.RequestValues.CallAsFunction.DeletionReason": {
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Deletion.RequestValues.CallAsFunction.DeletionReason": {
       "INCORRECT_CONTENT": "incorrectContent",
       "INCORRECT_RECIPIENT": "incorrectRecipient"
     },
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Request.RecordFeedback.FeedbackActionCode": {
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Request.RecordFeedback.FeedbackActionCode": {
       "SELLER_ACTION_COMPLETED": "sellerActionCompleted"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Deletion.Reply.CallAsFunctionHeaders",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Deletion.Reply.CallAsFunctionHeaders.Values",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Deletion.RequestValues.CallAsFunction",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Deletion.RequestValues.CallAsFunction.DeletionReason",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Reply.CreateHeaders",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Reply.RecordFeedbackHeaders",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Reply.RecordFeedbackHeaders.Values",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Request.Create",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Request.RecordFeedback",
-    "Amazon.SellingPartner.ApplicationIntegrations.API.Notifications.Request.RecordFeedback.FeedbackActionCode"
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Deletion.Reply.CallAsFunctionHeaders",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Deletion.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Deletion.RequestValues.CallAsFunction",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Deletion.RequestValues.CallAsFunction.DeletionReason",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Reply.RecordFeedbackHeaders",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Reply.RecordFeedbackHeaders.Values",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Request.Create",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Request.RecordFeedback",
+    "Amazon.`Selling Partner`.ApplicationIntegrations.API.Notifications.Request.RecordFeedback.FeedbackActionCode"
   ],
   "operations": {
     "POST /appIntegrations/2024-04-01/notifications": "notifications.create(_:)",

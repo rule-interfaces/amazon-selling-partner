@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/delivery-by-amazon/deliveryShipmentInvoiceV2022-07-01.json",
-  "namespace": "Amazon.SellingPartner.DeliveryShipmentInvoicing",
+  "namespace": "Amazon.`Selling Partner`.DeliveryShipmentInvoicing",
   "module": "Amazon Selling Partner Delivery Shipment Invoicing",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Delivery Shipment Invoicing Types",

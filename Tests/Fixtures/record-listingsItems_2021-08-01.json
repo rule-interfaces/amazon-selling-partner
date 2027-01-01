@@ -7,7 +7,7 @@
     "PUT /listings/2021-08-01/items/{sellerId}/{sku}": "item(_:_:).replace"
   },
   "cases": {
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.GetQuery.IncludedData": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.GetQuery.IncludedData": {
       "attributes": "attributes",
       "fulfillmentAvailability": "fulfillmentAvailability",
       "issues": "issues",
@@ -17,7 +17,7 @@
       "relationships": "relationships",
       "summaries": "summaries"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IdentifiersType": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.IdentifiersType": {
       "ASIN": "asin",
       "EAN": "ean",
       "FNSKU": "fnsku",
@@ -28,7 +28,7 @@
       "SKU": "sku",
       "UPC": "upc"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IncludedData": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.IncludedData": {
       "attributes": "attributes",
       "fulfillmentAvailability": "fulfillmentAvailability",
       "issues": "issues",
@@ -38,59 +38,59 @@
       "relationships": "relationships",
       "summaries": "summaries"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortBy": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.SortBy": {
       "createdDate": "createdDate",
       "lastUpdatedDate": "lastUpdatedDate",
       "sku": "sku"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.SortOrder": {
       "ASC": "asc",
       "DESC": "desc"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithIssueSeverity": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.WithIssueSeverity": {
       "ERROR": "error",
       "WARNING": "warning"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithStatus": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.WithStatus": {
       "BUYABLE": "buyable",
       "DISCOVERABLE": "discoverable"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithoutStatus": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.WithoutStatus": {
       "BUYABLE": "buyable",
       "DISCOVERABLE": "discoverable"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Replace.Requirements": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.Replace.Requirements": {
       "LISTING": "listing",
       "LISTING_OFFER_ONLY": "listingOfferOnly",
       "LISTING_PRODUCT_ONLY": "listingProductOnly"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ReplaceQuery.IncludedData": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ReplaceQuery.IncludedData": {
       "identifiers": "identifiers",
       "issues": "issues"
     },
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.UpdateQuery.IncludedData": {
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.UpdateQuery.IncludedData": {
       "identifiers": "identifiers",
       "issues": "issues"
     },
-    "Amazon.SellingPartner.ListingsItems.Issue.Severity": {
+    "Amazon.`Selling Partner`.ListingsItems.Issue.Severity": {
       "ERROR": "error",
       "INFO": "info",
       "WARNING": "warning"
     },
-    "Amazon.SellingPartner.ListingsItems.IssueExemption.Status": {
+    "Amazon.`Selling Partner`.ListingsItems.IssueExemption.Status": {
       "EXEMPT": "exempt",
       "EXEMPT_UNTIL_EXPIRY_DATE": "exemptUntilExpiryDate",
       "NOT_EXEMPT": "notExempt"
     },
-    "Amazon.SellingPartner.ListingsItems.ItemOfferByMarketplace.OfferType": {
+    "Amazon.`Selling Partner`.ListingsItems.ItemOfferByMarketplace.OfferType": {
       "B2B": "b2b",
       "B2C": "b2c"
     },
-    "Amazon.SellingPartner.ListingsItems.ItemRelationship.TypeValue": {
+    "Amazon.`Selling Partner`.ListingsItems.ItemRelationship.TypeValue": {
       "PACKAGE_HIERARCHY": "packageHierarchy",
       "VARIATION": "variation"
     },
-    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.ConditionType": {
+    "Amazon.`Selling Partner`.ListingsItems.ItemSummaryByMarketplace.ConditionType": {
       "club_club": "clubClub",
       "collectible_acceptable": "collectibleAcceptable",
       "collectible_good": "collectibleGood",
@@ -105,64 +105,64 @@
       "used_like_new": "usedLikeNew",
       "used_very_good": "usedVeryGood"
     },
-    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.Status": {
+    "Amazon.`Selling Partner`.ListingsItems.ItemSummaryByMarketplace.Status": {
       "BUYABLE": "buyable",
       "DISCOVERABLE": "discoverable"
     },
-    "Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse.Status": {
+    "Amazon.`Selling Partner`.ListingsItems.ListingsItemSubmissionResponse.Status": {
       "ACCEPTED": "accepted",
       "INVALID": "invalid",
       "VALID": "valid"
     },
-    "Amazon.SellingPartner.ListingsItems.PatchOperation.Op": {
+    "Amazon.`Selling Partner`.ListingsItems.PatchOperation.Op": {
       "add": "add",
       "delete": "delete",
       "merge": "merge",
       "replace": "replace"
     },
-    "Amazon.SellingPartner.ListingsItems.QuantityDiscountPlan.DiscountType": {
+    "Amazon.`Selling Partner`.ListingsItems.QuantityDiscountPlan.DiscountType": {
       "FIXED": "fixed",
       "PERCENT": "percent"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.DeleteHeaders",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.DeleteHeaders.Values",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.GetHeaders",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ListHeaders",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ReplaceHeaders",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.ReplaceHeaders.Values",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.DeleteQuery",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.GetQuery",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.GetQuery.IncludedData",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IdentifiersType",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.IncludedData",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortBy",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithIssueSeverity",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithStatus",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ListQuery.WithoutStatus",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Replace",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Replace.Requirements",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ReplaceQuery",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.ReplaceQuery.IncludedData",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.Update",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.UpdateQuery",
-    "Amazon.SellingPartner.ListingsItems.API.Items.Request.UpdateQuery.IncludedData",
-    "Amazon.SellingPartner.ListingsItems.Issue.Severity",
-    "Amazon.SellingPartner.ListingsItems.IssueExemption.Status",
-    "Amazon.SellingPartner.ListingsItems.ItemOfferByMarketplace.OfferType",
-    "Amazon.SellingPartner.ListingsItems.ItemRelationship.TypeValue",
-    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.ConditionType",
-    "Amazon.SellingPartner.ListingsItems.ItemSummaryByMarketplace.Status",
-    "Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse.Status",
-    "Amazon.SellingPartner.ListingsItems.PatchOperation.Op",
-    "Amazon.SellingPartner.ListingsItems.QuantityDiscountPlan.DiscountType"
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.DeleteHeaders",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.DeleteHeaders.Values",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.ReplaceHeaders",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.ReplaceHeaders.Values",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.DeleteQuery",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.GetQuery",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.GetQuery.IncludedData",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.IdentifiersType",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.IncludedData",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.SortBy",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.WithIssueSeverity",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.WithStatus",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ListQuery.WithoutStatus",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.Replace",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.Replace.Requirements",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ReplaceQuery",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.ReplaceQuery.IncludedData",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.Update",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.UpdateQuery",
+    "Amazon.`Selling Partner`.ListingsItems.API.Items.Request.UpdateQuery.IncludedData",
+    "Amazon.`Selling Partner`.ListingsItems.Issue.Severity",
+    "Amazon.`Selling Partner`.ListingsItems.IssueExemption.Status",
+    "Amazon.`Selling Partner`.ListingsItems.ItemOfferByMarketplace.OfferType",
+    "Amazon.`Selling Partner`.ListingsItems.ItemRelationship.TypeValue",
+    "Amazon.`Selling Partner`.ListingsItems.ItemSummaryByMarketplace.ConditionType",
+    "Amazon.`Selling Partner`.ListingsItems.ItemSummaryByMarketplace.Status",
+    "Amazon.`Selling Partner`.ListingsItems.ListingsItemSubmissionResponse.Status",
+    "Amazon.`Selling Partner`.ListingsItems.PatchOperation.Op",
+    "Amazon.`Selling Partner`.ListingsItems.QuantityDiscountPlan.DiscountType"
   ],
   "operations": {
     "DELETE /listings/2021-08-01/items/{sellerId}/{sku}": "items.delete(sellerId:sku:_:)",

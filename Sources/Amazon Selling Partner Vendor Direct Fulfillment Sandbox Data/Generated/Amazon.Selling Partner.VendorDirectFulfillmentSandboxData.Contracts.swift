@@ -1,0 +1,7 @@
+public import Amazon_Selling_Partner_Vendor_Direct_Fulfillment_Sandbox_Data_Types
+
+public enum AmazonSellingPartnerVendorDirectFulfillmentSandboxDataContracts {}
+
+extension Amazon.`Selling Partner`.VendorDirectFulfillmentSandboxData {
+    public typealias API = AmazonSellingPartnerVendorDirectFulfillmentSandboxDataContracts.API
+}

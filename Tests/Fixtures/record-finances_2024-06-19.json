@@ -5,24 +5,24 @@
     "GET /finances/2024-06-19/transactions": "transactions.list"
   },
   "cases": {
-    "Amazon.SellingPartner.Finances.Balance.BalanceType": {
+    "Amazon.`Selling Partner`.Finances.Balance.BalanceType": {
       "ACCOUNT_LEVEL_RESERVE": "accountLevelReserve",
       "AVAILABLE": "available",
       "DEFERRED": "deferred",
       "RESERVED": "reserved",
       "TOTAL": "total"
     },
-    "Amazon.SellingPartner.Finances.Context.StoreName": {
+    "Amazon.`Selling Partner`.Finances.Context.StoreName": {
       "AMAZON_FBA_FROM_ORIGIN": "amazonFbaFromOrigin",
       "AMAZON_HAUL": "amazonHaul"
     },
-    "Amazon.SellingPartner.Finances.ItemRelatedIdentifier.ItemRelatedIdentifierName": {
+    "Amazon.`Selling Partner`.Finances.ItemRelatedIdentifier.ItemRelatedIdentifierName": {
       "COUPON_ID": "couponId",
       "ORDER_ADJUSTMENT_ITEM_ID": "orderAdjustmentItemId",
       "REMOVAL_SHIPMENT_ITEM_ID": "removalShipmentItemId",
       "TRANSACTION_ID": "transactionId"
     },
-    "Amazon.SellingPartner.Finances.RelatedIdentifier.RelatedIdentifierName": {
+    "Amazon.`Selling Partner`.Finances.RelatedIdentifier.RelatedIdentifierName": {
       "DEFERRED_TRANSACTION_ID": "deferredTransactionId",
       "DISBURSEMENT_ID": "disbursementId",
       "FINANCIAL_EVENT_GROUP_ID": "financialEventGroupId",
@@ -36,19 +36,19 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Finances.API.Balances.Reply.ListHeaders",
-    "Amazon.SellingPartner.Finances.API.Balances.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Finances.API.Balances.Request.ListQuery",
-    "Amazon.SellingPartner.Finances.API.Summary.Reply.GetHeaders",
-    "Amazon.SellingPartner.Finances.API.Summary.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Finances.API.Summary.Request.GetQuery",
-    "Amazon.SellingPartner.Finances.API.Transactions.Reply.ListHeaders",
-    "Amazon.SellingPartner.Finances.API.Transactions.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Finances.API.Transactions.Request.ListQuery",
-    "Amazon.SellingPartner.Finances.Balance.BalanceType",
-    "Amazon.SellingPartner.Finances.Context.StoreName",
-    "Amazon.SellingPartner.Finances.ItemRelatedIdentifier.ItemRelatedIdentifierName",
-    "Amazon.SellingPartner.Finances.RelatedIdentifier.RelatedIdentifierName"
+    "Amazon.`Selling Partner`.Finances.API.Balances.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Finances.API.Balances.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Finances.API.Balances.Request.ListQuery",
+    "Amazon.`Selling Partner`.Finances.API.Summary.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Finances.API.Summary.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Finances.API.Summary.Request.GetQuery",
+    "Amazon.`Selling Partner`.Finances.API.Transactions.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Finances.API.Transactions.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Finances.API.Transactions.Request.ListQuery",
+    "Amazon.`Selling Partner`.Finances.Balance.BalanceType",
+    "Amazon.`Selling Partner`.Finances.Context.StoreName",
+    "Amazon.`Selling Partner`.Finances.ItemRelatedIdentifier.ItemRelatedIdentifierName",
+    "Amazon.`Selling Partner`.Finances.RelatedIdentifier.RelatedIdentifierName"
   ],
   "operations": {
     "GET /finances/2024-06-19/balances": "balances.list(_:)",

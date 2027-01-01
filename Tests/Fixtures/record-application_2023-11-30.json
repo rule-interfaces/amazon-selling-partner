@@ -3,8 +3,8 @@
     "POST /applications/2023-11-30/clientSecret": "clientSecret.rotate"
   },
   "nested": [
-    "Amazon.SellingPartner.ApplicationManagement.API.ClientSecret.Reply.RotateHeaders",
-    "Amazon.SellingPartner.ApplicationManagement.API.ClientSecret.Reply.RotateHeaders.Values"
+    "Amazon.`Selling Partner`.ApplicationManagement.API.ClientSecret.Reply.RotateHeaders",
+    "Amazon.`Selling Partner`.ApplicationManagement.API.ClientSecret.Reply.RotateHeaders.Values"
   ],
   "operations": {
     "POST /applications/2023-11-30/clientSecret": "clientSecret.rotate()"

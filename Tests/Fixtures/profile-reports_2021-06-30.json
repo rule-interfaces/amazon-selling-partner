@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/reports-api-model/reports_2021-06-30.json",
-  "namespace": "Amazon.SellingPartner.Reports",
+  "namespace": "Amazon.`Selling Partner`.Reports",
   "module": "Amazon Selling Partner Reports",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Reports Types",

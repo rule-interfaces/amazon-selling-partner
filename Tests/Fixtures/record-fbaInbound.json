@@ -3,11 +3,11 @@
     "GET /fba/inbound/v1/eligibility/itemPreview": "eligibility.itemPreview.get"
   },
   "cases": {
-    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery.Program": {
+    "Amazon.`Selling Partner`.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery.Program": {
       "COMMINGLING": "commingling",
       "INBOUND": "inbound"
     },
-    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.IneligibilityReasonList": {
+    "Amazon.`Selling Partner`.FBAInboundEligibility.ItemEligibilityPreview.IneligibilityReasonList": {
       "FBA_INB_0004": "fbaInb0004",
       "FBA_INB_0006": "fbaInb0006",
       "FBA_INB_0007": "fbaInb0007",
@@ -50,18 +50,18 @@
       "FBA_INB_0465": "fbaInb0465",
       "UNKNOWN_INB_ERROR_CODE": "unknownInbErrorCode"
     },
-    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.Program": {
+    "Amazon.`Selling Partner`.FBAInboundEligibility.ItemEligibilityPreview.Program": {
       "COMMINGLING": "commingling",
       "INBOUND": "inbound"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Reply.GetHeaders",
-    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery",
-    "Amazon.SellingPartner.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery.Program",
-    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.IneligibilityReasonList",
-    "Amazon.SellingPartner.FBAInboundEligibility.ItemEligibilityPreview.Program"
+    "Amazon.`Selling Partner`.FBAInboundEligibility.API.Eligibility.ItemPreview.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.FBAInboundEligibility.API.Eligibility.ItemPreview.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery",
+    "Amazon.`Selling Partner`.FBAInboundEligibility.API.Eligibility.ItemPreview.Request.GetQuery.Program",
+    "Amazon.`Selling Partner`.FBAInboundEligibility.ItemEligibilityPreview.IneligibilityReasonList",
+    "Amazon.`Selling Partner`.FBAInboundEligibility.ItemEligibilityPreview.Program"
   ],
   "operations": {
     "GET /fba/inbound/v1/eligibility/itemPreview": "eligibility.itemPreview.get(_:)"

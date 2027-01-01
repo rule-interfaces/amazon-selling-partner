@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/orders-api-model/ordersV0.json",
-  "namespace": "Amazon.SellingPartner.OrdersV0",
+  "namespace": "Amazon.`Selling Partner`.OrdersV0",
   "module": "Amazon Selling Partner Orders V0",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Orders V0 Types",

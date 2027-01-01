@@ -16,43 +16,43 @@
     "PUT /fba/outbound/2020-07-01/fulfillmentOrders/{sellerFulfillmentOrderId}/status": "fulfillmentOrder(_:).status.submit"
   },
   "cases": {
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Request.Get.ShippingSpeedCategories": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Request.Get.ShippingSpeedCategories": {
       "Expedited": "expedited",
       "Priority": "priority",
       "ScheduledDelivery": "scheduledDelivery",
       "Standard": "standard"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentAction": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentAction": {
       "Hold": "hold",
       "Ship": "ship"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentPolicy": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentPolicy": {
       "FillAll": "fillAll",
       "FillAllAvailable": "fillAllAvailable",
       "FillOrKill": "fillOrKill"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.ShippingSpeedCategory": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.ShippingSpeedCategory": {
       "Expedited": "expedited",
       "Priority": "priority",
       "ScheduledDelivery": "scheduledDelivery",
       "Standard": "standard"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentAction": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentAction": {
       "Hold": "hold",
       "Ship": "ship"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentPolicy": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentPolicy": {
       "FillAll": "fillAll",
       "FillAllAvailable": "fillAllAvailable",
       "FillOrKill": "fillOrKill"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.ShippingSpeedCategory": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.ShippingSpeedCategory": {
       "Expedited": "expedited",
       "Priority": "priority",
       "ScheduledDelivery": "scheduledDelivery",
       "Standard": "standard"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Request.Submit.FulfillmentOrderStatus": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Request.Submit.FulfillmentOrderStatus": {
       "Cancelled": "cancelled",
       "Complete": "complete",
       "CompletePartialled": "completePartialled",
@@ -63,7 +63,7 @@
       "Received": "received",
       "Unfulfillable": "unfulfillable"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.DropOffLocation.TypeValue": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.DropOffLocation.TypeValue": {
       "BICYCLE_BASKET": "bicycleBasket",
       "DELIVERY_BOX": "deliveryBox",
       "DO_NOT_LEAVE_UNATTENDED": "doNotLeaveUnattended",
@@ -73,21 +73,21 @@
       "GAS_METER_BOX": "gasMeterBox",
       "RECEPTIONIST": "receptionist"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FeatureSettings.FeatureFulfillmentPolicy": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FeatureSettings.FeatureFulfillmentPolicy": {
       "NotRequired": "notRequired",
       "Required": "required"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.Fee.Name": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.Fee.Name": {
       "FBAFulfillmentCODFee": "fbaFulfillmentCodFee",
       "FBAPerOrderFulfillmentFee": "fbaPerOrderFulfillmentFee",
       "FBAPerUnitFulfillmentFee": "fbaPerUnitFulfillmentFee",
       "FBATransportationFee": "fbaTransportationFee"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentAction": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentAction": {
       "Hold": "hold",
       "Ship": "ship"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentOrderStatus": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentOrderStatus": {
       "Cancelled": "cancelled",
       "Complete": "complete",
       "CompletePartialled": "completePartialled",
@@ -98,40 +98,40 @@
       "Received": "received",
       "Unfulfillable": "unfulfillable"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentPolicy": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentPolicy": {
       "FillAll": "fillAll",
       "FillAllAvailable": "fillAllAvailable",
       "FillOrKill": "fillOrKill"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.ShippingSpeedCategory": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.ShippingSpeedCategory": {
       "Expedited": "expedited",
       "Priority": "priority",
       "ScheduledDelivery": "scheduledDelivery",
       "Standard": "standard"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentPreview.ShippingSpeedCategory": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentPreview.ShippingSpeedCategory": {
       "Expedited": "expedited",
       "Priority": "priority",
       "ScheduledDelivery": "scheduledDelivery",
       "Standard": "standard"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentPreviewItem.ShippingWeightCalculationMethod": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentPreviewItem.ShippingWeightCalculationMethod": {
       "Dimensional": "dimensional",
       "Package": "package"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentShipment.FulfillmentShipmentStatus": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentShipment.FulfillmentShipmentStatus": {
       "CANCELLED_BY_FULFILLER": "cancelledByFulfiller",
       "CANCELLED_BY_SELLER": "cancelledBySeller",
       "PENDING": "pending",
       "SHIPPED": "shipped"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.InvalidItemReason.InvalidItemReasonCode": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.InvalidItemReason.InvalidItemReasonCode": {
       "DuplicateRequest": "duplicateRequest",
       "InvalidValues": "invalidValues",
       "NoCompletedShipItems": "noCompletedShipItems",
       "NoReturnableQuantity": "noReturnableQuantity"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.PackageTrackingDetails.AdditionalLocationInfo": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.PackageTrackingDetails.AdditionalLocationInfo": {
       "AS_INSTRUCTED": "asInstructed",
       "CARPORT": "carport",
       "CUSTOMER_PICKUP": "customerPickup",
@@ -159,7 +159,7 @@
       "SECURE_LOCATION": "secureLocation",
       "SIDE_DOOR": "sideDoor"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.PackageTrackingDetails.CurrentStatus": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.PackageTrackingDetails.CurrentStatus": {
       "AVAILABLE_FOR_PICKUP": "availableForPickup",
       "CUSTOMER_ACTION": "customerAction",
       "DELAYED": "delayed",
@@ -179,18 +179,18 @@
       "UNDELIVERABLE": "undeliverable",
       "UNKNOWN": "unknown"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.ReturnItem.ReturnReceivedCondition": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.ReturnItem.ReturnReceivedCondition": {
       "CarrierDamaged": "carrierDamaged",
       "CustomerDamaged": "customerDamaged",
       "Defective": "defective",
       "FulfillerDamaged": "fulfillerDamaged",
       "Sellable": "sellable"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.ReturnItem.Status": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.ReturnItem.Status": {
       "New": "new",
       "Processed": "processed"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.TrackingEvent.EventCode": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.TrackingEvent.EventCode": {
       "EVENT_101": "event101",
       "EVENT_102": "event102",
       "EVENT_201": "event201",
@@ -227,7 +227,7 @@
       "EVENT_801": "event801",
       "EVENT_804": "event804"
     },
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.Weight.Unit": {
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.Weight.Unit": {
       "KG": "kg",
       "KILOGRAMS": "kilograms",
       "LB": "lb",
@@ -235,71 +235,71 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.DeliveryOffers.Reply.GetHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.DeliveryOffers.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.DeliveryOffers.Request.Get",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameQueryHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameQueryHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameSellerSkuHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameSellerSkuHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Inventory.Request.GetFeatureNameQuery",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Inventory.Request.GetFeatureNameSellerSkuQuery",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Reply.ListHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Features.Request.ListQuery",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Cancel.Reply.CallAsFunctionHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Cancel.Reply.CallAsFunctionHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Reply.GetHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Request.Get",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Request.Get.ShippingSpeedCategories",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.CreateHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.GetHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.ListHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentAction",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentPolicy",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.ShippingSpeedCategory",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.ListQuery",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentAction",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentPolicy",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.ShippingSpeedCategory",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Return.Reply.CallAsFunctionHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Return.Reply.CallAsFunctionHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Return.RequestValues.CallAsFunction",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Reply.SubmitHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Reply.SubmitHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Request.Submit",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Request.Submit.FulfillmentOrderStatus",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.ReturnReasonCodes.Reply.ListHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.ReturnReasonCodes.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.ReturnReasonCodes.Request.ListQuery",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Tracking.Reply.GetHeaders",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Tracking.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.API.Tracking.Request.GetQuery",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.DropOffLocation.TypeValue",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FeatureSettings.FeatureFulfillmentPolicy",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.Fee.Name",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentAction",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentOrderStatus",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentPolicy",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentOrder.ShippingSpeedCategory",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentPreview.ShippingSpeedCategory",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentPreviewItem.ShippingWeightCalculationMethod",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.FulfillmentShipment.FulfillmentShipmentStatus",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.InvalidItemReason.InvalidItemReasonCode",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.PackageTrackingDetails.AdditionalLocationInfo",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.PackageTrackingDetails.CurrentStatus",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.ReturnItem.ReturnReceivedCondition",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.ReturnItem.Status",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.TrackingEvent.EventCode",
-    "Amazon.SellingPartner.FulfillmentOutboundV2020.Weight.Unit"
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.DeliveryOffers.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.DeliveryOffers.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.DeliveryOffers.Request.Get",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameQueryHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameQueryHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameSellerSkuHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Inventory.Reply.GetFeatureNameSellerSkuHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Inventory.Request.GetFeatureNameQuery",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Inventory.Request.GetFeatureNameSellerSkuQuery",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Features.Request.ListQuery",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Cancel.Reply.CallAsFunctionHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Cancel.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Request.Get",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Preview.Request.Get.ShippingSpeedCategories",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentAction",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.FulfillmentPolicy",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Create.ShippingSpeedCategory",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.ListQuery",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentAction",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.FulfillmentPolicy",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Request.Update.ShippingSpeedCategory",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Return.Reply.CallAsFunctionHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Return.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Return.RequestValues.CallAsFunction",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Reply.SubmitHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Reply.SubmitHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Request.Submit",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.FulfillmentOrders.Status.Request.Submit.FulfillmentOrderStatus",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.ReturnReasonCodes.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.ReturnReasonCodes.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.ReturnReasonCodes.Request.ListQuery",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Tracking.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Tracking.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Tracking.Request.GetQuery",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.DropOffLocation.TypeValue",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FeatureSettings.FeatureFulfillmentPolicy",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.Fee.Name",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentAction",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentOrderStatus",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.FulfillmentPolicy",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentOrder.ShippingSpeedCategory",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentPreview.ShippingSpeedCategory",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentPreviewItem.ShippingWeightCalculationMethod",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.FulfillmentShipment.FulfillmentShipmentStatus",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.InvalidItemReason.InvalidItemReasonCode",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.PackageTrackingDetails.AdditionalLocationInfo",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.PackageTrackingDetails.CurrentStatus",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.ReturnItem.ReturnReceivedCondition",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.ReturnItem.Status",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.TrackingEvent.EventCode",
+    "Amazon.`Selling Partner`.FulfillmentOutboundV2020.Weight.Unit"
   ],
   "operations": {
     "GET /fba/outbound/2020-07-01/features": "features.list(_:)",

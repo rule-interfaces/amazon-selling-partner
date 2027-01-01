@@ -12,63 +12,63 @@
     "POST /tax/invoices/2024-06-19/governmentInvoiceRequests": "governmentInvoiceRequests.create"
   },
   "cases": {
-    "Amazon.SellingPartner.Invoices.API.Exports.Request.ListQuery.Status": {
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Request.ListQuery.Status": {
       "DONE": "done",
       "ERROR": "error",
       "PROCESSING": "processing",
       "REQUESTED": "requested"
     },
-    "Amazon.SellingPartner.Invoices.API.Invoices.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Request.ListQuery.SortOrder": {
       "ASC": "asc",
       "DESC": "desc"
     },
-    "Amazon.SellingPartner.Invoices.Export.Status": {
+    "Amazon.`Selling Partner`.Invoices.Export.Status": {
       "DONE": "done",
       "ERROR": "error",
       "PROCESSING": "processing",
       "REQUESTED": "requested"
     },
-    "Amazon.SellingPartner.Invoices.GovernmentInvoiceStatusResponse.Status": {
+    "Amazon.`Selling Partner`.Invoices.GovernmentInvoiceStatusResponse.Status": {
       "ERROR": "error",
       "PROCESSING": "processing",
       "SUCCESS": "success"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Invoices.API.Attributes.Reply.GetHeaders",
-    "Amazon.SellingPartner.Invoices.API.Attributes.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Attributes.Request.GetQuery",
-    "Amazon.SellingPartner.Invoices.API.Documents.Reply.GetHeaders",
-    "Amazon.SellingPartner.Invoices.API.Documents.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Documents.Request.GetQuery",
-    "Amazon.SellingPartner.Invoices.API.Exports.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Invoices.API.Exports.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Exports.Reply.GetHeaders",
-    "Amazon.SellingPartner.Invoices.API.Exports.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Exports.Reply.ListHeaders",
-    "Amazon.SellingPartner.Invoices.API.Exports.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Exports.Request.Create",
-    "Amazon.SellingPartner.Invoices.API.Exports.Request.GetQuery",
-    "Amazon.SellingPartner.Invoices.API.Exports.Request.ListQuery",
-    "Amazon.SellingPartner.Invoices.API.Exports.Request.ListQuery.Status",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Reply.GetQueryHeaders",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Reply.GetQueryHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Reply.GetShipmentIdHeaders",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Reply.GetShipmentIdHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Request.Create",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Request.GetQuery",
-    "Amazon.SellingPartner.Invoices.API.GovernmentInvoiceRequests.Request.GetShipmentIdQuery",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Reply.GetHeaders",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Reply.ListHeaders",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Request.GetQuery",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Request.ListQuery",
-    "Amazon.SellingPartner.Invoices.API.Invoices.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.Invoices.Export.Status",
-    "Amazon.SellingPartner.Invoices.GovernmentInvoiceStatusResponse.Status"
+    "Amazon.`Selling Partner`.Invoices.API.Attributes.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Attributes.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Attributes.Request.GetQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Documents.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Documents.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Documents.Request.GetQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Request.Create",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Request.GetQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Request.ListQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Exports.Request.ListQuery.Status",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Reply.GetQueryHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Reply.GetQueryHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Reply.GetShipmentIdHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Reply.GetShipmentIdHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Request.Create",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Request.GetQuery",
+    "Amazon.`Selling Partner`.Invoices.API.GovernmentInvoiceRequests.Request.GetShipmentIdQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Request.GetQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Request.ListQuery",
+    "Amazon.`Selling Partner`.Invoices.API.Invoices.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.Invoices.Export.Status",
+    "Amazon.`Selling Partner`.Invoices.GovernmentInvoiceStatusResponse.Status"
   ],
   "operations": {
     "GET /tax/invoices/2024-06-19/attributes": "attributes.get(_:)",

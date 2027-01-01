@@ -6,18 +6,18 @@
     "GET /finances/v0/orders/{orderId}/financialEvents": "order(_:).financialEvents.list"
   },
   "nested": [
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEventGroups.FinancialEvents.Reply.ListHeaders",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEventGroups.FinancialEvents.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEventGroups.FinancialEvents.Request.ListQuery",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEventGroups.Reply.ListHeaders",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEventGroups.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEventGroups.Request.ListQuery",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEvents.Reply.ListHeaders",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEvents.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FinancesV0.API.FinancialEvents.Request.ListQuery",
-    "Amazon.SellingPartner.FinancesV0.API.Orders.FinancialEvents.Reply.ListHeaders",
-    "Amazon.SellingPartner.FinancesV0.API.Orders.FinancialEvents.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FinancesV0.API.Orders.FinancialEvents.Request.ListQuery"
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEventGroups.FinancialEvents.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEventGroups.FinancialEvents.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEventGroups.FinancialEvents.Request.ListQuery",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEventGroups.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEventGroups.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEventGroups.Request.ListQuery",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEvents.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEvents.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FinancesV0.API.FinancialEvents.Request.ListQuery",
+    "Amazon.`Selling Partner`.FinancesV0.API.Orders.FinancialEvents.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FinancesV0.API.Orders.FinancialEvents.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FinancesV0.API.Orders.FinancialEvents.Request.ListQuery"
   ],
   "operations": {
     "GET /finances/v0/financialEventGroups": "financialEventGroups.list(_:)",

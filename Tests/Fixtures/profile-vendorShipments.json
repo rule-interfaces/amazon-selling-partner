@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/vendor-shipments-api-model/vendorShipments.json",
-  "namespace": "Amazon.SellingPartner.VendorShipments",
+  "namespace": "Amazon.`Selling Partner`.VendorShipments",
   "module": "Amazon Selling Partner Vendor Shipments",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Shipments Types",

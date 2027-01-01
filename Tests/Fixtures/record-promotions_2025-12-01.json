@@ -5,27 +5,27 @@
     "GET /promotions/2025-12-01/promotions/{promotionId}/selections/{selectionId}": "promotion(_:).selection(_:).get"
   },
   "cases": {
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.GetQuery.IncludedData": {
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.GetQuery.IncludedData": {
       "CUSTOMER_SEGMENTS": "customerSegments",
       "ISSUES": "issues",
       "SELECTION": "selection"
     },
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.IncludedData": {
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.IncludedData": {
       "CUSTOMER_SEGMENTS": "customerSegments",
       "ISSUES": "issues"
     },
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.PromotionTypes": {
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.PromotionTypes": {
       "BASKET_BUILDING": "basketBuilding",
       "COUPON": "coupon",
       "DEAL": "deal",
       "PRICE_DISCOUNT": "priceDiscount"
     },
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.Revision": {
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.Revision": {
       "ANY": "any",
       "LATEST": "latest",
       "PUBLISHED": "published"
     },
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.Statuses": {
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.Statuses": {
       "CANCELLED": "cancelled",
       "CANCELLING": "cancelling",
       "EXPIRED": "expired",
@@ -34,35 +34,35 @@
       "RUNNING": "running",
       "UPCOMING": "upcoming"
     },
-    "Amazon.SellingPartner.Promotions.Budget.TypeValue": {
+    "Amazon.`Selling Partner`.Promotions.Budget.TypeValue": {
       "AMOUNT": "amount",
       "UNITS": "units"
     },
-    "Amazon.SellingPartner.Promotions.ClaimCode.TypeValue": {
+    "Amazon.`Selling Partner`.Promotions.ClaimCode.TypeValue": {
       "GROUP": "group",
       "INDIVIDUAL": "individual"
     },
-    "Amazon.SellingPartner.Promotions.CustomerSegment.SegmentType": {
+    "Amazon.`Selling Partner`.Promotions.CustomerSegment.SegmentType": {
       "BRAND": "brand",
       "PROGRAM": "program"
     },
-    "Amazon.SellingPartner.Promotions.Discount.TypeValue": {
+    "Amazon.`Selling Partner`.Promotions.Discount.TypeValue": {
       "AMOUNT_OFF": "amountOff",
       "FREE_ITEM": "freeItem",
       "PERCENTAGE_OFF": "percentageOff"
     },
-    "Amazon.SellingPartner.Promotions.GetPromotionResponse.CouponType": {
+    "Amazon.`Selling Partner`.Promotions.GetPromotionResponse.CouponType": {
       "REORDER_REWARDS": "reorderRewards",
       "STANDARD": "standard",
       "SUBSCRIBE_AND_SAVE": "subscribeAndSave"
     },
-    "Amazon.SellingPartner.Promotions.GetPromotionResponse.PromotionType": {
+    "Amazon.`Selling Partner`.Promotions.GetPromotionResponse.PromotionType": {
       "BASKET_BUILDING": "basketBuilding",
       "COUPON": "coupon",
       "DEAL": "deal",
       "PRICE_DISCOUNT": "priceDiscount"
     },
-    "Amazon.SellingPartner.Promotions.GetPromotionResponse.Status": {
+    "Amazon.`Selling Partner`.Promotions.GetPromotionResponse.Status": {
       "CANCELLED": "cancelled",
       "CANCELLING": "cancelling",
       "EXPIRED": "expired",
@@ -71,53 +71,53 @@
       "RUNNING": "running",
       "UPCOMING": "upcoming"
     },
-    "Amazon.SellingPartner.Promotions.ItemBenefit.TypeValue": {
+    "Amazon.`Selling Partner`.Promotions.ItemBenefit.TypeValue": {
       "DISCOUNTED_PRICE": "discountedPrice",
       "FIXED_PRICE": "fixedPrice"
     },
-    "Amazon.SellingPartner.Promotions.ItemIssue.Severity": {
+    "Amazon.`Selling Partner`.Promotions.ItemIssue.Severity": {
       "ERROR": "error",
       "WARNING": "warning"
     },
-    "Amazon.SellingPartner.Promotions.LatestRevision.CouponType": {
+    "Amazon.`Selling Partner`.Promotions.LatestRevision.CouponType": {
       "REORDER_REWARDS": "reorderRewards",
       "STANDARD": "standard",
       "SUBSCRIBE_AND_SAVE": "subscribeAndSave"
     },
-    "Amazon.SellingPartner.Promotions.LatestRevision.PromotionType": {
+    "Amazon.`Selling Partner`.Promotions.LatestRevision.PromotionType": {
       "BASKET_BUILDING": "basketBuilding",
       "COUPON": "coupon",
       "DEAL": "deal",
       "PRICE_DISCOUNT": "priceDiscount"
     },
-    "Amazon.SellingPartner.Promotions.LatestRevision.RevisionStatus": {
+    "Amazon.`Selling Partner`.Promotions.LatestRevision.RevisionStatus": {
       "FAILED": "failed",
       "PROCESSING": "processing"
     },
-    "Amazon.SellingPartner.Promotions.Merchandising.DisplayOnWebsite": {
+    "Amazon.`Selling Partner`.Promotions.Merchandising.DisplayOnWebsite": {
       "ALLOWED": "allowed",
       "NOT_ALLOWED": "notAllowed"
     },
-    "Amazon.SellingPartner.Promotions.PromotionBenefit.Stacking": {
+    "Amazon.`Selling Partner`.Promotions.PromotionBenefit.Stacking": {
       "ALLOWED": "allowed",
       "NOT_ALLOWED": "notAllowed"
     },
-    "Amazon.SellingPartner.Promotions.PromotionIssue.Severity": {
+    "Amazon.`Selling Partner`.Promotions.PromotionIssue.Severity": {
       "ERROR": "error",
       "WARNING": "warning"
     },
-    "Amazon.SellingPartner.Promotions.PromotionSummary.CouponType": {
+    "Amazon.`Selling Partner`.Promotions.PromotionSummary.CouponType": {
       "REORDER_REWARDS": "reorderRewards",
       "STANDARD": "standard",
       "SUBSCRIBE_AND_SAVE": "subscribeAndSave"
     },
-    "Amazon.SellingPartner.Promotions.PromotionSummary.PromotionType": {
+    "Amazon.`Selling Partner`.Promotions.PromotionSummary.PromotionType": {
       "BASKET_BUILDING": "basketBuilding",
       "COUPON": "coupon",
       "DEAL": "deal",
       "PRICE_DISCOUNT": "priceDiscount"
     },
-    "Amazon.SellingPartner.Promotions.PromotionSummary.Status": {
+    "Amazon.`Selling Partner`.Promotions.PromotionSummary.Status": {
       "CANCELLED": "cancelled",
       "CANCELLING": "cancelling",
       "EXPIRED": "expired",
@@ -126,55 +126,55 @@
       "RUNNING": "running",
       "UPCOMING": "upcoming"
     },
-    "Amazon.SellingPartner.Promotions.QuantityThreshold.TypeValue": {
+    "Amazon.`Selling Partner`.Promotions.QuantityThreshold.TypeValue": {
       "AT_LEAST": "atLeast",
       "FOR_EACH": "forEach"
     },
-    "Amazon.SellingPartner.Promotions.Selection.TypeValue": {
+    "Amazon.`Selling Partner`.Promotions.Selection.TypeValue": {
       "CATALOG": "catalog",
       "ITEMS": "items"
     },
-    "Amazon.SellingPartner.Promotions.UpfrontFee.Frequency": {
+    "Amazon.`Selling Partner`.Promotions.UpfrontFee.Frequency": {
       "DAILY": "daily",
       "ONE_TIME": "oneTime"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Promotions.API.Promotions.Reply.GetHeaders",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Reply.ListHeaders",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.GetQuery",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.GetQuery.IncludedData",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.IncludedData",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.PromotionTypes",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.Revision",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Request.ListQuery.Statuses",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Selections.Reply.GetHeaders",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Selections.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Promotions.API.Promotions.Selections.Request.GetQuery",
-    "Amazon.SellingPartner.Promotions.Budget.TypeValue",
-    "Amazon.SellingPartner.Promotions.ClaimCode.TypeValue",
-    "Amazon.SellingPartner.Promotions.CustomerSegment.SegmentType",
-    "Amazon.SellingPartner.Promotions.Discount.TypeValue",
-    "Amazon.SellingPartner.Promotions.GetPromotionResponse.CouponType",
-    "Amazon.SellingPartner.Promotions.GetPromotionResponse.PromotionType",
-    "Amazon.SellingPartner.Promotions.GetPromotionResponse.Status",
-    "Amazon.SellingPartner.Promotions.ItemBenefit.TypeValue",
-    "Amazon.SellingPartner.Promotions.ItemIssue.Severity",
-    "Amazon.SellingPartner.Promotions.LatestRevision.CouponType",
-    "Amazon.SellingPartner.Promotions.LatestRevision.PromotionType",
-    "Amazon.SellingPartner.Promotions.LatestRevision.RevisionStatus",
-    "Amazon.SellingPartner.Promotions.Merchandising.DisplayOnWebsite",
-    "Amazon.SellingPartner.Promotions.PromotionBenefit.Stacking",
-    "Amazon.SellingPartner.Promotions.PromotionIssue.Severity",
-    "Amazon.SellingPartner.Promotions.PromotionSummary.CouponType",
-    "Amazon.SellingPartner.Promotions.PromotionSummary.PromotionType",
-    "Amazon.SellingPartner.Promotions.PromotionSummary.Status",
-    "Amazon.SellingPartner.Promotions.QuantityThreshold.TypeValue",
-    "Amazon.SellingPartner.Promotions.Selection.TypeValue",
-    "Amazon.SellingPartner.Promotions.UpfrontFee.Frequency"
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.GetQuery",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.GetQuery.IncludedData",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.IncludedData",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.PromotionTypes",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.Revision",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Request.ListQuery.Statuses",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Selections.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Selections.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Promotions.API.Promotions.Selections.Request.GetQuery",
+    "Amazon.`Selling Partner`.Promotions.Budget.TypeValue",
+    "Amazon.`Selling Partner`.Promotions.ClaimCode.TypeValue",
+    "Amazon.`Selling Partner`.Promotions.CustomerSegment.SegmentType",
+    "Amazon.`Selling Partner`.Promotions.Discount.TypeValue",
+    "Amazon.`Selling Partner`.Promotions.GetPromotionResponse.CouponType",
+    "Amazon.`Selling Partner`.Promotions.GetPromotionResponse.PromotionType",
+    "Amazon.`Selling Partner`.Promotions.GetPromotionResponse.Status",
+    "Amazon.`Selling Partner`.Promotions.ItemBenefit.TypeValue",
+    "Amazon.`Selling Partner`.Promotions.ItemIssue.Severity",
+    "Amazon.`Selling Partner`.Promotions.LatestRevision.CouponType",
+    "Amazon.`Selling Partner`.Promotions.LatestRevision.PromotionType",
+    "Amazon.`Selling Partner`.Promotions.LatestRevision.RevisionStatus",
+    "Amazon.`Selling Partner`.Promotions.Merchandising.DisplayOnWebsite",
+    "Amazon.`Selling Partner`.Promotions.PromotionBenefit.Stacking",
+    "Amazon.`Selling Partner`.Promotions.PromotionIssue.Severity",
+    "Amazon.`Selling Partner`.Promotions.PromotionSummary.CouponType",
+    "Amazon.`Selling Partner`.Promotions.PromotionSummary.PromotionType",
+    "Amazon.`Selling Partner`.Promotions.PromotionSummary.Status",
+    "Amazon.`Selling Partner`.Promotions.QuantityThreshold.TypeValue",
+    "Amazon.`Selling Partner`.Promotions.Selection.TypeValue",
+    "Amazon.`Selling Partner`.Promotions.UpfrontFee.Frequency"
   ],
   "operations": {
     "GET /promotions/2025-12-01/promotions": "promotions.list(_:)",

@@ -10,18 +10,18 @@
     extension Allocations {
         @Test
         func `A barcode of an identifier`() {
-            let item = Amazon.SellingPartner.CatalogItems.ItemIdentifier(identifierType: "EAN", identifier: "4006381333931")
-            let older = Amazon.SellingPartner.CatalogItemsV2020.ItemIdentifier(identifierType: "EAN", identifier: "4006381333931")
-            let line = Amazon.SellingPartner.FinancesInvoices.ItemIdentifier(itemIdentifierName: .ean, itemIdentifierValue: "4006381333931")
-            let container = Amazon.SellingPartner.VendorShipments.ContainerIdentification(
+            let item = Amazon.`Selling Partner`.CatalogItems.ItemIdentifier(identifierType: "EAN", identifier: "4006381333931")
+            let older = Amazon.`Selling Partner`.CatalogItemsV2020.ItemIdentifier(identifierType: "EAN", identifier: "4006381333931")
+            let line = Amazon.`Selling Partner`.FinancesInvoices.ItemIdentifier(itemIdentifierName: .ean, itemIdentifierValue: "4006381333931")
+            let container = Amazon.`Selling Partner`.VendorShipments.ContainerIdentification(
                 containerIdentificationType: .sscc,
                 containerIdentificationNumber: "00340123450000000000"
             )
-            Self.record("Amazon.SellingPartner.CatalogItems.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(item.gtin) }
-            Self.record("Amazon.SellingPartner.CatalogItemsV2020.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(older.gtin) }
-            Self.record("Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(line.gtin) }
-            Self.record("Amazon.SellingPartner.VendorShipments.ContainerIdentification.gtin", expected: 0) { Benchmark.consume(container.gtin) }
-            Self.record("Amazon.SellingPartner.VendorShipments.ContainerIdentification.sscc", expected: 1) { Benchmark.consume(container.sscc) }
+            Self.record("Amazon.`Selling Partner`.CatalogItems.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(item.gtin) }
+            Self.record("Amazon.`Selling Partner`.CatalogItemsV2020.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(older.gtin) }
+            Self.record("Amazon.`Selling Partner`.FinancesInvoices.ItemIdentifier.gtin", expected: 0) { Benchmark.consume(line.gtin) }
+            Self.record("Amazon.`Selling Partner`.VendorShipments.ContainerIdentification.gtin", expected: 0) { Benchmark.consume(container.gtin) }
+            Self.record("Amazon.`Selling Partner`.VendorShipments.ContainerIdentification.sscc", expected: 1) { Benchmark.consume(container.sscc) }
         }
     }
 #endif

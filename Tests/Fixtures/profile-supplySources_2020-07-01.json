@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/supply-sources-api-model/supplySources_2020-07-01.json",
-  "namespace": "Amazon.SellingPartner.SupplySources",
+  "namespace": "Amazon.`Selling Partner`.SupplySources",
   "module": "Amazon Selling Partner Supply Sources",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Supply Sources Types",

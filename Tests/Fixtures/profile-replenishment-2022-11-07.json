@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/replenishment-api-model/replenishment-2022-11-07.json",
-  "namespace": "Amazon.SellingPartner.Replenishment",
+  "namespace": "Amazon.`Selling Partner`.Replenishment",
   "module": "Amazon Selling Partner Replenishment",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Replenishment Types",

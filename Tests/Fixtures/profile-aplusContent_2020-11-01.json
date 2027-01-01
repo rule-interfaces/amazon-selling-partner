@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/aplus-content-api-model/aplusContent_2020-11-01.json",
-  "namespace": "Amazon.SellingPartner.APlusContent",
+  "namespace": "Amazon.`Selling Partner`.APlusContent",
   "module": "Amazon Selling Partner A Plus Content",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner A Plus Content Types",

@@ -23,7 +23,7 @@
     "PUT /awd/2024-05-09/outboundOrders/{orderId}": "outboundOrder(_:).update"
   },
   "cases": {
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Request.Update.OrderStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Request.Update.OrderStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CONFIRMED": "confirmed",
@@ -31,11 +31,11 @@
       "EXPIRED": "expired",
       "VALIDATING": "validating"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.GetQuery.SkuQuantities": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.GetQuery.SkuQuantities": {
       "HIDE": "hide",
       "SHOW": "show"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.ShipmentStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.ShipmentStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CREATED": "created",
@@ -44,27 +44,27 @@
       "RECEIVING": "receiving",
       "SHIPPED": "shipped"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortBy": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortBy": {
       "CREATED_AT": "createdAt",
       "UPDATED_AT": "updatedAt"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortOrder": {
       "ASCENDING": "ascending",
       "DESCENDING": "descending"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Request.ListQuery.Details": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Request.ListQuery.Details": {
       "HIDE": "hide",
       "SHOW": "show"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Request.ListQuery.SortOrder": {
       "ASCENDING": "ascending",
       "DESCENDING": "descending"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.ListQuery.SortOrder": {
       "ASCENDING": "ascending",
       "DESCENDING": "descending"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.Update.OrderStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.Update.OrderStatus": {
       "CONFIRMED": "confirmed",
       "DRAFT": "draft",
       "ELIGIBLE": "eligible",
@@ -75,19 +75,19 @@
       "SUCCESS": "success",
       "VALIDATING": "validating"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Request.ListQuery.SortOrder": {
       "ASCENDING": "ascending",
       "DESCENDING": "descending"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.DistributionPackage.TypeValue": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.DistributionPackage.TypeValue": {
       "CASE": "case",
       "PALLET": "pallet"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundEligibility.Status": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundEligibility.Status": {
       "ELIGIBLE": "eligible",
       "INELIGIBLE": "ineligible"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundOrder.OrderStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundOrder.OrderStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CONFIRMED": "confirmed",
@@ -95,7 +95,7 @@
       "EXPIRED": "expired",
       "VALIDATING": "validating"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundShipment.ShipmentStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundShipment.ShipmentStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CREATED": "created",
@@ -104,7 +104,7 @@
       "RECEIVING": "receiving",
       "SHIPPED": "shipped"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundShipmentSummary.ShipmentStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundShipmentSummary.ShipmentStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CREATED": "created",
@@ -113,16 +113,16 @@
       "RECEIVING": "receiving",
       "SHIPPED": "shipped"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.InventoryQuantity.UnitOfMeasurement": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InventoryQuantity.UnitOfMeasurement": {
       "CASES": "cases",
       "PALLETS": "pallets",
       "PRODUCT_UNITS": "productUnits"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.OrderAttribute.OrderPreferenceValue": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OrderAttribute.OrderPreferenceValue": {
       "SET": "set",
       "UNSET": "unset"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.OutboundOrder.OrderStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundOrder.OrderStatus": {
       "CONFIRMED": "confirmed",
       "DRAFT": "draft",
       "ELIGIBLE": "eligible",
@@ -133,7 +133,7 @@
       "SUCCESS": "success",
       "VALIDATING": "validating"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.OutboundShipment.ShipmentStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundShipment.ShipmentStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CREATED": "created",
@@ -143,7 +143,7 @@
       "RECEIVED": "received",
       "RECEIVING": "receiving"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.OutboundShipmentSummary.ShipmentStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundShipmentSummary.ShipmentStatus": {
       "CANCELLED": "cancelled",
       "CLOSED": "closed",
       "CREATED": "created",
@@ -153,24 +153,24 @@
       "RECEIVED": "received",
       "RECEIVING": "receiving"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PackageDimensions.UnitOfMeasurement": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PackageDimensions.UnitOfMeasurement": {
       "CENTIMETERS": "centimeters",
       "INCHES": "inches"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PackageVolume.UnitOfMeasurement": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PackageVolume.UnitOfMeasurement": {
       "CBM": "cbm",
       "CC": "cc",
       "CU_IN": "cuIn"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PackageWeight.UnitOfMeasurement": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PackageWeight.UnitOfMeasurement": {
       "KILOGRAMS": "kilograms",
       "POUNDS": "pounds"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepDetails.LabelOwner": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepDetails.LabelOwner": {
       "AMAZON": "amazon",
       "SELF": "self"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepDetails.PrepCategory": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepDetails.PrepCategory": {
       "ADULT": "adult",
       "BABY": "baby",
       "FC_PROVIDED": "fcProvided",
@@ -186,15 +186,15 @@
       "TEXTILE": "textile",
       "UNKNOWN": "unknown"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepDetails.PrepOwner": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepDetails.PrepOwner": {
       "AMAZON": "amazon",
       "SELF": "self"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepInstruction.PrepOwner": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepInstruction.PrepOwner": {
       "AMAZON": "amazon",
       "SELF": "self"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.ReplenishmentOrder.Status": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ReplenishmentOrder.Status": {
       "CONFIRMED": "confirmed",
       "CREATED": "created",
       "ELIGIBLE": "eligible",
@@ -205,17 +205,17 @@
       "SUCCESS": "success",
       "VALIDATING": "validating"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.ReplenishmentPreferences.Confirmation": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ReplenishmentPreferences.Confirmation": {
       "AUTO": "auto",
       "MANUAL": "manual"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.ShipmentLabelPageTypes.LabelStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentLabelPageTypes.LabelStatus": {
       "GENERATED": "generated",
       "GENERATING": "generating",
       "GENERATION_FAILED": "generationFailed",
       "NOT_READY": "notReady"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.ShipmentLabelPageTypes.PageTypes": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentLabelPageTypes.PageTypes": {
       "A4_2_HORIZONTAL": "a42Horizontal",
       "A4_PAPER": "a4Paper",
       "LETTER_2": "letter2",
@@ -226,106 +226,106 @@
       "THERMAL_NO_CARRIER_ROTATION": "thermalNoCarrierRotation",
       "THERMAL_SQUARE_10CM": "thermalSquare10Cm"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.ShipmentLabels.LabelStatus": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentLabels.LabelStatus": {
       "GENERATED": "generated",
       "GENERATING": "generating",
       "GENERATION_FAILED": "generationFailed",
       "NOT_READY": "notReady"
     },
-    "Amazon.SellingPartner.WarehousingAndDistribution.SkuEligibility.Status": {
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.SkuEligibility.Status": {
       "ELIGIBLE": "eligible",
       "INELIGIBLE": "ineligible"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundEligibility.Reply.CheckHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundEligibility.Reply.CheckHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundEligibility.Request.Check",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.CancelHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.CancelHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.ConfirmHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.ConfirmHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.CreateHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.GetHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Request.Create",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Request.Update",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundOrders.Request.Update.OrderStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.LabelPageTypes.Reply.ListHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.LabelPageTypes.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Labels.Reply.GetHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Labels.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Labels.Request.GetQuery",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Reply.GetHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Reply.ListHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.GetQuery",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.GetQuery.SkuQuantities",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.ShipmentStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortBy",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Transport.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Transport.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.InboundShipments.Transport.Request.Update",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Reply.ListHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Request.ListQuery",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Request.ListQuery.Details",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.Inventory.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.ConfirmHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.ConfirmHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.CreateHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.GetHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.ListHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.Create",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.ListQuery",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.Update",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.OutboundOrders.Request.Update.OrderStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ConfirmHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ConfirmHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.CreateHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.GetHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ListHeaders",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Request.Create",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Request.ListQuery",
-    "Amazon.SellingPartner.WarehousingAndDistribution.API.ReplenishmentOrders.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.WarehousingAndDistribution.DistributionPackage.TypeValue",
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundEligibility.Status",
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundOrder.OrderStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundShipment.ShipmentStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.InboundShipmentSummary.ShipmentStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.InventoryQuantity.UnitOfMeasurement",
-    "Amazon.SellingPartner.WarehousingAndDistribution.OrderAttribute.OrderPreferenceValue",
-    "Amazon.SellingPartner.WarehousingAndDistribution.OutboundOrder.OrderStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.OutboundShipment.ShipmentStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.OutboundShipmentSummary.ShipmentStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PackageDimensions.UnitOfMeasurement",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PackageVolume.UnitOfMeasurement",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PackageWeight.UnitOfMeasurement",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepDetails.LabelOwner",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepDetails.PrepCategory",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepDetails.PrepOwner",
-    "Amazon.SellingPartner.WarehousingAndDistribution.PrepInstruction.PrepOwner",
-    "Amazon.SellingPartner.WarehousingAndDistribution.ReplenishmentOrder.Status",
-    "Amazon.SellingPartner.WarehousingAndDistribution.ReplenishmentPreferences.Confirmation",
-    "Amazon.SellingPartner.WarehousingAndDistribution.ShipmentLabelPageTypes.LabelStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.ShipmentLabelPageTypes.PageTypes",
-    "Amazon.SellingPartner.WarehousingAndDistribution.ShipmentLabels.LabelStatus",
-    "Amazon.SellingPartner.WarehousingAndDistribution.SkuEligibility.Status"
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundEligibility.Reply.CheckHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundEligibility.Reply.CheckHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundEligibility.Request.Check",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.CancelHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.CancelHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.ConfirmHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.ConfirmHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Request.Create",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Request.Update",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundOrders.Request.Update.OrderStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.LabelPageTypes.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.LabelPageTypes.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Labels.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Labels.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Labels.Request.GetQuery",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.GetQuery",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.GetQuery.SkuQuantities",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.ShipmentStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortBy",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Transport.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Transport.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.InboundShipments.Transport.Request.Update",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Request.ListQuery",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Request.ListQuery.Details",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.Inventory.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.ConfirmHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.ConfirmHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.Create",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.ListQuery",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.Update",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.OutboundOrders.Request.Update.OrderStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ConfirmHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ConfirmHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Request.Create",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Request.ListQuery",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.API.ReplenishmentOrders.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.DistributionPackage.TypeValue",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundEligibility.Status",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundOrder.OrderStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundShipment.ShipmentStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InboundShipmentSummary.ShipmentStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.InventoryQuantity.UnitOfMeasurement",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OrderAttribute.OrderPreferenceValue",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundOrder.OrderStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundShipment.ShipmentStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundShipmentSummary.ShipmentStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PackageDimensions.UnitOfMeasurement",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PackageVolume.UnitOfMeasurement",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PackageWeight.UnitOfMeasurement",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepDetails.LabelOwner",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepDetails.PrepCategory",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepDetails.PrepOwner",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.PrepInstruction.PrepOwner",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ReplenishmentOrder.Status",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ReplenishmentPreferences.Confirmation",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentLabelPageTypes.LabelStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentLabelPageTypes.PageTypes",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentLabels.LabelStatus",
+    "Amazon.`Selling Partner`.WarehousingAndDistribution.SkuEligibility.Status"
   ],
   "operations": {
     "GET /awd/2024-05-09/inboundOrders/{orderId}": "inboundOrders.get(orderId:)",

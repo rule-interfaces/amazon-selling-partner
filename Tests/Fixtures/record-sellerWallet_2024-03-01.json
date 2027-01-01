@@ -14,79 +14,79 @@
     "PUT /finances/transfers/wallet/2024-03-01/transferSchedules": "transferSchedules.update"
   },
   "cases": {
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Create.TransactionType": {
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Create.TransactionType": {
       "CREDIT": "credit",
       "DEBIT": "debit"
     },
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Create.TransferScheduleStatus": {
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Create.TransferScheduleStatus": {
       "DELETED": "deleted",
       "DISABLED": "disabled",
       "ENABLED": "enabled",
       "EXPIRED": "expired"
     },
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Update.TransactionType": {
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Update.TransactionType": {
       "CREDIT": "credit",
       "DEBIT": "debit"
     },
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Update.TransferScheduleStatus": {
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Update.TransferScheduleStatus": {
       "DELETED": "deleted",
       "DISABLED": "disabled",
       "ENABLED": "enabled",
       "EXPIRED": "expired"
     },
-    "Amazon.SellingPartner.SellerWallet.Balance.BalanceType": {
+    "Amazon.`Selling Partner`.SellerWallet.Balance.BalanceType": {
       "AVAILABLE": "available",
       "LOCKED_IN": "lockedIn",
       "LOCKED_OUT": "lockedOut",
       "TOTAL": "total"
     },
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankAccountHolderStatus": {
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankAccountHolderStatus": {
       "ACTIVE": "active",
       "INACTIVE": "inactive",
       "UNDER_REVIEW": "underReview",
       "VERIFICATION_FAILED": "verificationFailed"
     },
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankAccountNumberFormat": {
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankAccountNumberFormat": {
       "BBAN": "bban",
       "IBAN": "iban"
     },
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankAccountOwnershipType": {
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankAccountOwnershipType": {
       "SELF": "self",
       "THIRD_PARTY": "thirdParty"
     },
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankNumberFormat": {
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankNumberFormat": {
       "BASIC": "basic",
       "BIC": "bic"
     },
-    "Amazon.SellingPartner.SellerWallet.Fee.FeeType": {
+    "Amazon.`Selling Partner`.SellerWallet.Fee.FeeType": {
       "MISCELLANEOUS_FEE": "miscellaneousFee",
       "TAX": "tax",
       "TRANSACTION_FEE": "transactionFee"
     },
-    "Amazon.SellingPartner.SellerWallet.FxRateDetails.RateDirection": {
+    "Amazon.`Selling Partner`.SellerWallet.FxRateDetails.RateDirection": {
       "BUY": "buy",
       "SELL": "sell"
     },
-    "Amazon.SellingPartner.SellerWallet.PayeeContactInformation.PayeeEntityType": {
+    "Amazon.`Selling Partner`.SellerWallet.PayeeContactInformation.PayeeEntityType": {
       "BUSINESS": "business",
       "INDIVIDUAL": "individual",
       "TAX_AUTHORITY": "taxAuthority"
     },
-    "Amazon.SellingPartner.SellerWallet.PaymentPreference.PaymentPreferencePaymentType": {
+    "Amazon.`Selling Partner`.SellerWallet.PaymentPreference.PaymentPreferencePaymentType": {
       "AMOUNT": "amount",
       "PERCENTAGE": "percentage"
     },
-    "Amazon.SellingPartner.SellerWallet.ScheduleExpression.RecurringFrequency": {
+    "Amazon.`Selling Partner`.SellerWallet.ScheduleExpression.RecurringFrequency": {
       "BIWEEKLY": "biweekly",
       "DAILY": "daily",
       "MONTHLY": "monthly",
       "WEEKLY": "weekly"
     },
-    "Amazon.SellingPartner.SellerWallet.ScheduleExpression.ScheduleExpressionType": {
+    "Amazon.`Selling Partner`.SellerWallet.ScheduleExpression.ScheduleExpressionType": {
       "ONE_TIME": "oneTime",
       "RECURRING": "recurring"
     },
-    "Amazon.SellingPartner.SellerWallet.Transaction.TransactionStatus": {
+    "Amazon.`Selling Partner`.SellerWallet.Transaction.TransactionStatus": {
       "EXPIRED": "expired",
       "FAILED": "failed",
       "FAILED_CREDITS_APPLIED": "failedCreditsApplied",
@@ -94,19 +94,19 @@
       "PENDING_USER_APPROVAL": "pendingUserApproval",
       "SUCCESSFUL": "successful"
     },
-    "Amazon.SellingPartner.SellerWallet.Transaction.TransactionType": {
+    "Amazon.`Selling Partner`.SellerWallet.Transaction.TransactionType": {
       "CREDIT": "credit",
       "DEBIT": "debit"
     },
-    "Amazon.SellingPartner.SellerWallet.TransactionAccount.BankAccountNumberFormat": {
+    "Amazon.`Selling Partner`.SellerWallet.TransactionAccount.BankAccountNumberFormat": {
       "BBAN": "bban",
       "IBAN": "iban"
     },
-    "Amazon.SellingPartner.SellerWallet.TransferSchedule.TransactionType": {
+    "Amazon.`Selling Partner`.SellerWallet.TransferSchedule.TransactionType": {
       "CREDIT": "credit",
       "DEBIT": "debit"
     },
-    "Amazon.SellingPartner.SellerWallet.TransferSchedule.TransferScheduleStatus": {
+    "Amazon.`Selling Partner`.SellerWallet.TransferSchedule.TransferScheduleStatus": {
       "DELETED": "deleted",
       "DISABLED": "disabled",
       "ENABLED": "enabled",
@@ -114,71 +114,71 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Balance.Reply.ListHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Balance.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Balance.Request.ListQuery",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Reply.GetHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Reply.ListHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Request.GetQuery",
-    "Amazon.SellingPartner.SellerWallet.API.Accounts.Request.ListQuery",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Reply.CreateHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Reply.GetHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Reply.ListHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Request.Create",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Request.CreateHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Request.CreateHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Request.CreateQuery",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Request.GetQuery",
-    "Amazon.SellingPartner.SellerWallet.API.Transactions.Request.ListQuery",
-    "Amazon.SellingPartner.SellerWallet.API.TransferPreview.Reply.GetHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferPreview.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferPreview.Request.GetQuery",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.CreateHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.DeleteHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.DeleteHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.GetHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.ListHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Create",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Create.TransactionType",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Create.TransferScheduleStatus",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.CreateHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.CreateHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.CreateQuery",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.DeleteQuery",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.GetQuery",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.ListQuery",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Update",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Update.TransactionType",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.Update.TransferScheduleStatus",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.UpdateHeaders",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.UpdateHeaders.Values",
-    "Amazon.SellingPartner.SellerWallet.API.TransferSchedules.Request.UpdateQuery",
-    "Amazon.SellingPartner.SellerWallet.Balance.BalanceType",
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankAccountHolderStatus",
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankAccountNumberFormat",
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankAccountOwnershipType",
-    "Amazon.SellingPartner.SellerWallet.BankAccount.BankNumberFormat",
-    "Amazon.SellingPartner.SellerWallet.Fee.FeeType",
-    "Amazon.SellingPartner.SellerWallet.FxRateDetails.RateDirection",
-    "Amazon.SellingPartner.SellerWallet.PayeeContactInformation.PayeeEntityType",
-    "Amazon.SellingPartner.SellerWallet.PaymentPreference.PaymentPreferencePaymentType",
-    "Amazon.SellingPartner.SellerWallet.ScheduleExpression.RecurringFrequency",
-    "Amazon.SellingPartner.SellerWallet.ScheduleExpression.ScheduleExpressionType",
-    "Amazon.SellingPartner.SellerWallet.Transaction.TransactionStatus",
-    "Amazon.SellingPartner.SellerWallet.Transaction.TransactionType",
-    "Amazon.SellingPartner.SellerWallet.TransactionAccount.BankAccountNumberFormat",
-    "Amazon.SellingPartner.SellerWallet.TransferSchedule.TransactionType",
-    "Amazon.SellingPartner.SellerWallet.TransferSchedule.TransferScheduleStatus"
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Balance.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Balance.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Balance.Request.ListQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Request.GetQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.Accounts.Request.ListQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Request.Create",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Request.CreateHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Request.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Request.CreateQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Request.GetQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.Transactions.Request.ListQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferPreview.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferPreview.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferPreview.Request.GetQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.DeleteHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.DeleteHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Create",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Create.TransactionType",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Create.TransferScheduleStatus",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.CreateHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.CreateQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.DeleteQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.GetQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.ListQuery",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Update",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Update.TransactionType",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.Update.TransferScheduleStatus",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.UpdateHeaders",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.SellerWallet.API.TransferSchedules.Request.UpdateQuery",
+    "Amazon.`Selling Partner`.SellerWallet.Balance.BalanceType",
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankAccountHolderStatus",
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankAccountNumberFormat",
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankAccountOwnershipType",
+    "Amazon.`Selling Partner`.SellerWallet.BankAccount.BankNumberFormat",
+    "Amazon.`Selling Partner`.SellerWallet.Fee.FeeType",
+    "Amazon.`Selling Partner`.SellerWallet.FxRateDetails.RateDirection",
+    "Amazon.`Selling Partner`.SellerWallet.PayeeContactInformation.PayeeEntityType",
+    "Amazon.`Selling Partner`.SellerWallet.PaymentPreference.PaymentPreferencePaymentType",
+    "Amazon.`Selling Partner`.SellerWallet.ScheduleExpression.RecurringFrequency",
+    "Amazon.`Selling Partner`.SellerWallet.ScheduleExpression.ScheduleExpressionType",
+    "Amazon.`Selling Partner`.SellerWallet.Transaction.TransactionStatus",
+    "Amazon.`Selling Partner`.SellerWallet.Transaction.TransactionType",
+    "Amazon.`Selling Partner`.SellerWallet.TransactionAccount.BankAccountNumberFormat",
+    "Amazon.`Selling Partner`.SellerWallet.TransferSchedule.TransactionType",
+    "Amazon.`Selling Partner`.SellerWallet.TransferSchedule.TransferScheduleStatus"
   ],
   "operations": {
     "DELETE /finances/transfers/wallet/2024-03-01/transferSchedules/{transferScheduleId}": "transferSchedules.delete(transferScheduleId:_:)",

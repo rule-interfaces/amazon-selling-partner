@@ -4,7 +4,7 @@
     "GET /finances/invoices/2026-06-25/invoices/{invoiceIdentifier}": "invoice(_:).get"
   },
   "cases": {
-    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceStatus": {
+    "Amazon.`Selling Partner`.FinancesInvoices.InvoiceHeader.InvoiceStatus": {
       "DEDUCTED": "deducted",
       "IN_PROGRESS": "inProgress",
       "PAID": "paid",
@@ -12,11 +12,11 @@
       "PARTIALLY_PAID": "partiallyPaid",
       "REJECTED": "rejected"
     },
-    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceType": {
+    "Amazon.`Selling Partner`.FinancesInvoices.InvoiceHeader.InvoiceType": {
       "AP_INVENTORY": "apInventory",
       "OTHER": "other"
     },
-    "Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.ItemIdentifierName": {
+    "Amazon.`Selling Partner`.FinancesInvoices.ItemIdentifier.ItemIdentifierName": {
       "ASIN": "asin",
       "EAN": "ean",
       "EXTERNAL_ID": "externalId",
@@ -24,23 +24,23 @@
       "SKU": "sku",
       "UPC": "upc"
     },
-    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.LineItemType": {
+    "Amazon.`Selling Partner`.FinancesInvoices.LineItemContext.LineItemType": {
       "GOODS": "goods",
       "OTHERS": "others",
       "SERVICES": "services"
     },
-    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.ServiceChargeType": {
+    "Amazon.`Selling Partner`.FinancesInvoices.LineItemContext.ServiceChargeType": {
       "DAMAGE_ALLOWANCE": "damageAllowance",
       "FBA_INVENTORY_STORAGE_FEE": "fbaInventoryStorageFee",
       "OTHER": "other",
       "PRICE_PROTECTION": "priceProtection"
     },
-    "Amazon.SellingPartner.FinancesInvoices.PartnerMetadata.PartnerType": {
+    "Amazon.`Selling Partner`.FinancesInvoices.PartnerMetadata.PartnerType": {
       "AMAZON": "amazon",
       "SELLER": "seller",
       "VENDOR": "vendor"
     },
-    "Amazon.SellingPartner.FinancesInvoices.RelatedIdentifier.RelatedIdentifierName": {
+    "Amazon.`Selling Partner`.FinancesInvoices.RelatedIdentifier.RelatedIdentifierName": {
       "AGREEMENT_IDS": "agreementIds",
       "ASN_IDS": "asnIds",
       "PAYEE_CODE": "payeeCode",
@@ -52,27 +52,27 @@
       "VENDOR_CODE": "vendorCode",
       "WAREHOUSE_ID": "warehouseId"
     },
-    "Amazon.SellingPartner.FinancesInvoices.VarianceReason.VarianceType": {
+    "Amazon.`Selling Partner`.FinancesInvoices.VarianceReason.VarianceType": {
       "OTHER": "other",
       "PPV": "ppv",
       "PQV": "pqv"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.GetHeaders",
-    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.ListHeaders",
-    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Request.GetQuery",
-    "Amazon.SellingPartner.FinancesInvoices.API.Invoices.Request.ListQuery",
-    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceStatus",
-    "Amazon.SellingPartner.FinancesInvoices.InvoiceHeader.InvoiceType",
-    "Amazon.SellingPartner.FinancesInvoices.ItemIdentifier.ItemIdentifierName",
-    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.LineItemType",
-    "Amazon.SellingPartner.FinancesInvoices.LineItemContext.ServiceChargeType",
-    "Amazon.SellingPartner.FinancesInvoices.PartnerMetadata.PartnerType",
-    "Amazon.SellingPartner.FinancesInvoices.RelatedIdentifier.RelatedIdentifierName",
-    "Amazon.SellingPartner.FinancesInvoices.VarianceReason.VarianceType"
+    "Amazon.`Selling Partner`.FinancesInvoices.API.Invoices.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.FinancesInvoices.API.Invoices.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.FinancesInvoices.API.Invoices.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FinancesInvoices.API.Invoices.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FinancesInvoices.API.Invoices.Request.GetQuery",
+    "Amazon.`Selling Partner`.FinancesInvoices.API.Invoices.Request.ListQuery",
+    "Amazon.`Selling Partner`.FinancesInvoices.InvoiceHeader.InvoiceStatus",
+    "Amazon.`Selling Partner`.FinancesInvoices.InvoiceHeader.InvoiceType",
+    "Amazon.`Selling Partner`.FinancesInvoices.ItemIdentifier.ItemIdentifierName",
+    "Amazon.`Selling Partner`.FinancesInvoices.LineItemContext.LineItemType",
+    "Amazon.`Selling Partner`.FinancesInvoices.LineItemContext.ServiceChargeType",
+    "Amazon.`Selling Partner`.FinancesInvoices.PartnerMetadata.PartnerType",
+    "Amazon.`Selling Partner`.FinancesInvoices.RelatedIdentifier.RelatedIdentifierName",
+    "Amazon.`Selling Partner`.FinancesInvoices.VarianceReason.VarianceType"
   ],
   "operations": {
     "GET /finances/invoices/2026-06-25/invoices": "invoices.list(_:)",

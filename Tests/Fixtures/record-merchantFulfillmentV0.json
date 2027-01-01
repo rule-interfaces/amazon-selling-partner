@@ -7,16 +7,16 @@
     "POST /mfn/v0/shipments": "shipments.create"
   },
   "cases": {
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Request.Create.HazmatType": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Request.Create.HazmatType": {
       "LQHazmat": "lqHazmat",
       "None": "none"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.AvailableCarrierWillPickUpOption.CarrierWillPickUpOption": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.AvailableCarrierWillPickUpOption.CarrierWillPickUpOption": {
       "CarrierWillPickUp": "carrierWillPickUp",
       "NoPreference": "noPreference",
       "ShipperWillDropOff": "shipperWillDropOff"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.AvailableDeliveryExperienceOption.DeliveryExperienceOption": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.AvailableDeliveryExperienceOption.DeliveryExperienceOption": {
       "DeliveryConfirmationWithAdultSignature": "deliveryConfirmationWithAdultSignature",
       "DeliveryConfirmationWithIdentityCheck": "deliveryConfirmationWithIdentityCheck",
       "DeliveryConfirmationWithNameVerification": "deliveryConfirmationWithNameVerification",
@@ -25,12 +25,12 @@
       "NoPreference": "noPreference",
       "NoTracking": "noTracking"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.DangerousGoodsDetails.PackingGroup": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.DangerousGoodsDetails.PackingGroup": {
       "I": "i",
       "II": "ii",
       "III": "iii"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.DangerousGoodsDetails.PackingInstruction": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.DangerousGoodsDetails.PackingInstruction": {
       "PI965_SECTION_IA": "pi965SectionIa",
       "PI965_SECTION_IB": "pi965SectionIb",
       "PI965_SECTION_II": "pi965SectionIi",
@@ -45,34 +45,34 @@
       "PI970_SECTION_I": "pi970SectionI",
       "PI970_SECTION_II": "pi970SectionIi"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.FileContents.FileType": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.FileContents.FileType": {
       "application/pdf": "applicationPdf",
       "application/zpl": "applicationZpl",
       "image/png": "imagePng"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.Label.LabelFormat": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.Label.LabelFormat": {
       "PDF": "pdf",
       "PNG": "png",
       "ShippingServiceDefault": "shippingServiceDefault",
       "ZPL203": "zpl203",
       "ZPL300": "zpl300"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.LabelDimensions.Unit": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.LabelDimensions.Unit": {
       "centimeters": "centimeters",
       "inches": "inches"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.LabelFormatOption.LabelFormat": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.LabelFormatOption.LabelFormat": {
       "PDF": "pdf",
       "PNG": "png",
       "ShippingServiceDefault": "shippingServiceDefault",
       "ZPL203": "zpl203",
       "ZPL300": "zpl300"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.Length.Unit": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.Length.Unit": {
       "centimeters": "centimeters",
       "inches": "inches"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.LiquidVolume.Unit": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.LiquidVolume.Unit": {
       "C": "c",
       "FL_OZ": "flOz",
       "GAL": "gal",
@@ -81,7 +81,7 @@
       "PT": "pt",
       "QT": "qt"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.PackageDimensions.PredefinedPackageDimensions": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.PackageDimensions.PredefinedPackageDimensions": {
       "FedEx_Box_10kg": "fedExBox10Kg",
       "FedEx_Box_25kg": "fedExBox25Kg",
       "FedEx_Box_Extra_Large_1": "fedExBoxExtraLarge1",
@@ -133,26 +133,26 @@
       "USPS_SmallFlatRateBox": "uspsSmallFlatRateBox",
       "USPS_SmallFlatRateEnvelope": "uspsSmallFlatRateEnvelope"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.PackageDimensions.Unit": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.PackageDimensions.Unit": {
       "centimeters": "centimeters",
       "inches": "inches"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.SellerInputDefinition.InputTarget": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.SellerInputDefinition.InputTarget": {
       "ITEM_LEVEL": "itemLevel",
       "SHIPMENT_LEVEL": "shipmentLevel"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.Shipment.Status": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.Shipment.Status": {
       "Purchased": "purchased",
       "RefundApplied": "refundApplied",
       "RefundPending": "refundPending",
       "RefundRejected": "refundRejected"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingOfferingFilter.CarrierWillPickUp": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingOfferingFilter.CarrierWillPickUp": {
       "CarrierWillPickUp": "carrierWillPickUp",
       "NoPreference": "noPreference",
       "ShipperWillDropOff": "shipperWillDropOff"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingOfferingFilter.DeliveryExperience": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingOfferingFilter.DeliveryExperience": {
       "DeliveryConfirmationWithAdultSignature": "deliveryConfirmationWithAdultSignature",
       "DeliveryConfirmationWithIdentityCheck": "deliveryConfirmationWithIdentityCheck",
       "DeliveryConfirmationWithNameVerification": "deliveryConfirmationWithNameVerification",
@@ -161,19 +161,19 @@
       "NoPreference": "noPreference",
       "NoTracking": "noTracking"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingService.AvailableLabelFormats": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingService.AvailableLabelFormats": {
       "PDF": "pdf",
       "PNG": "png",
       "ShippingServiceDefault": "shippingServiceDefault",
       "ZPL203": "zpl203",
       "ZPL300": "zpl300"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingServiceOptions.CarrierWillPickUpOption": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingServiceOptions.CarrierWillPickUpOption": {
       "CarrierWillPickUp": "carrierWillPickUp",
       "NoPreference": "noPreference",
       "ShipperWillDropOff": "shipperWillDropOff"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingServiceOptions.DeliveryExperience": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingServiceOptions.DeliveryExperience": {
       "DeliveryConfirmationWithAdultSignature": "deliveryConfirmationWithAdultSignature",
       "DeliveryConfirmationWithIdentityCheck": "deliveryConfirmationWithIdentityCheck",
       "DeliveryConfirmationWithNameVerification": "deliveryConfirmationWithNameVerification",
@@ -181,54 +181,54 @@
       "DeliveryConfirmationWithoutSignature": "deliveryConfirmationWithoutSignature",
       "NoTracking": "noTracking"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingServiceOptions.LabelFormat": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingServiceOptions.LabelFormat": {
       "PDF": "pdf",
       "PNG": "png",
       "ShippingServiceDefault": "shippingServiceDefault",
       "ZPL203": "zpl203",
       "ZPL300": "zpl300"
     },
-    "Amazon.SellingPartner.MerchantFulfillment.Weight.Unit": {
+    "Amazon.`Selling Partner`.MerchantFulfillment.Weight.Unit": {
       "g": "g",
       "oz": "oz"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.MerchantFulfillment.API.AdditionalSellerInputs.Reply.GetHeaders",
-    "Amazon.SellingPartner.MerchantFulfillment.API.AdditionalSellerInputs.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.MerchantFulfillment.API.AdditionalSellerInputs.Request.Get",
-    "Amazon.SellingPartner.MerchantFulfillment.API.EligibleShippingServices.Reply.GetHeaders",
-    "Amazon.SellingPartner.MerchantFulfillment.API.EligibleShippingServices.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.MerchantFulfillment.API.EligibleShippingServices.Request.Get",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Reply.CancelHeaders",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Reply.CancelHeaders.Values",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Reply.CreateHeaders",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Reply.GetHeaders",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Request.Create",
-    "Amazon.SellingPartner.MerchantFulfillment.API.Shipments.Request.Create.HazmatType",
-    "Amazon.SellingPartner.MerchantFulfillment.AvailableCarrierWillPickUpOption.CarrierWillPickUpOption",
-    "Amazon.SellingPartner.MerchantFulfillment.AvailableDeliveryExperienceOption.DeliveryExperienceOption",
-    "Amazon.SellingPartner.MerchantFulfillment.DangerousGoodsDetails.PackingGroup",
-    "Amazon.SellingPartner.MerchantFulfillment.DangerousGoodsDetails.PackingInstruction",
-    "Amazon.SellingPartner.MerchantFulfillment.FileContents.FileType",
-    "Amazon.SellingPartner.MerchantFulfillment.Label.LabelFormat",
-    "Amazon.SellingPartner.MerchantFulfillment.LabelDimensions.Unit",
-    "Amazon.SellingPartner.MerchantFulfillment.LabelFormatOption.LabelFormat",
-    "Amazon.SellingPartner.MerchantFulfillment.Length.Unit",
-    "Amazon.SellingPartner.MerchantFulfillment.LiquidVolume.Unit",
-    "Amazon.SellingPartner.MerchantFulfillment.PackageDimensions.PredefinedPackageDimensions",
-    "Amazon.SellingPartner.MerchantFulfillment.PackageDimensions.Unit",
-    "Amazon.SellingPartner.MerchantFulfillment.SellerInputDefinition.InputTarget",
-    "Amazon.SellingPartner.MerchantFulfillment.Shipment.Status",
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingOfferingFilter.CarrierWillPickUp",
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingOfferingFilter.DeliveryExperience",
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingService.AvailableLabelFormats",
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingServiceOptions.CarrierWillPickUpOption",
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingServiceOptions.DeliveryExperience",
-    "Amazon.SellingPartner.MerchantFulfillment.ShippingServiceOptions.LabelFormat",
-    "Amazon.SellingPartner.MerchantFulfillment.Weight.Unit"
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.AdditionalSellerInputs.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.AdditionalSellerInputs.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.AdditionalSellerInputs.Request.Get",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.EligibleShippingServices.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.EligibleShippingServices.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.EligibleShippingServices.Request.Get",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Reply.CancelHeaders",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Reply.CancelHeaders.Values",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Request.Create",
+    "Amazon.`Selling Partner`.MerchantFulfillment.API.Shipments.Request.Create.HazmatType",
+    "Amazon.`Selling Partner`.MerchantFulfillment.AvailableCarrierWillPickUpOption.CarrierWillPickUpOption",
+    "Amazon.`Selling Partner`.MerchantFulfillment.AvailableDeliveryExperienceOption.DeliveryExperienceOption",
+    "Amazon.`Selling Partner`.MerchantFulfillment.DangerousGoodsDetails.PackingGroup",
+    "Amazon.`Selling Partner`.MerchantFulfillment.DangerousGoodsDetails.PackingInstruction",
+    "Amazon.`Selling Partner`.MerchantFulfillment.FileContents.FileType",
+    "Amazon.`Selling Partner`.MerchantFulfillment.Label.LabelFormat",
+    "Amazon.`Selling Partner`.MerchantFulfillment.LabelDimensions.Unit",
+    "Amazon.`Selling Partner`.MerchantFulfillment.LabelFormatOption.LabelFormat",
+    "Amazon.`Selling Partner`.MerchantFulfillment.Length.Unit",
+    "Amazon.`Selling Partner`.MerchantFulfillment.LiquidVolume.Unit",
+    "Amazon.`Selling Partner`.MerchantFulfillment.PackageDimensions.PredefinedPackageDimensions",
+    "Amazon.`Selling Partner`.MerchantFulfillment.PackageDimensions.Unit",
+    "Amazon.`Selling Partner`.MerchantFulfillment.SellerInputDefinition.InputTarget",
+    "Amazon.`Selling Partner`.MerchantFulfillment.Shipment.Status",
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingOfferingFilter.CarrierWillPickUp",
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingOfferingFilter.DeliveryExperience",
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingService.AvailableLabelFormats",
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingServiceOptions.CarrierWillPickUpOption",
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingServiceOptions.DeliveryExperience",
+    "Amazon.`Selling Partner`.MerchantFulfillment.ShippingServiceOptions.LabelFormat",
+    "Amazon.`Selling Partner`.MerchantFulfillment.Weight.Unit"
   ],
   "operations": {
     "DELETE /mfn/v0/shipments/{shipmentId}": "shipments.cancel(shipmentId:)",

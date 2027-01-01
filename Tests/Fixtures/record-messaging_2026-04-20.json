@@ -6,19 +6,19 @@
     "PUT /messaging/2026-04-20/automationConfigurations/{automationId}": "automationConfiguration(_:).update"
   },
   "cases": {
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.ListQuery.IncludeMarketplaceAutomations": {
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.ListQuery.IncludeMarketplaceAutomations": {
       "FALSE": "false",
       "TRUE": "true"
     },
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.Update.AutomationStatus": {
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.Update.AutomationStatus": {
       "ACTIVE": "active",
       "DEACTIVATED": "deactivated"
     },
-    "Amazon.SellingPartner.Messaging.AutomationConfiguration.AutomationStatus": {
+    "Amazon.`Selling Partner`.Messaging.AutomationConfiguration.AutomationStatus": {
       "ACTIVE": "active",
       "DEACTIVATED": "deactivated"
     },
-    "Amazon.SellingPartner.Messaging.TriggerConditions.BuyerContactTopics": {
+    "Amazon.`Selling Partner`.Messaging.TriggerConditions.BuyerContactTopics": {
       "PRICING": "pricing",
       "PRODUCT_DETAILS": "productDetails",
       "RETURN_POLICY": "returnPolicy",
@@ -27,32 +27,32 @@
       "WARRANTY": "warranty",
       "WHERES_MY_STUFF": "wheresMyStuff"
     },
-    "Amazon.SellingPartner.Messaging.TriggerConditions.BuyerContactType": {
+    "Amazon.`Selling Partner`.Messaging.TriggerConditions.BuyerContactType": {
       "ANY": "any",
       "POST_ORDER": "postOrder",
       "PRE_ORDER": "preOrder"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.GetHeaders",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.ListHeaders",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.Create",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.CreateQuery",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.GetQuery",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.ListQuery",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.ListQuery.IncludeMarketplaceAutomations",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.Update",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.Update.AutomationStatus",
-    "Amazon.SellingPartner.Messaging.API.AutomationConfigurations.Request.UpdateQuery",
-    "Amazon.SellingPartner.Messaging.AutomationConfiguration.AutomationStatus",
-    "Amazon.SellingPartner.Messaging.TriggerConditions.BuyerContactTopics",
-    "Amazon.SellingPartner.Messaging.TriggerConditions.BuyerContactType"
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.Create",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.CreateQuery",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.GetQuery",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.ListQuery",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.ListQuery.IncludeMarketplaceAutomations",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.Update",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.Update.AutomationStatus",
+    "Amazon.`Selling Partner`.Messaging.API.AutomationConfigurations.Request.UpdateQuery",
+    "Amazon.`Selling Partner`.Messaging.AutomationConfiguration.AutomationStatus",
+    "Amazon.`Selling Partner`.Messaging.TriggerConditions.BuyerContactTopics",
+    "Amazon.`Selling Partner`.Messaging.TriggerConditions.BuyerContactType"
   ],
   "operations": {
     "GET /messaging/2026-04-20/automationConfigurations": "automationConfigurations.list(_:)",

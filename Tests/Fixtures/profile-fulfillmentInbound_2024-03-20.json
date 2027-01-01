@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/fulfillment-inbound-api-model/fulfillmentInbound_2024-03-20.json",
-  "namespace": "Amazon.SellingPartner.FulfillmentInbound",
+  "namespace": "Amazon.`Selling Partner`.FulfillmentInbound",
   "module": "Amazon Selling Partner Fulfillment Inbound",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Fulfillment Inbound Types",

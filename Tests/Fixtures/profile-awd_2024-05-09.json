@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/amazon-warehousing-and-distribution-model/awd_2024-05-09.json",
-  "namespace": "Amazon.SellingPartner.WarehousingAndDistribution",
+  "namespace": "Amazon.`Selling Partner`.WarehousingAndDistribution",
   "module": "Amazon Selling Partner Warehousing and Distribution",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Warehousing and Distribution Types",

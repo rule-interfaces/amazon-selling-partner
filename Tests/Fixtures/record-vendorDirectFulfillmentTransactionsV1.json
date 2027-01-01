@@ -3,16 +3,16 @@
     "GET /vendor/directFulfillment/transactions/v1/transactions/{transactionId}": "transaction(_:).get"
   },
   "cases": {
-    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.Transaction.Status": {
+    "Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.Transaction.Status": {
       "Failure": "failure",
       "Processing": "processing",
       "Success": "success"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.API.Transactions.Reply.GetHeaders",
-    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.API.Transactions.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.Transaction.Status"
+    "Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.API.Transactions.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.API.Transactions.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.Transaction.Status"
   ],
   "operations": {
     "GET /vendor/directFulfillment/transactions/v1/transactions/{transactionId}": "transactions.get(transactionId:)"

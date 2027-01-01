@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/application-integrations-api-model/appIntegrations-2024-04-01.json",
-  "namespace": "Amazon.SellingPartner.ApplicationIntegrations",
+  "namespace": "Amazon.`Selling Partner`.ApplicationIntegrations",
   "module": "Amazon Selling Partner Application Integrations",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Application Integrations Types",

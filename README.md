@@ -1205,73 +1205,73 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Laws
 
-- `Amazon.SellingPartner.APlusContent.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ActionItems.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ActionPlans.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ApplicationIntegrations.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ApplicationManagement.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.CatalogItems.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.CatalogItemsV2020.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.CustomerFeedback.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.DataKiosk.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.EasyShip.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FBAInboundEligibility.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FBAInventory.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Feeds.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FinanceRemittance.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Finances.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FinancesInvoices.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FinancesV0.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FulfillmentInbound.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FulfillmentInboundV0.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FulfillmentOutbound.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.FulfillmentOutboundV2020.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Invoices.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ListingsItems.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ListingsItemsV2020.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ListingsRestrictions.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.MerchantFulfillment.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Messaging.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.MessagingV1.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Notifications.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Orders.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.OrdersV0.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ProductFees.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ProductPricing.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ProductPricingV0.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ProductTypeDefinitions.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Promotions.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Replenishment.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Reports.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Sales.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.SellerWallet.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Sellers.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Services.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.ShipmentInvoicing.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Shipping.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Solicitations.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.SupplySources.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Support.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Tokens.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Tracking.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Transfers.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Uploads.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.Vehicles.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentInventory.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentOrders.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentOrdersV1.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentPayments.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentSandboxData.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentShipping.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentShippingV1.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentTransactions.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorDirectFulfillmentTransactionsV1.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorInvoices.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorOrders.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorShipments.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.VendorTransactionStatus.API.Laws.reads(_:)`
-- `Amazon.SellingPartner.WarehousingAndDistribution.API.Laws.reads(_:)`
+- `` Amazon.`Selling Partner`.APlusContent.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ActionItems.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ActionPlans.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ApplicationIntegrations.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ApplicationManagement.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.CatalogItems.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.CatalogItemsV2020.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.CustomerFeedback.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.DataKiosk.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.EasyShip.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FBAInboundEligibility.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FBAInventory.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Feeds.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FinanceRemittance.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Finances.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FinancesInvoices.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FinancesV0.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FulfillmentInbound.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FulfillmentInboundV0.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FulfillmentOutbound.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.FulfillmentOutboundV2020.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Invoices.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ListingsItems.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ListingsItemsV2020.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ListingsRestrictions.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.MerchantFulfillment.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Messaging.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.MessagingV1.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Notifications.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Orders.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.OrdersV0.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ProductFees.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ProductPricing.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ProductPricingV0.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ProductTypeDefinitions.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Promotions.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Replenishment.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Reports.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Sales.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.SellerWallet.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Sellers.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Services.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.ShipmentInvoicing.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Shipping.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Solicitations.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.SupplySources.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Support.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Tokens.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Tracking.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Transfers.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Uploads.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.Vehicles.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentInventory.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentOrders.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentOrdersV1.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentPayments.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentSandboxData.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentShippingV1.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentTransactions.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorInvoices.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorOrders.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorShipments.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.VendorTransactionStatus.API.Laws.reads(_:) ``
+- `` Amazon.`Selling Partner`.WarehousingAndDistribution.API.Laws.reads(_:) ``
 
 ## Left out
 
@@ -1294,18 +1294,18 @@ Amazon asks for approval first: a developer profile with the roles you choose, a
 
 ### Signing in
 
-`Amazon.SellingPartner.client(in:for:by:as:over:wall:)` of the product `Amazon Selling Partner HTTP Client` sends each call to the address of the region, or of its sandbox, with the access token, the date and the name of your application, which Amazon requires. The token comes from [amazon-login](https://github.com/rule-interfaces/amazon-login), which asks for a new one before the old one ends:
+`` Amazon.`Selling Partner`.client(in:for:by:as:over:wall:) `` of the product `Amazon Selling Partner HTTP Client` sends each call to the address of the region, or of its sandbox, with the access token, the date and the name of your application, which Amazon requires. The token comes from [amazon-login](https://github.com/rule-interfaces/amazon-login), which asks for a new one before the old one ends:
 
 ```swift
 let login = Amazon.Login(in: .europe, as: identifier, secret: secret, over: network, wall: wall)
 let seller = login.credential(refreshing: refresh)
-let client = Amazon.SellingPartner.client(in: .europe, by: seller, as: try .init("Shop/1.0 (Language=Swift)"), over: network, wall: wall)
-let orders = Amazon.SellingPartner.Orders.Path(Amazon.SellingPartner.Orders.API(over: client))
+let client = Amazon.`Selling Partner`.client(in: .europe, by: seller, as: try .init("Shop/1.0 (Language=Swift)"), over: network, wall: wall)
+let orders = Amazon.`Selling Partner`.Orders.Path(Amazon.`Selling Partner`.Orders.API(over: client))
 let order = try await orders.order("902-1845936-5435065").get()
 ```
 
 - Calls that need no seller take `login.credential(for: scope)`: the destinations of Notifications and Tracking with `sellingpartnerapi::notifications` and the scope Amazon names for tracking, and the rotation of the client secret with `sellingpartnerapi::client_credential:rotation`.
-- Calls that give personal data of a buyer take a restricted data token: `Tokens` makes one, and `Amazon.SellingPartner.client(in:for:restricted:as:over:wall:)` sends it in the place of the access token. By [Amazon's guide](https://developer-docs.amazon/sp-api/docs/tokens-api) these include Orders and Shipping of Vendor Direct Fulfillment, Easy Ship in bulk, Merchant Fulfillment and the documents of restricted reports. Orders 2026-01-01 needs none. A restricted token for the sandbox is made in production.
+- Calls that give personal data of a buyer take a restricted data token: `Tokens` makes one, and `` Amazon.`Selling Partner`.client(in:for:restricted:as:over:wall:) `` sends it in the place of the access token. By [Amazon's guide](https://developer-docs.amazon/sp-api/docs/tokens-api) these include Orders and Shipping of Vendor Direct Fulfillment, Easy Ship in bulk, Merchant Fulfillment and the documents of restricted reports. Orders 2026-01-01 needs none. A restricted token for the sandbox is made in production.
 
 ### Which version
 
@@ -1345,7 +1345,7 @@ The list was made from the names and the words of the descriptions, not from Ama
 
 An amount that Amazon sends as a number is a `JSON.Decimal`, read and sent digit for digit; one it sends as text stays that text.
 
-Each call has a limit of its own, a number of requests a second with a burst. The call with `Reply` after its name gives it as `headers.xAmznRateLimitLimit`, and `Amazon.SellingPartner.Failure.refused` holds it too; Amazon does not always send it.
+Each call has a limit of its own, a number of requests a second with a burst. The call with `Reply` after its name gives it as `headers.xAmznRateLimitLimit`, and `` Amazon.`Selling Partner`.Failure.refused `` holds it too; Amazon does not always send it.
 
 An identifier of a catalog item, an invoice line or a container stays the text Amazon sent. The product `Amazon Selling Partner GS1` reads it as a `gtin` where its type says EAN, GTIN, UPC, ISBN or JAN and its digits hold, and a container's as an `sscc`.
 

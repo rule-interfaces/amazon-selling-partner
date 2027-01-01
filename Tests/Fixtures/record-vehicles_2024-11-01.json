@@ -3,31 +3,31 @@
     "GET /catalog/2024-11-01/automotive/vehicles": "automotive.vehicles.list"
   },
   "cases": {
-    "Amazon.SellingPartner.Vehicles.API.Automotive.Vehicles.Request.ListQuery.VehicleType": {
+    "Amazon.`Selling Partner`.Vehicles.API.Automotive.Vehicles.Request.ListQuery.VehicleType": {
       "CAR": "car",
       "MOTORBIKE": "motorbike"
     },
-    "Amazon.SellingPartner.Vehicles.EngineOutput.Unit": {
+    "Amazon.`Selling Partner`.Vehicles.EngineOutput.Unit": {
       "HORSEPOWER": "horsepower",
       "KILOWATT": "kilowatt"
     },
-    "Amazon.SellingPartner.Vehicles.Vehicle.Status": {
+    "Amazon.`Selling Partner`.Vehicles.Vehicle.Status": {
       "ACTIVE": "active",
       "DELETED": "deleted"
     },
-    "Amazon.SellingPartner.Vehicles.VehicleIdentifiers.Standard": {
+    "Amazon.`Selling Partner`.Vehicles.VehicleIdentifiers.Standard": {
       "AMAZON_ID": "amazonId",
       "KTYPE": "ktype"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Vehicles.API.Automotive.Vehicles.Reply.ListHeaders",
-    "Amazon.SellingPartner.Vehicles.API.Automotive.Vehicles.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Vehicles.API.Automotive.Vehicles.Request.ListQuery",
-    "Amazon.SellingPartner.Vehicles.API.Automotive.Vehicles.Request.ListQuery.VehicleType",
-    "Amazon.SellingPartner.Vehicles.EngineOutput.Unit",
-    "Amazon.SellingPartner.Vehicles.Vehicle.Status",
-    "Amazon.SellingPartner.Vehicles.VehicleIdentifiers.Standard"
+    "Amazon.`Selling Partner`.Vehicles.API.Automotive.Vehicles.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Vehicles.API.Automotive.Vehicles.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Vehicles.API.Automotive.Vehicles.Request.ListQuery",
+    "Amazon.`Selling Partner`.Vehicles.API.Automotive.Vehicles.Request.ListQuery.VehicleType",
+    "Amazon.`Selling Partner`.Vehicles.EngineOutput.Unit",
+    "Amazon.`Selling Partner`.Vehicles.Vehicle.Status",
+    "Amazon.`Selling Partner`.Vehicles.VehicleIdentifiers.Standard"
   ],
   "operations": {
     "GET /catalog/2024-11-01/automotive/vehicles": "automotive.vehicles.list(_:)"

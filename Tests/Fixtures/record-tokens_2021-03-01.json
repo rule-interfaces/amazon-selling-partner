@@ -3,7 +3,7 @@
     "POST /tokens/2021-03-01/restrictedDataToken": "restrictedDataToken.create"
   },
   "cases": {
-    "Amazon.SellingPartner.Tokens.RestrictedResource.Method": {
+    "Amazon.`Selling Partner`.Tokens.RestrictedResource.Method": {
       "DELETE": "delete",
       "GET": "get",
       "POST": "post",
@@ -11,10 +11,10 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Tokens.API.RestrictedDataToken.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Tokens.API.RestrictedDataToken.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Tokens.API.RestrictedDataToken.Request.Create",
-    "Amazon.SellingPartner.Tokens.RestrictedResource.Method"
+    "Amazon.`Selling Partner`.Tokens.API.RestrictedDataToken.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Tokens.API.RestrictedDataToken.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Tokens.API.RestrictedDataToken.Request.Create",
+    "Amazon.`Selling Partner`.Tokens.RestrictedResource.Method"
   ],
   "operations": {
     "POST /tokens/2021-03-01/restrictedDataToken": "restrictedDataToken.create(_:)"

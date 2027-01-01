@@ -5,11 +5,11 @@
     "POST /actionPlans/2026-06-01/plans": "plans.create"
   },
   "cases": {
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.ListQuery.IncludedData": {
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.ListQuery.IncludedData": {
       "refinements": "refinements",
       "steps": "steps"
     },
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.ListQuery.Statuses": {
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.ListQuery.Statuses": {
       "CANCELLED": "cancelled",
       "DONE": "done",
       "DRAFT": "draft",
@@ -17,12 +17,12 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "PROCESSING": "processing"
     },
-    "Amazon.SellingPartner.ActionPlans.ActionItemType.Classifications": {
+    "Amazon.`Selling Partner`.ActionPlans.ActionItemType.Classifications": {
       "ISSUE": "issue",
       "RECOMMENDATION": "recommendation",
       "TASK": "task"
     },
-    "Amazon.SellingPartner.ActionPlans.ActionPlan.Status": {
+    "Amazon.`Selling Partner`.ActionPlans.ActionPlan.Status": {
       "CANCELLED": "cancelled",
       "DONE": "done",
       "DRAFT": "draft",
@@ -30,11 +30,11 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "PROCESSING": "processing"
     },
-    "Amazon.SellingPartner.ActionPlans.PlanStep.Mode": {
+    "Amazon.`Selling Partner`.ActionPlans.PlanStep.Mode": {
       "AUTOMATED": "automated",
       "MANUAL": "manual"
     },
-    "Amazon.SellingPartner.ActionPlans.PlanStep.Status": {
+    "Amazon.`Selling Partner`.ActionPlans.PlanStep.Status": {
       "COMPLETED": "completed",
       "FAILED": "failed",
       "NOT_STARTED": "notStarted",
@@ -46,22 +46,22 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Reply.CreateHeaders",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Reply.GetHeaders",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Reply.ListHeaders",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.Create",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.CreateQuery",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.GetQuery",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.ListQuery",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.ListQuery.IncludedData",
-    "Amazon.SellingPartner.ActionPlans.API.Plans.Request.ListQuery.Statuses",
-    "Amazon.SellingPartner.ActionPlans.ActionItemType.Classifications",
-    "Amazon.SellingPartner.ActionPlans.ActionPlan.Status",
-    "Amazon.SellingPartner.ActionPlans.PlanStep.Mode",
-    "Amazon.SellingPartner.ActionPlans.PlanStep.Status"
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.Create",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.CreateQuery",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.GetQuery",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.ListQuery",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.ListQuery.IncludedData",
+    "Amazon.`Selling Partner`.ActionPlans.API.Plans.Request.ListQuery.Statuses",
+    "Amazon.`Selling Partner`.ActionPlans.ActionItemType.Classifications",
+    "Amazon.`Selling Partner`.ActionPlans.ActionPlan.Status",
+    "Amazon.`Selling Partner`.ActionPlans.PlanStep.Mode",
+    "Amazon.`Selling Partner`.ActionPlans.PlanStep.Status"
   ],
   "operations": {
     "GET /actionPlans/2026-06-01/plans": "plans.list(_:)",

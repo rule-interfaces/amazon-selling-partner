@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/fba-inbound-eligibility-api-model/fbaInbound.json",
-  "namespace": "Amazon.SellingPartner.FBAInboundEligibility",
+  "namespace": "Amazon.`Selling Partner`.FBAInboundEligibility",
   "module": "Amazon Selling Partner FBA Inbound Eligibility",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner FBA Inbound Eligibility Types",

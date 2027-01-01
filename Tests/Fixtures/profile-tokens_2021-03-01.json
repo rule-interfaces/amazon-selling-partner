@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/tokens-api-model/tokens_2021-03-01.json",
-  "namespace": "Amazon.SellingPartner.Tokens",
+  "namespace": "Amazon.`Selling Partner`.Tokens",
   "module": "Amazon Selling Partner Tokens",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Tokens Types",

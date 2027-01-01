@@ -5,11 +5,11 @@
     "POST /fba/outbound/brazil/v0/shipments/{shipmentId}/invoice": "shipment(_:).invoice.submit"
   },
   "cases": {
-    "Amazon.SellingPartner.ShipmentInvoicing.Address.AddressType": {
+    "Amazon.`Selling Partner`.ShipmentInvoicing.Address.AddressType": {
       "Commercial": "commercial",
       "Residential": "residential"
     },
-    "Amazon.SellingPartner.ShipmentInvoicing.PaymentInformation.PaymentMethod": {
+    "Amazon.`Selling Partner`.ShipmentInvoicing.PaymentInformation.PaymentMethod": {
       "BankSlip": "bankSlip",
       "CreditCard": "creditCard",
       "DebitCard": "debitCard",
@@ -17,7 +17,7 @@
       "Other": "other",
       "Pix": "pix"
     },
-    "Amazon.SellingPartner.ShipmentInvoicing.ShipmentInvoiceStatusInfo.InvoiceStatus": {
+    "Amazon.`Selling Partner`.ShipmentInvoicing.ShipmentInvoiceStatusInfo.InvoiceStatus": {
       "Accepted": "accepted",
       "Errored": "errored",
       "NotFound": "notFound",
@@ -25,16 +25,16 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Reply.SubmitHeaders",
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Reply.SubmitHeaders.Values",
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Request.Submit",
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Status.Reply.GetHeaders",
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Invoice.Status.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Reply.GetHeaders",
-    "Amazon.SellingPartner.ShipmentInvoicing.API.Shipments.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.ShipmentInvoicing.Address.AddressType",
-    "Amazon.SellingPartner.ShipmentInvoicing.PaymentInformation.PaymentMethod",
-    "Amazon.SellingPartner.ShipmentInvoicing.ShipmentInvoiceStatusInfo.InvoiceStatus"
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Invoice.Reply.SubmitHeaders",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Invoice.Reply.SubmitHeaders.Values",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Invoice.Request.Submit",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Invoice.Status.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Invoice.Status.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.API.Shipments.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.Address.AddressType",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.PaymentInformation.PaymentMethod",
+    "Amazon.`Selling Partner`.ShipmentInvoicing.ShipmentInvoiceStatusInfo.InvoiceStatus"
   ],
   "operations": {
     "GET /fba/outbound/brazil/v0/shipments/{shipmentId}": "shipments.get(shipmentId:)",

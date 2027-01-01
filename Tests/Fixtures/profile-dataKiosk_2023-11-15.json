@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/data-kiosk-api-model/dataKiosk_2023-11-15.json",
-  "namespace": "Amazon.SellingPartner.DataKiosk",
+  "namespace": "Amazon.`Selling Partner`.DataKiosk",
   "module": "Amazon Selling Partner Data Kiosk",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Data Kiosk Types",

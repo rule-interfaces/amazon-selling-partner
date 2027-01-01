@@ -11,36 +11,36 @@
     "POST /shipping/v1/shipments/{shipmentId}/purchaseLabels": "shipment(_:).purchaseLabels"
   },
   "cases": {
-    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction.ServiceType": {
+    "Amazon.`Selling Partner`.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction.ServiceType": {
       "Amazon Shipping Ground": "amazonShippingGround",
       "Amazon Shipping Premium": "amazonShippingPremium",
       "Amazon Shipping Standard": "amazonShippingStandard"
     },
-    "Amazon.SellingPartner.Shipping.API.Rates.Request.Get.ServiceTypes": {
+    "Amazon.`Selling Partner`.Shipping.API.Rates.Request.Get.ServiceTypes": {
       "Amazon Shipping Ground": "amazonShippingGround",
       "Amazon Shipping Premium": "amazonShippingPremium",
       "Amazon Shipping Standard": "amazonShippingStandard"
     },
-    "Amazon.SellingPartner.Shipping.AcceptedRate.ServiceType": {
+    "Amazon.`Selling Partner`.Shipping.AcceptedRate.ServiceType": {
       "Amazon Shipping Ground": "amazonShippingGround",
       "Amazon Shipping Premium": "amazonShippingPremium",
       "Amazon Shipping Standard": "amazonShippingStandard"
     },
-    "Amazon.SellingPartner.Shipping.Dimensions.Unit": {
+    "Amazon.`Selling Partner`.Shipping.Dimensions.Unit": {
       "CM": "cm",
       "IN": "in"
     },
-    "Amazon.SellingPartner.Shipping.Rate.ServiceType": {
+    "Amazon.`Selling Partner`.Shipping.Rate.ServiceType": {
       "Amazon Shipping Ground": "amazonShippingGround",
       "Amazon Shipping Premium": "amazonShippingPremium",
       "Amazon Shipping Standard": "amazonShippingStandard"
     },
-    "Amazon.SellingPartner.Shipping.ServiceRate.ServiceType": {
+    "Amazon.`Selling Partner`.Shipping.ServiceRate.ServiceType": {
       "Amazon Shipping Ground": "amazonShippingGround",
       "Amazon Shipping Premium": "amazonShippingPremium",
       "Amazon Shipping Standard": "amazonShippingStandard"
     },
-    "Amazon.SellingPartner.Shipping.Weight.Unit": {
+    "Amazon.`Selling Partner`.Shipping.Weight.Unit": {
       "g": "g",
       "kg": "kg",
       "lb": "lb",
@@ -48,36 +48,36 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Shipping.API.Account.Reply.GetHeaders",
-    "Amazon.SellingPartner.Shipping.API.Account.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.Reply.CallAsFunctionHeaders",
-    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.Reply.CallAsFunctionHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction",
-    "Amazon.SellingPartner.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction.ServiceType",
-    "Amazon.SellingPartner.Shipping.API.Rates.Reply.GetHeaders",
-    "Amazon.SellingPartner.Shipping.API.Rates.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.Rates.Request.Get",
-    "Amazon.SellingPartner.Shipping.API.Rates.Request.Get.ServiceTypes",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Containers.Reply.LabelHeaders",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Containers.Reply.LabelHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Containers.Request.Label",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CancelHeaders",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CancelHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.GetHeaders",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.PurchaseLabelsHeaders",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Reply.PurchaseLabelsHeaders.Values",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Request.Create",
-    "Amazon.SellingPartner.Shipping.API.Shipments.Request.PurchaseLabels",
-    "Amazon.SellingPartner.Shipping.API.Tracking.Reply.GetHeaders",
-    "Amazon.SellingPartner.Shipping.API.Tracking.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Shipping.AcceptedRate.ServiceType",
-    "Amazon.SellingPartner.Shipping.Dimensions.Unit",
-    "Amazon.SellingPartner.Shipping.Rate.ServiceType",
-    "Amazon.SellingPartner.Shipping.ServiceRate.ServiceType",
-    "Amazon.SellingPartner.Shipping.Weight.Unit"
+    "Amazon.`Selling Partner`.Shipping.API.Account.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Account.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.PurchaseShipment.Reply.CallAsFunctionHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.PurchaseShipment.Reply.CallAsFunctionHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction",
+    "Amazon.`Selling Partner`.Shipping.API.PurchaseShipment.RequestValues.CallAsFunction.ServiceType",
+    "Amazon.`Selling Partner`.Shipping.API.Rates.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Rates.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.Rates.Request.Get",
+    "Amazon.`Selling Partner`.Shipping.API.Rates.Request.Get.ServiceTypes",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Containers.Reply.LabelHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Containers.Reply.LabelHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Containers.Request.Label",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.CancelHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.CancelHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.PurchaseLabelsHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Reply.PurchaseLabelsHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Request.Create",
+    "Amazon.`Selling Partner`.Shipping.API.Shipments.Request.PurchaseLabels",
+    "Amazon.`Selling Partner`.Shipping.API.Tracking.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Shipping.API.Tracking.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Shipping.AcceptedRate.ServiceType",
+    "Amazon.`Selling Partner`.Shipping.Dimensions.Unit",
+    "Amazon.`Selling Partner`.Shipping.Rate.ServiceType",
+    "Amazon.`Selling Partner`.Shipping.ServiceRate.ServiceType",
+    "Amazon.`Selling Partner`.Shipping.Weight.Unit"
   ],
   "operations": {
     "GET /shipping/v1/account": "account.get()",

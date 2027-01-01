@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/vendor-transaction-status-api-model/vendorTransactionStatus.json",
-  "namespace": "Amazon.SellingPartner.VendorTransactionStatus",
+  "namespace": "Amazon.`Selling Partner`.VendorTransactionStatus",
   "module": "Amazon Selling Partner Vendor Transaction Status",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Transaction Status Types",

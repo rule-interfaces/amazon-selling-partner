@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/application-management-api-model/application_2023-11-30.json",
-  "namespace": "Amazon.SellingPartner.ApplicationManagement",
+  "namespace": "Amazon.`Selling Partner`.ApplicationManagement",
   "module": "Amazon Selling Partner Application Management",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Application Management Types",

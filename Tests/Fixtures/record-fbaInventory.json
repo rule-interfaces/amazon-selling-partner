@@ -6,32 +6,32 @@
     "POST /fba/inventory/v1/items/inventory": "items.inventory.add"
   },
   "cases": {
-    "Amazon.SellingPartner.FBAInventory.API.Summaries.Request.ListQuery.GranularityType": {
+    "Amazon.`Selling Partner`.FBAInventory.API.Summaries.Request.ListQuery.GranularityType": {
       "Marketplace": "marketplace"
     },
-    "Amazon.SellingPartner.FBAInventory.ResearchingQuantityEntry.Name": {
+    "Amazon.`Selling Partner`.FBAInventory.ResearchingQuantityEntry.Name": {
       "researchingQuantityInLongTerm": "researchingQuantityInLongTerm",
       "researchingQuantityInMidTerm": "researchingQuantityInMidTerm",
       "researchingQuantityInShortTerm": "researchingQuantityInShortTerm"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Reply.AddHeaders",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Reply.AddHeaders.Values",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Request.Add",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Request.AddHeaders",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Inventory.Request.AddHeaders.Values",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.CreateHeaders",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.DeleteHeaders",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Reply.DeleteHeaders.Values",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Request.Create",
-    "Amazon.SellingPartner.FBAInventory.API.Items.Request.DeleteQuery",
-    "Amazon.SellingPartner.FBAInventory.API.Summaries.Reply.ListHeaders",
-    "Amazon.SellingPartner.FBAInventory.API.Summaries.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.FBAInventory.API.Summaries.Request.ListQuery",
-    "Amazon.SellingPartner.FBAInventory.API.Summaries.Request.ListQuery.GranularityType",
-    "Amazon.SellingPartner.FBAInventory.ResearchingQuantityEntry.Name"
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Inventory.Reply.AddHeaders",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Inventory.Reply.AddHeaders.Values",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Inventory.Request.Add",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Inventory.Request.AddHeaders",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Inventory.Request.AddHeaders.Values",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Reply.DeleteHeaders",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Reply.DeleteHeaders.Values",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Request.Create",
+    "Amazon.`Selling Partner`.FBAInventory.API.Items.Request.DeleteQuery",
+    "Amazon.`Selling Partner`.FBAInventory.API.Summaries.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.FBAInventory.API.Summaries.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.FBAInventory.API.Summaries.Request.ListQuery",
+    "Amazon.`Selling Partner`.FBAInventory.API.Summaries.Request.ListQuery.GranularityType",
+    "Amazon.`Selling Partner`.FBAInventory.ResearchingQuantityEntry.Name"
   ],
   "operations": {
     "DELETE /fba/inventory/v1/items/{sellerSku}": "items.delete(sellerSku:_:)",

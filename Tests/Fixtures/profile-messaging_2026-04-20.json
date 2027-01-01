@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/messaging-api-model/messaging_2026-04-20.json",
-  "namespace": "Amazon.SellingPartner.Messaging",
+  "namespace": "Amazon.`Selling Partner`.Messaging",
   "module": "Amazon Selling Partner Messaging",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Messaging Types",

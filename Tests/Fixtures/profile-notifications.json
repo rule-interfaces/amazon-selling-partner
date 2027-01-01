@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/notifications-api-model/notifications.json",
-  "namespace": "Amazon.SellingPartner.Notifications",
+  "namespace": "Amazon.`Selling Partner`.Notifications",
   "module": "Amazon Selling Partner Notifications",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Notifications Types",

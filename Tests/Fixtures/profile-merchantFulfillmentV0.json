@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/merchant-fulfillment-api-model/merchantFulfillmentV0.json",
-  "namespace": "Amazon.SellingPartner.MerchantFulfillment",
+  "namespace": "Amazon.`Selling Partner`.MerchantFulfillment",
   "module": "Amazon Selling Partner Merchant Fulfillment",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Merchant Fulfillment Types",

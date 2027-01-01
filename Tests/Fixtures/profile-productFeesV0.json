@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/product-fees-api-model/productFeesV0.json",
-  "namespace": "Amazon.SellingPartner.ProductFees",
+  "namespace": "Amazon.`Selling Partner`.ProductFees",
   "module": "Amazon Selling Partner Product Fees",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Product Fees Types",

@@ -15,39 +15,39 @@
     "POST /aplus/2020-11-01/media": "media.create"
   },
   "cases": {
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.GetQuery.IncludedDataSet": {
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.GetQuery.IncludedDataSet": {
       "CONTENTS": "contents",
       "METADATA": "metadata"
     },
-    "Amazon.SellingPartner.APlusContent.API.Media.Request.Create.MediaType": {
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Request.Create.MediaType": {
       "IMAGE": "image",
       "VIDEO": "video"
     },
-    "Amazon.SellingPartner.APlusContent.AsinMetadata.BadgeSet": {
+    "Amazon.`Selling Partner`.APlusContent.AsinMetadata.BadgeSet": {
       "BRAND_NOT_ELIGIBLE": "brandNotEligible",
       "CATALOG_NOT_FOUND": "catalogNotFound",
       "CONTENT_NOT_PUBLISHED": "contentNotPublished",
       "CONTENT_PUBLISHED": "contentPublished"
     },
-    "Amazon.SellingPartner.APlusContent.ContentDocument.ContentType": {
+    "Amazon.`Selling Partner`.APlusContent.ContentDocument.ContentType": {
       "BrandStory": "brandStory",
       "EBC": "ebc",
       "EMC": "emc"
     },
-    "Amazon.SellingPartner.APlusContent.ContentMetadata.BadgeSet": {
+    "Amazon.`Selling Partner`.APlusContent.ContentMetadata.BadgeSet": {
       "BULK": "bulk",
       "GENERATED": "generated",
       "LAUNCHPAD": "launchpad",
       "PREMIUM": "premium",
       "STANDARD": "standard"
     },
-    "Amazon.SellingPartner.APlusContent.ContentMetadata.Status": {
+    "Amazon.`Selling Partner`.APlusContent.ContentMetadata.Status": {
       "APPROVED": "approved",
       "DRAFT": "draft",
       "REJECTED": "rejected",
       "SUBMITTED": "submitted"
     },
-    "Amazon.SellingPartner.APlusContent.ContentModule.ContentModuleType": {
+    "Amazon.`Selling Partner`.APlusContent.ContentModule.ContentModuleType": {
       "BRAND_STORY_ABOUT": "brandStoryAbout",
       "BRAND_STORY_FOUR_ASIN": "brandStoryFourAsin",
       "BRAND_STORY_IMAGE_WITH_LOGO": "brandStoryImageWithLogo",
@@ -88,11 +88,11 @@
       "STANDARD_TEXT": "standardText",
       "STANDARD_THREE_IMAGE_TEXT": "standardThreeImageText"
     },
-    "Amazon.SellingPartner.APlusContent.CreateMediaResponse.MediaType": {
+    "Amazon.`Selling Partner`.APlusContent.CreateMediaResponse.MediaType": {
       "IMAGE": "image",
       "VIDEO": "video"
     },
-    "Amazon.SellingPartner.APlusContent.CreateMediaResponse.Status": {
+    "Amazon.`Selling Partner`.APlusContent.CreateMediaResponse.Status": {
       "AVAILABLE": "available",
       "NOT_APPROVED": "notApproved",
       "PENDING_AMAZON": "pendingAmazon",
@@ -101,7 +101,7 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "UNABLE_TO_PROCESS": "unableToProcess"
     },
-    "Amazon.SellingPartner.APlusContent.Decorator.TypeValue": {
+    "Amazon.`Selling Partner`.APlusContent.Decorator.TypeValue": {
       "LIST_ITEM": "listItem",
       "LIST_ORDERED": "listOrdered",
       "LIST_UNORDERED": "listUnordered",
@@ -111,11 +111,11 @@
       "STYLE_PARAGRAPH": "styleParagraph",
       "STYLE_UNDERLINE": "styleUnderline"
     },
-    "Amazon.SellingPartner.APlusContent.GetMediaResponse.MediaType": {
+    "Amazon.`Selling Partner`.APlusContent.GetMediaResponse.MediaType": {
       "IMAGE": "image",
       "VIDEO": "video"
     },
-    "Amazon.SellingPartner.APlusContent.GetMediaResponse.Status": {
+    "Amazon.`Selling Partner`.APlusContent.GetMediaResponse.Status": {
       "AVAILABLE": "available",
       "NOT_APPROVED": "notApproved",
       "PENDING_AMAZON": "pendingAmazon",
@@ -124,16 +124,16 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "UNABLE_TO_PROCESS": "unableToProcess"
     },
-    "Amazon.SellingPartner.APlusContent.Issue.Severity": {
+    "Amazon.`Selling Partner`.APlusContent.Issue.Severity": {
       "ERROR": "error",
       "INFO": "info",
       "WARNING": "warning"
     },
-    "Amazon.SellingPartner.APlusContent.MediaInfo.MediaType": {
+    "Amazon.`Selling Partner`.APlusContent.MediaInfo.MediaType": {
       "IMAGE": "image",
       "VIDEO": "video"
     },
-    "Amazon.SellingPartner.APlusContent.MediaInfo.Status": {
+    "Amazon.`Selling Partner`.APlusContent.MediaInfo.Status": {
       "AVAILABLE": "available",
       "NOT_APPROVED": "notApproved",
       "PENDING_AMAZON": "pendingAmazon",
@@ -142,36 +142,36 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "UNABLE_TO_PROCESS": "unableToProcess"
     },
-    "Amazon.SellingPartner.APlusContent.MediaInput.MediaType": {
+    "Amazon.`Selling Partner`.APlusContent.MediaInput.MediaType": {
       "IMAGE": "image",
       "VIDEO": "video"
     },
-    "Amazon.SellingPartner.APlusContent.PremiumFaqModule.ColorType": {
+    "Amazon.`Selling Partner`.APlusContent.PremiumFaqModule.ColorType": {
       "DARK": "dark",
       "LIGHT": "light"
     },
-    "Amazon.SellingPartner.APlusContent.PremiumFullBackgroundTextModule.ColorType": {
+    "Amazon.`Selling Partner`.APlusContent.PremiumFullBackgroundTextModule.ColorType": {
       "DARK": "dark",
       "LIGHT": "light"
     },
-    "Amazon.SellingPartner.APlusContent.PremiumFullBackgroundTextModule.PositionType": {
+    "Amazon.`Selling Partner`.APlusContent.PremiumFullBackgroundTextModule.PositionType": {
       "LEFT": "left",
       "RIGHT": "right"
     },
-    "Amazon.SellingPartner.APlusContent.PremiumImageTextModule.PositionType": {
+    "Amazon.`Selling Partner`.APlusContent.PremiumImageTextModule.PositionType": {
       "LEFT": "left",
       "RIGHT": "right"
     },
-    "Amazon.SellingPartner.APlusContent.PremiumVideoTextModule.PositionType": {
+    "Amazon.`Selling Partner`.APlusContent.PremiumVideoTextModule.PositionType": {
       "LEFT": "left",
       "RIGHT": "right"
     },
-    "Amazon.SellingPartner.APlusContent.PublishRecord.ContentType": {
+    "Amazon.`Selling Partner`.APlusContent.PublishRecord.ContentType": {
       "BrandStory": "brandStory",
       "EBC": "ebc",
       "EMC": "emc"
     },
-    "Amazon.SellingPartner.APlusContent.RelatedMedia.Status": {
+    "Amazon.`Selling Partner`.APlusContent.RelatedMedia.Status": {
       "AVAILABLE": "available",
       "NOT_APPROVED": "notApproved",
       "PENDING_AMAZON": "pendingAmazon",
@@ -180,19 +180,19 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "UNABLE_TO_PROCESS": "unableToProcess"
     },
-    "Amazon.SellingPartner.APlusContent.StandardImageTextOverlayModule.OverlayColorType": {
+    "Amazon.`Selling Partner`.APlusContent.StandardImageTextOverlayModule.OverlayColorType": {
       "DARK": "dark",
       "LIGHT": "light"
     },
-    "Amazon.SellingPartner.APlusContent.StandardSingleSideImageModule.ImagePositionType": {
+    "Amazon.`Selling Partner`.APlusContent.StandardSingleSideImageModule.ImagePositionType": {
       "LEFT": "left",
       "RIGHT": "right"
     },
-    "Amazon.SellingPartner.APlusContent.UpdateMediaResponse.MediaType": {
+    "Amazon.`Selling Partner`.APlusContent.UpdateMediaResponse.MediaType": {
       "IMAGE": "image",
       "VIDEO": "video"
     },
-    "Amazon.SellingPartner.APlusContent.UpdateMediaResponse.Status": {
+    "Amazon.`Selling Partner`.APlusContent.UpdateMediaResponse.Status": {
       "AVAILABLE": "available",
       "NOT_APPROVED": "notApproved",
       "PENDING_AMAZON": "pendingAmazon",
@@ -201,84 +201,84 @@
       "PENDING_SELLING_PARTNER": "pendingSellingPartner",
       "UNABLE_TO_PROCESS": "unableToProcess"
     },
-    "Amazon.SellingPartner.APlusContent.VideoImageCarouselPanel.PositionType": {
+    "Amazon.`Selling Partner`.APlusContent.VideoImageCarouselPanel.PositionType": {
       "LEFT": "left",
       "RIGHT": "right"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.APlusContent.API.ContentAsinValidations.Reply.ValidateHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentAsinValidations.Reply.ValidateHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentAsinValidations.Request.Validate",
-    "Amazon.SellingPartner.APlusContent.API.ContentAsinValidations.Request.ValidateQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Reply.ListHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Reply.ReplaceHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Reply.ReplaceHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Request.ListQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Request.Replace",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Asins.Request.ReplaceQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.CreateHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.GetHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.ListHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.SubmitHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.SubmitHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.SuspendHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.SuspendHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.Create",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.CreateQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.GetQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.GetQuery.IncludedDataSet",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.ListQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.SubmitQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.SuspendQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.Update",
-    "Amazon.SellingPartner.APlusContent.API.ContentDocuments.Request.UpdateQuery",
-    "Amazon.SellingPartner.APlusContent.API.ContentPublishRecords.Reply.ListHeaders",
-    "Amazon.SellingPartner.APlusContent.API.ContentPublishRecords.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.ContentPublishRecords.Request.ListQuery",
-    "Amazon.SellingPartner.APlusContent.API.Media.Reply.CreateHeaders",
-    "Amazon.SellingPartner.APlusContent.API.Media.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.Media.Reply.GetHeaders",
-    "Amazon.SellingPartner.APlusContent.API.Media.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.Media.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.APlusContent.API.Media.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.APlusContent.API.Media.Request.Create",
-    "Amazon.SellingPartner.APlusContent.API.Media.Request.Create.MediaType",
-    "Amazon.SellingPartner.APlusContent.API.Media.Request.GetQuery",
-    "Amazon.SellingPartner.APlusContent.API.Media.Request.Update",
-    "Amazon.SellingPartner.APlusContent.API.Media.Request.UpdateQuery",
-    "Amazon.SellingPartner.APlusContent.AsinMetadata.BadgeSet",
-    "Amazon.SellingPartner.APlusContent.ContentDocument.ContentType",
-    "Amazon.SellingPartner.APlusContent.ContentMetadata.BadgeSet",
-    "Amazon.SellingPartner.APlusContent.ContentMetadata.Status",
-    "Amazon.SellingPartner.APlusContent.ContentModule.ContentModuleType",
-    "Amazon.SellingPartner.APlusContent.CreateMediaResponse.MediaType",
-    "Amazon.SellingPartner.APlusContent.CreateMediaResponse.Status",
-    "Amazon.SellingPartner.APlusContent.Decorator.TypeValue",
-    "Amazon.SellingPartner.APlusContent.GetMediaResponse.MediaType",
-    "Amazon.SellingPartner.APlusContent.GetMediaResponse.Status",
-    "Amazon.SellingPartner.APlusContent.Issue.Severity",
-    "Amazon.SellingPartner.APlusContent.MediaInfo.MediaType",
-    "Amazon.SellingPartner.APlusContent.MediaInfo.Status",
-    "Amazon.SellingPartner.APlusContent.MediaInput.MediaType",
-    "Amazon.SellingPartner.APlusContent.PremiumFaqModule.ColorType",
-    "Amazon.SellingPartner.APlusContent.PremiumFullBackgroundTextModule.ColorType",
-    "Amazon.SellingPartner.APlusContent.PremiumFullBackgroundTextModule.PositionType",
-    "Amazon.SellingPartner.APlusContent.PremiumImageTextModule.PositionType",
-    "Amazon.SellingPartner.APlusContent.PremiumVideoTextModule.PositionType",
-    "Amazon.SellingPartner.APlusContent.PublishRecord.ContentType",
-    "Amazon.SellingPartner.APlusContent.RelatedMedia.Status",
-    "Amazon.SellingPartner.APlusContent.StandardImageTextOverlayModule.OverlayColorType",
-    "Amazon.SellingPartner.APlusContent.StandardSingleSideImageModule.ImagePositionType",
-    "Amazon.SellingPartner.APlusContent.UpdateMediaResponse.MediaType",
-    "Amazon.SellingPartner.APlusContent.UpdateMediaResponse.Status",
-    "Amazon.SellingPartner.APlusContent.VideoImageCarouselPanel.PositionType"
+    "Amazon.`Selling Partner`.APlusContent.API.ContentAsinValidations.Reply.ValidateHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentAsinValidations.Reply.ValidateHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentAsinValidations.Request.Validate",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentAsinValidations.Request.ValidateQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Reply.ReplaceHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Reply.ReplaceHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Request.ListQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Request.Replace",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Asins.Request.ReplaceQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.SubmitHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.SubmitHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.SuspendHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.SuspendHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.Create",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.CreateQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.GetQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.GetQuery.IncludedDataSet",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.ListQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.SubmitQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.SuspendQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.Update",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentDocuments.Request.UpdateQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentPublishRecords.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentPublishRecords.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.ContentPublishRecords.Request.ListQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Request.Create",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Request.Create.MediaType",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Request.GetQuery",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Request.Update",
+    "Amazon.`Selling Partner`.APlusContent.API.Media.Request.UpdateQuery",
+    "Amazon.`Selling Partner`.APlusContent.AsinMetadata.BadgeSet",
+    "Amazon.`Selling Partner`.APlusContent.ContentDocument.ContentType",
+    "Amazon.`Selling Partner`.APlusContent.ContentMetadata.BadgeSet",
+    "Amazon.`Selling Partner`.APlusContent.ContentMetadata.Status",
+    "Amazon.`Selling Partner`.APlusContent.ContentModule.ContentModuleType",
+    "Amazon.`Selling Partner`.APlusContent.CreateMediaResponse.MediaType",
+    "Amazon.`Selling Partner`.APlusContent.CreateMediaResponse.Status",
+    "Amazon.`Selling Partner`.APlusContent.Decorator.TypeValue",
+    "Amazon.`Selling Partner`.APlusContent.GetMediaResponse.MediaType",
+    "Amazon.`Selling Partner`.APlusContent.GetMediaResponse.Status",
+    "Amazon.`Selling Partner`.APlusContent.Issue.Severity",
+    "Amazon.`Selling Partner`.APlusContent.MediaInfo.MediaType",
+    "Amazon.`Selling Partner`.APlusContent.MediaInfo.Status",
+    "Amazon.`Selling Partner`.APlusContent.MediaInput.MediaType",
+    "Amazon.`Selling Partner`.APlusContent.PremiumFaqModule.ColorType",
+    "Amazon.`Selling Partner`.APlusContent.PremiumFullBackgroundTextModule.ColorType",
+    "Amazon.`Selling Partner`.APlusContent.PremiumFullBackgroundTextModule.PositionType",
+    "Amazon.`Selling Partner`.APlusContent.PremiumImageTextModule.PositionType",
+    "Amazon.`Selling Partner`.APlusContent.PremiumVideoTextModule.PositionType",
+    "Amazon.`Selling Partner`.APlusContent.PublishRecord.ContentType",
+    "Amazon.`Selling Partner`.APlusContent.RelatedMedia.Status",
+    "Amazon.`Selling Partner`.APlusContent.StandardImageTextOverlayModule.OverlayColorType",
+    "Amazon.`Selling Partner`.APlusContent.StandardSingleSideImageModule.ImagePositionType",
+    "Amazon.`Selling Partner`.APlusContent.UpdateMediaResponse.MediaType",
+    "Amazon.`Selling Partner`.APlusContent.UpdateMediaResponse.Status",
+    "Amazon.`Selling Partner`.APlusContent.VideoImageCarouselPanel.PositionType"
   ],
   "operations": {
     "GET /aplus/2020-11-01/contentDocuments": "contentDocuments.list(_:)",

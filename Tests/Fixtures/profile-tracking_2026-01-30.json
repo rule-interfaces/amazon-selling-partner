@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/tracking-api-model/tracking_2026-01-30.json",
-  "namespace": "Amazon.SellingPartner.Tracking",
+  "namespace": "Amazon.`Selling Partner`.Tracking",
   "module": "Amazon Selling Partner Tracking",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Tracking Types",

@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/fba-inventory-api-model/fbaInventory.json",
-  "namespace": "Amazon.SellingPartner.FBAInventory",
+  "namespace": "Amazon.`Selling Partner`.FBAInventory",
   "module": "Amazon Selling Partner FBA Inventory",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner FBA Inventory Types",

@@ -5,27 +5,27 @@
     "POST /support/2025-02-01/cases": "cases.list"
   },
   "cases": {
-    "Amazon.SellingPartner.Support.API.CasesValue.Contacts.Request.ListQuery.SortOrder": {
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Contacts.Request.ListQuery.SortOrder": {
       "ASC": "asc",
       "DESC": "desc"
     },
-    "Amazon.SellingPartner.Support.API.CasesValue.Request.List.SortOrder": {
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Request.List.SortOrder": {
       "ASC": "asc",
       "DESC": "desc"
     },
-    "Amazon.SellingPartner.Support.Appointment.Status": {
+    "Amazon.`Selling Partner`.Support.Appointment.Status": {
       "CANCELLED": "cancelled",
       "COMPLETED": "completed",
       "MISSED": "missed",
       "SCHEDULED": "scheduled"
     },
-    "Amazon.SellingPartner.Support.Case.Status": {
+    "Amazon.`Selling Partner`.Support.Case.Status": {
       "PENDING_AMAZON_ACTION": "pendingAmazonAction",
       "PENDING_MERCHANT_ACTION": "pendingMerchantAction",
       "RESOLVED": "resolved",
       "TRANSFERRED": "transferred"
     },
-    "Amazon.SellingPartner.Support.ChatEvent.TypeValue": {
+    "Amazon.`Selling Partner`.Support.ChatEvent.TypeValue": {
       "ATTACHMENT": "attachment",
       "CHAT_ENDED": "chatEnded",
       "MESSAGE": "message",
@@ -33,32 +33,32 @@
       "PARTICIPANT_JOINED": "participantJoined",
       "PARTICIPANT_LEFT": "participantLeft"
     },
-    "Amazon.SellingPartner.Support.Contact.Channel": {
+    "Amazon.`Selling Partner`.Support.Contact.Channel": {
       "CHAT": "chat",
       "EMAIL": "email",
       "PHONE": "phone"
     },
-    "Amazon.SellingPartner.Support.Participant.Role": {
+    "Amazon.`Selling Partner`.Support.Participant.Role": {
       "AMAZON": "amazon",
       "SELLING_PARTNER": "sellingPartner"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Support.API.CasesValue.Contacts.Reply.ListHeaders",
-    "Amazon.SellingPartner.Support.API.CasesValue.Contacts.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Support.API.CasesValue.Contacts.Request.ListQuery",
-    "Amazon.SellingPartner.Support.API.CasesValue.Contacts.Request.ListQuery.SortOrder",
-    "Amazon.SellingPartner.Support.API.CasesValue.Reply.GetHeaders",
-    "Amazon.SellingPartner.Support.API.CasesValue.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Support.API.CasesValue.Reply.ListHeaders",
-    "Amazon.SellingPartner.Support.API.CasesValue.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Support.API.CasesValue.Request.List",
-    "Amazon.SellingPartner.Support.API.CasesValue.Request.List.SortOrder",
-    "Amazon.SellingPartner.Support.Appointment.Status",
-    "Amazon.SellingPartner.Support.Case.Status",
-    "Amazon.SellingPartner.Support.ChatEvent.TypeValue",
-    "Amazon.SellingPartner.Support.Contact.Channel",
-    "Amazon.SellingPartner.Support.Participant.Role"
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Contacts.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Contacts.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Contacts.Request.ListQuery",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Contacts.Request.ListQuery.SortOrder",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Request.List",
+    "Amazon.`Selling Partner`.Support.API.CasesValue.Request.List.SortOrder",
+    "Amazon.`Selling Partner`.Support.Appointment.Status",
+    "Amazon.`Selling Partner`.Support.Case.Status",
+    "Amazon.`Selling Partner`.Support.ChatEvent.TypeValue",
+    "Amazon.`Selling Partner`.Support.Contact.Channel",
+    "Amazon.`Selling Partner`.Support.Participant.Role"
   ],
   "operations": {
     "GET /support/2025-02-01/cases/{caseId}": "casesValue.get(caseId:)",

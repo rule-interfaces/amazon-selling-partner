@@ -18,14 +18,14 @@
                 "feeType":"TRANSACTION_FEE","feeRateValue":"0.9","feeAmount":{"currencyCode":"EUR","currencyAmount":4.5}}]}
                 """
             let content = reply.utf8.map(Byte.init(bitPattern:))
-            #expect(try Amazon.SellingPartner.SellerWallet.TransferRatePreview.coder.parse(json: JSON.coder.parse(content.span)).fees.count == 1)
+            #expect(try Amazon.`Selling Partner`.SellerWallet.TransferRatePreview.coder.parse(json: JSON.coder.parse(content.span)).fees.count == 1)
             let amount = Coder.Text<Decimal.Format128>(500) { _ in "500" }
             let api = AmazonSellingPartnerSellerWalletContracts.API(
                 sending: { (_: HTTP.Router.Request) async throws(Never) -> HTTP.Router.Response in
                     HTTP.Router.Response(status: .ok, headers: [], content: content)
                 }
             )
-            let preview = Amazon.SellingPartner.SellerWallet.Path(api).transferPreview
+            let preview = Amazon.`Selling Partner`.SellerWallet.Path(api).transferPreview
             Self.record(
                 "AmazonSellingPartnerSellerWalletContracts.API.TransferPreview.Request.GetQuery.init(sourceCountryCode:sourceCurrencyCode:destinationCountryCode:destinationCurrencyCode:baseAmount:marketplaceId:)",
                 expected: 0
@@ -35,7 +35,7 @@
                 )
             }
             Self.record(
-                "Amazon.SellingPartner.SellerWallet.Path.TransferPreview.get(sourceCountryCode:sourceCurrencyCode:destinationCountryCode:destinationCurrencyCode:baseAmount:marketplaceId:)",
+                "Amazon.`Selling Partner`.SellerWallet.Path.TransferPreview.get(sourceCountryCode:sourceCurrencyCode:destinationCountryCode:destinationCurrencyCode:baseAmount:marketplaceId:)",
                 within: {
                     let query = Query(
                         sourceCountryCode: "EU",
@@ -45,12 +45,12 @@
                         baseAmount: amount,
                         marketplaceId: "A1RKKUPIHCS9HS"
                     )
-                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                    do throws(Amazon.`Selling Partner`.SellerWallet.Failure) {
                         Benchmark.consume(try await api.transferPreview.get(query).body)
                     } catch {}
                 },
                 {
-                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                    do throws(Amazon.`Selling Partner`.SellerWallet.Failure) {
                         Benchmark.consume(
                             try await preview.get(
                                 sourceCountryCode: "EU",
@@ -65,7 +65,7 @@
                 }
             )
             Self.record(
-                "Amazon.SellingPartner.SellerWallet.Path.TransferPreview.getReply(sourceCountryCode:sourceCurrencyCode:destinationCountryCode:destinationCurrencyCode:baseAmount:marketplaceId:)",
+                "Amazon.`Selling Partner`.SellerWallet.Path.TransferPreview.getReply(sourceCountryCode:sourceCurrencyCode:destinationCountryCode:destinationCurrencyCode:baseAmount:marketplaceId:)",
                 within: {
                     let query = Query(
                         sourceCountryCode: "EU",
@@ -75,12 +75,12 @@
                         baseAmount: amount,
                         marketplaceId: "A1RKKUPIHCS9HS"
                     )
-                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                    do throws(Amazon.`Selling Partner`.SellerWallet.Failure) {
                         Benchmark.consume(try await api.transferPreview.get(query))
                     } catch {}
                 },
                 {
-                    do throws(Amazon.SellingPartner.SellerWallet.Failure) {
+                    do throws(Amazon.`Selling Partner`.SellerWallet.Failure) {
                         Benchmark.consume(
                             try await preview.getReply(
                                 sourceCountryCode: "EU",

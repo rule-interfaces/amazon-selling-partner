@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/listings-restrictions-api-model/listingsRestrictions_2021-08-01.json",
-  "namespace": "Amazon.SellingPartner.ListingsRestrictions",
+  "namespace": "Amazon.`Selling Partner`.ListingsRestrictions",
   "module": "Amazon Selling Partner Listings Restrictions",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Listings Restrictions Types",

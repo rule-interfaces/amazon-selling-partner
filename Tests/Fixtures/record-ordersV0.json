@@ -12,16 +12,16 @@
     "POST /orders/v0/orders/{orderId}/shipmentConfirmation": "order(_:).confirmShipment"
   },
   "cases": {
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Request.UpdateShipmentStatus.ShipmentStatus": {
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Request.UpdateShipmentStatus.ShipmentStatus": {
       "PickedUp": "pickedUp",
       "ReadyForPickup": "readyForPickup",
       "RefusedPickup": "refusedPickup"
     },
-    "Amazon.SellingPartner.OrdersV0.Address.AddressType": {
+    "Amazon.`Selling Partner`.OrdersV0.Address.AddressType": {
       "Commercial": "commercial",
       "Residential": "residential"
     },
-    "Amazon.SellingPartner.OrdersV0.BusinessHours.DayOfWeek": {
+    "Amazon.`Selling Partner`.OrdersV0.BusinessHours.DayOfWeek": {
       "FRI": "fri",
       "MON": "mon",
       "SAT": "sat",
@@ -30,12 +30,12 @@
       "TUE": "tue",
       "WED": "wed"
     },
-    "Amazon.SellingPartner.OrdersV0.DeliveryPreferences.OtherAttributes": {
+    "Amazon.`Selling Partner`.OrdersV0.DeliveryPreferences.OtherAttributes": {
       "HAS_ACCESS_POINT": "hasAccessPoint",
       "PALLET_DISABLED": "palletDisabled",
       "PALLET_ENABLED": "palletEnabled"
     },
-    "Amazon.SellingPartner.OrdersV0.Measurement.Unit": {
+    "Amazon.`Selling Partner`.OrdersV0.Measurement.Unit": {
       "CENTIMETERS": "centimeters",
       "COUNT": "count",
       "CUBIC_CENTIMETERS": "cubicCentimeters",
@@ -61,11 +61,11 @@
       "SQUARE_INCHES": "squareInches",
       "SQUARE_METERS": "squareMeters"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.BuyerInvoicePreference": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.BuyerInvoicePreference": {
       "BUSINESS": "business",
       "INDIVIDUAL": "individual"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.EasyShipShipmentStatus": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.EasyShipShipmentStatus": {
       "AtDestinationFC": "atDestinationFc",
       "AtOriginFC": "atOriginFc",
       "Damaged": "damaged",
@@ -83,18 +83,18 @@
       "ReturningToSeller": "returningToSeller",
       "Undeliverable": "undeliverable"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.ElectronicInvoiceStatus": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.ElectronicInvoiceStatus": {
       "Accepted": "accepted",
       "Errored": "errored",
       "NotFound": "notFound",
       "NotRequired": "notRequired",
       "Processing": "processing"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.FulfillmentChannel": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.FulfillmentChannel": {
       "AFN": "afn",
       "MFN": "mfn"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.OrderStatus": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.OrderStatus": {
       "Canceled": "canceled",
       "InvoiceUnconfirmed": "invoiceUnconfirmed",
       "PartiallyShipped": "partiallyShipped",
@@ -104,46 +104,46 @@
       "Unfulfillable": "unfulfillable",
       "Unshipped": "unshipped"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.OrderType": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.OrderType": {
       "BackOrder": "backOrder",
       "LongLeadTimeOrder": "longLeadTimeOrder",
       "Preorder": "preorder",
       "SourcingOnDemandOrder": "sourcingOnDemandOrder",
       "StandardOrder": "standardOrder"
     },
-    "Amazon.SellingPartner.OrdersV0.Order.PaymentMethod": {
+    "Amazon.`Selling Partner`.OrdersV0.Order.PaymentMethod": {
       "COD": "cod",
       "CVS": "cvs",
       "Other": "other"
     },
-    "Amazon.SellingPartner.OrdersV0.OrderItem.DeemedResellerCategory": {
+    "Amazon.`Selling Partner`.OrdersV0.OrderItem.DeemedResellerCategory": {
       "IOSS": "ioss",
       "UOSS": "uoss"
     },
-    "Amazon.SellingPartner.OrdersV0.RegulatedInformationField.FieldType": {
+    "Amazon.`Selling Partner`.OrdersV0.RegulatedInformationField.FieldType": {
       "FileAttachment": "fileAttachment",
       "Text": "text"
     },
-    "Amazon.SellingPartner.OrdersV0.RegulatedOrderVerificationStatus.Status": {
+    "Amazon.`Selling Partner`.OrdersV0.RegulatedOrderVerificationStatus.Status": {
       "Approved": "approved",
       "Cancelled": "cancelled",
       "Expired": "expired",
       "Pending": "pending",
       "Rejected": "rejected"
     },
-    "Amazon.SellingPartner.OrdersV0.SubstitutionPreferences.SubstitutionType": {
+    "Amazon.`Selling Partner`.OrdersV0.SubstitutionPreferences.SubstitutionType": {
       "AMAZON_RECOMMENDED": "amazonRecommended",
       "CUSTOMER_PREFERENCE": "customerPreference",
       "DO_NOT_SUBSTITUTE": "doNotSubstitute"
     },
-    "Amazon.SellingPartner.OrdersV0.UpdateVerificationStatusRequestBody.Status": {
+    "Amazon.`Selling Partner`.OrdersV0.UpdateVerificationStatusRequestBody.Status": {
       "Approved": "approved",
       "Cancelled": "cancelled",
       "Expired": "expired",
       "Pending": "pending",
       "Rejected": "rejected"
     },
-    "Amazon.SellingPartner.OrdersV0.ValidVerificationDetail.ValidVerificationStatuses": {
+    "Amazon.`Selling Partner`.OrdersV0.ValidVerificationDetail.ValidVerificationStatuses": {
       "Approved": "approved",
       "Cancelled": "cancelled",
       "Expired": "expired",
@@ -152,51 +152,51 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Address.Reply.GetHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Address.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.BuyerInfo.Reply.GetHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.BuyerInfo.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.OrderItems.BuyerInfo.Reply.GetHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.OrderItems.BuyerInfo.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.OrderItems.BuyerInfo.Request.GetQuery",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.OrderItems.Reply.ListHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.OrderItems.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.OrderItems.Request.ListQuery",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.RegulatedInfo.Reply.GetHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.RegulatedInfo.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.RegulatedInfo.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.RegulatedInfo.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.RegulatedInfo.Request.Update",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.ConfirmShipmentHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.ConfirmShipmentHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.GetHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.ListHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.UpdateShipmentStatusHeaders",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Reply.UpdateShipmentStatusHeaders.Values",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Request.ConfirmShipment",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Request.ListQuery",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Request.UpdateShipmentStatus",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Request.UpdateShipmentStatus.OrderItems",
-    "Amazon.SellingPartner.OrdersV0.API.Orders.Request.UpdateShipmentStatus.ShipmentStatus",
-    "Amazon.SellingPartner.OrdersV0.Address.AddressType",
-    "Amazon.SellingPartner.OrdersV0.BusinessHours.DayOfWeek",
-    "Amazon.SellingPartner.OrdersV0.DeliveryPreferences.OtherAttributes",
-    "Amazon.SellingPartner.OrdersV0.Measurement.Unit",
-    "Amazon.SellingPartner.OrdersV0.Order.BuyerInvoicePreference",
-    "Amazon.SellingPartner.OrdersV0.Order.EasyShipShipmentStatus",
-    "Amazon.SellingPartner.OrdersV0.Order.ElectronicInvoiceStatus",
-    "Amazon.SellingPartner.OrdersV0.Order.FulfillmentChannel",
-    "Amazon.SellingPartner.OrdersV0.Order.OrderStatus",
-    "Amazon.SellingPartner.OrdersV0.Order.OrderType",
-    "Amazon.SellingPartner.OrdersV0.Order.PaymentMethod",
-    "Amazon.SellingPartner.OrdersV0.OrderItem.DeemedResellerCategory",
-    "Amazon.SellingPartner.OrdersV0.RegulatedInformationField.FieldType",
-    "Amazon.SellingPartner.OrdersV0.RegulatedOrderVerificationStatus.Status",
-    "Amazon.SellingPartner.OrdersV0.SubstitutionPreferences.SubstitutionType",
-    "Amazon.SellingPartner.OrdersV0.UpdateVerificationStatusRequestBody.Status",
-    "Amazon.SellingPartner.OrdersV0.ValidVerificationDetail.ValidVerificationStatuses"
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Address.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Address.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.BuyerInfo.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.BuyerInfo.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.OrderItems.BuyerInfo.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.OrderItems.BuyerInfo.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.OrderItems.BuyerInfo.Request.GetQuery",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.OrderItems.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.OrderItems.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.OrderItems.Request.ListQuery",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.RegulatedInfo.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.RegulatedInfo.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.RegulatedInfo.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.RegulatedInfo.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.RegulatedInfo.Request.Update",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.ConfirmShipmentHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.ConfirmShipmentHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.UpdateShipmentStatusHeaders",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Reply.UpdateShipmentStatusHeaders.Values",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Request.ConfirmShipment",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Request.ListQuery",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Request.UpdateShipmentStatus",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Request.UpdateShipmentStatus.OrderItems",
+    "Amazon.`Selling Partner`.OrdersV0.API.Orders.Request.UpdateShipmentStatus.ShipmentStatus",
+    "Amazon.`Selling Partner`.OrdersV0.Address.AddressType",
+    "Amazon.`Selling Partner`.OrdersV0.BusinessHours.DayOfWeek",
+    "Amazon.`Selling Partner`.OrdersV0.DeliveryPreferences.OtherAttributes",
+    "Amazon.`Selling Partner`.OrdersV0.Measurement.Unit",
+    "Amazon.`Selling Partner`.OrdersV0.Order.BuyerInvoicePreference",
+    "Amazon.`Selling Partner`.OrdersV0.Order.EasyShipShipmentStatus",
+    "Amazon.`Selling Partner`.OrdersV0.Order.ElectronicInvoiceStatus",
+    "Amazon.`Selling Partner`.OrdersV0.Order.FulfillmentChannel",
+    "Amazon.`Selling Partner`.OrdersV0.Order.OrderStatus",
+    "Amazon.`Selling Partner`.OrdersV0.Order.OrderType",
+    "Amazon.`Selling Partner`.OrdersV0.Order.PaymentMethod",
+    "Amazon.`Selling Partner`.OrdersV0.OrderItem.DeemedResellerCategory",
+    "Amazon.`Selling Partner`.OrdersV0.RegulatedInformationField.FieldType",
+    "Amazon.`Selling Partner`.OrdersV0.RegulatedOrderVerificationStatus.Status",
+    "Amazon.`Selling Partner`.OrdersV0.SubstitutionPreferences.SubstitutionType",
+    "Amazon.`Selling Partner`.OrdersV0.UpdateVerificationStatusRequestBody.Status",
+    "Amazon.`Selling Partner`.OrdersV0.ValidVerificationDetail.ValidVerificationStatuses"
   ],
   "operations": {
     "GET /orders/v0/orders": "orders.list(_:)",

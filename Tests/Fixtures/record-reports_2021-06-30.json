@@ -11,14 +11,14 @@
     "POST /reports/2021-06-30/schedules": "schedules.create"
   },
   "cases": {
-    "Amazon.SellingPartner.Reports.API.Reports.Request.ListQuery.ProcessingStatuses": {
+    "Amazon.`Selling Partner`.Reports.API.Reports.Request.ListQuery.ProcessingStatuses": {
       "CANCELLED": "cancelled",
       "DONE": "done",
       "FATAL": "fatal",
       "IN_PROGRESS": "inProgress",
       "IN_QUEUE": "inQueue"
     },
-    "Amazon.SellingPartner.Reports.API.Schedules.Request.Create.Period": {
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Request.Create.Period": {
       "P14D": "p14d",
       "P15D": "p15d",
       "P18D": "p18d",
@@ -38,7 +38,7 @@
       "PT84H": "pt84h",
       "PT8H": "pt8h"
     },
-    "Amazon.SellingPartner.Reports.Report.ProcessingStatus": {
+    "Amazon.`Selling Partner`.Reports.Report.ProcessingStatus": {
       "CANCELLED": "cancelled",
       "DONE": "done",
       "FATAL": "fatal",
@@ -47,32 +47,32 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Reports.API.Documents.Reply.GetHeaders",
-    "Amazon.SellingPartner.Reports.API.Documents.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Documents.Request.GetQuery",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.CancelHeaders",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.CancelHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.GetHeaders",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.ListHeaders",
-    "Amazon.SellingPartner.Reports.API.Reports.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Reports.Request.Create",
-    "Amazon.SellingPartner.Reports.API.Reports.Request.ListQuery",
-    "Amazon.SellingPartner.Reports.API.Reports.Request.ListQuery.ProcessingStatuses",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CancelHeaders",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CancelHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.GetHeaders",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.ListHeaders",
-    "Amazon.SellingPartner.Reports.API.Schedules.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Reports.API.Schedules.Request.Create",
-    "Amazon.SellingPartner.Reports.API.Schedules.Request.Create.Period",
-    "Amazon.SellingPartner.Reports.API.Schedules.Request.ListQuery",
-    "Amazon.SellingPartner.Reports.Report.ProcessingStatus"
+    "Amazon.`Selling Partner`.Reports.API.Documents.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Documents.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Documents.Request.GetQuery",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.CancelHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.CancelHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Request.Create",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Request.ListQuery",
+    "Amazon.`Selling Partner`.Reports.API.Reports.Request.ListQuery.ProcessingStatuses",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.CancelHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.CancelHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Request.Create",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Request.Create.Period",
+    "Amazon.`Selling Partner`.Reports.API.Schedules.Request.ListQuery",
+    "Amazon.`Selling Partner`.Reports.Report.ProcessingStatus"
   ],
   "operations": {
     "DELETE /reports/2021-06-30/reports/{reportId}": "reports.cancel(reportId:)",

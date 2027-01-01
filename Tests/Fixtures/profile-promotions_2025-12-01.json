@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/promotions-api-model/promotions_2025-12-01.json",
-  "namespace": "Amazon.SellingPartner.Promotions",
+  "namespace": "Amazon.`Selling Partner`.Promotions",
   "module": "Amazon Selling Partner Promotions",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Promotions Types",

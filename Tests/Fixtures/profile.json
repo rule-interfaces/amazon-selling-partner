@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/sellers-api-model/sellers.json",
-  "namespace": "Amazon.SellingPartner.Sellers",
+  "namespace": "Amazon.`Selling Partner`.Sellers",
   "module": "Amazon Selling Partner Sellers",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Sellers Types",

@@ -4,35 +4,35 @@
     "POST /delivery/2022-07-01/invoice": "invoice.submit"
   },
   "cases": {
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.InvoiceType": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.InvoiceType": {
       "Outbound": "outbound"
     },
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.ProgramType": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.ProgramType": {
       "EasyShip": "easyShip",
       "FbaOnSite": "fbaOnSite",
       "SelfShip": "selfShip"
     },
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.InvoiceType": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.InvoiceType": {
       "Outbound": "outbound"
     },
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.ProgramType": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.ProgramType": {
       "EasyShip": "easyShip",
       "FbaOnSite": "fbaOnSite",
       "SelfShip": "selfShip"
     },
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.InvoiceStatus": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.InvoiceStatus": {
       "Accepted": "accepted",
       "Errored": "errored",
       "NotFound": "notFound",
       "Processing": "processing"
     },
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.OrderInvoicingStatus": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.OrderInvoicingStatus": {
       "Accepted": "accepted",
       "PartiallyAccepted": "partiallyAccepted",
       "Processing": "processing",
       "Rejected": "rejected"
     },
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.InvoiceStatus.Status": {
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.InvoiceStatus.Status": {
       "Accepted": "accepted",
       "NotFound": "notFound",
       "Processing": "processing",
@@ -40,20 +40,20 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Reply.SubmitHeaders",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Reply.SubmitHeaders.Values",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Request.Submit",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.InvoiceType",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.ProgramType",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Request.SubmitQuery",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Reply.GetHeaders",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.InvoiceType",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.ProgramType",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.InvoiceStatus",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.OrderInvoicingStatus",
-    "Amazon.SellingPartner.DeliveryShipmentInvoicing.InvoiceStatus.Status"
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Reply.SubmitHeaders",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Reply.SubmitHeaders.Values",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Request.Submit",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.InvoiceType",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Request.Submit.ProgramType",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Request.SubmitQuery",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.InvoiceType",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.API.Invoice.Status.Request.GetQuery.ProgramType",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.InvoiceStatus",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.GetInvoiceStatusResponse.OrderInvoicingStatus",
+    "Amazon.`Selling Partner`.DeliveryShipmentInvoicing.InvoiceStatus.Status"
   ],
   "operations": {
     "GET /delivery/2022-07-01/invoice/status": "invoice.status.get(_:)",

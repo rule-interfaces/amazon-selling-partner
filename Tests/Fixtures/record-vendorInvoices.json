@@ -3,7 +3,7 @@
     "POST /vendor/payments/v1/invoices": "invoices.submit"
   },
   "cases": {
-    "Amazon.SellingPartner.VendorInvoices.AdditionalDetails.TypeValue": {
+    "Amazon.`Selling Partner`.VendorInvoices.AdditionalDetails.TypeValue": {
       "CartonCount": "cartonCount",
       "LegalTerms": "legalTerms",
       "OCR": "ocr",
@@ -11,11 +11,11 @@
       "SUR": "sur",
       "TaxExemptReason": "taxExemptReason"
     },
-    "Amazon.SellingPartner.VendorInvoices.AdditionalPartyIdentification.IdentificationType": {
+    "Amazon.`Selling Partner`.VendorInvoices.AdditionalPartyIdentification.IdentificationType": {
       "DE_WIDNR": "deWidnr",
       "FR_SIREN": "frSiren"
     },
-    "Amazon.SellingPartner.VendorInvoices.AllowanceDetails.TypeValue": {
+    "Amazon.`Selling Partner`.VendorInvoices.AllowanceDetails.TypeValue": {
       "Defective": "defective",
       "Discount": "discount",
       "DiscountIncentive": "discountIncentive",
@@ -23,7 +23,7 @@
       "Special": "special",
       "UnsaleableMerchandise": "unsaleableMerchandise"
     },
-    "Amazon.SellingPartner.VendorInvoices.ChargeDetails.TypeValue": {
+    "Amazon.`Selling Partner`.VendorInvoices.ChargeDetails.TypeValue": {
       "CollectionAndRecyclingService": "collectionAndRecyclingService",
       "Duty": "duty",
       "EnvironmentalProtectionService": "environmentalProtectionService",
@@ -36,21 +36,21 @@
       "SpecialHandlingService": "specialHandlingService",
       "TaxCollectedAtSource": "taxCollectedAtSource"
     },
-    "Amazon.SellingPartner.VendorInvoices.Invoice.InvoiceType": {
+    "Amazon.`Selling Partner`.VendorInvoices.Invoice.InvoiceType": {
       "CreditNote": "creditNote",
       "Invoice": "invoice"
     },
-    "Amazon.SellingPartner.VendorInvoices.InvoiceItem.NetCostUnitOfMeasure": {
+    "Amazon.`Selling Partner`.VendorInvoices.InvoiceItem.NetCostUnitOfMeasure": {
       "GRAMS": "grams",
       "KILOGRAMS": "kilograms",
       "OUNCES": "ounces",
       "POUNDS": "pounds"
     },
-    "Amazon.SellingPartner.VendorInvoices.ItemQuantity.UnitOfMeasure": {
+    "Amazon.`Selling Partner`.VendorInvoices.ItemQuantity.UnitOfMeasure": {
       "Cases": "cases",
       "Eaches": "eaches"
     },
-    "Amazon.SellingPartner.VendorInvoices.PaymentTerms.TypeValue": {
+    "Amazon.`Selling Partner`.VendorInvoices.PaymentTerms.TypeValue": {
       "Basic": "basic",
       "EndOfMonth": "endOfMonth",
       "FixedDate": "fixedDate",
@@ -58,7 +58,7 @@
       "PaymentDueUponReceiptOfInvoice": "paymentDueUponReceiptOfInvoice",
       "Proximo": "proximo"
     },
-    "Amazon.SellingPartner.VendorInvoices.TaxDetails.TaxType": {
+    "Amazon.`Selling Partner`.VendorInvoices.TaxDetails.TaxType": {
       "CESS": "cess",
       "CGST": "cgst",
       "Consumption": "consumption",
@@ -74,12 +74,12 @@
       "UTGST": "utgst",
       "VAT": "vat"
     },
-    "Amazon.SellingPartner.VendorInvoices.TaxRegistrationDetails.TaxRegistrationType": {
+    "Amazon.`Selling Partner`.VendorInvoices.TaxRegistrationDetails.TaxRegistrationType": {
       "GST": "gst",
       "LocalTaxNumber": "localTaxNumber",
       "VAT": "vat"
     },
-    "Amazon.SellingPartner.VendorInvoices.TotalWeight.UnitOfMeasure": {
+    "Amazon.`Selling Partner`.VendorInvoices.TotalWeight.UnitOfMeasure": {
       "GRAMS": "grams",
       "KILOGRAMS": "kilograms",
       "OUNCES": "ounces",
@@ -87,20 +87,20 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.VendorInvoices.API.Invoices.Reply.SubmitHeaders",
-    "Amazon.SellingPartner.VendorInvoices.API.Invoices.Reply.SubmitHeaders.Values",
-    "Amazon.SellingPartner.VendorInvoices.API.Invoices.Request.Submit",
-    "Amazon.SellingPartner.VendorInvoices.AdditionalDetails.TypeValue",
-    "Amazon.SellingPartner.VendorInvoices.AdditionalPartyIdentification.IdentificationType",
-    "Amazon.SellingPartner.VendorInvoices.AllowanceDetails.TypeValue",
-    "Amazon.SellingPartner.VendorInvoices.ChargeDetails.TypeValue",
-    "Amazon.SellingPartner.VendorInvoices.Invoice.InvoiceType",
-    "Amazon.SellingPartner.VendorInvoices.InvoiceItem.NetCostUnitOfMeasure",
-    "Amazon.SellingPartner.VendorInvoices.ItemQuantity.UnitOfMeasure",
-    "Amazon.SellingPartner.VendorInvoices.PaymentTerms.TypeValue",
-    "Amazon.SellingPartner.VendorInvoices.TaxDetails.TaxType",
-    "Amazon.SellingPartner.VendorInvoices.TaxRegistrationDetails.TaxRegistrationType",
-    "Amazon.SellingPartner.VendorInvoices.TotalWeight.UnitOfMeasure"
+    "Amazon.`Selling Partner`.VendorInvoices.API.Invoices.Reply.SubmitHeaders",
+    "Amazon.`Selling Partner`.VendorInvoices.API.Invoices.Reply.SubmitHeaders.Values",
+    "Amazon.`Selling Partner`.VendorInvoices.API.Invoices.Request.Submit",
+    "Amazon.`Selling Partner`.VendorInvoices.AdditionalDetails.TypeValue",
+    "Amazon.`Selling Partner`.VendorInvoices.AdditionalPartyIdentification.IdentificationType",
+    "Amazon.`Selling Partner`.VendorInvoices.AllowanceDetails.TypeValue",
+    "Amazon.`Selling Partner`.VendorInvoices.ChargeDetails.TypeValue",
+    "Amazon.`Selling Partner`.VendorInvoices.Invoice.InvoiceType",
+    "Amazon.`Selling Partner`.VendorInvoices.InvoiceItem.NetCostUnitOfMeasure",
+    "Amazon.`Selling Partner`.VendorInvoices.ItemQuantity.UnitOfMeasure",
+    "Amazon.`Selling Partner`.VendorInvoices.PaymentTerms.TypeValue",
+    "Amazon.`Selling Partner`.VendorInvoices.TaxDetails.TaxType",
+    "Amazon.`Selling Partner`.VendorInvoices.TaxRegistrationDetails.TaxRegistrationType",
+    "Amazon.`Selling Partner`.VendorInvoices.TotalWeight.UnitOfMeasure"
   ],
   "operations": {
     "POST /vendor/payments/v1/invoices": "invoices.submit(_:)"

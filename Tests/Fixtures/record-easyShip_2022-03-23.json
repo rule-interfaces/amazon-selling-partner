@@ -7,11 +7,11 @@
     "POST /easyShip/2022-03-23/timeSlot": "timeSlot.list"
   },
   "cases": {
-    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Request.Create.LabelFormat": {
+    "Amazon.`Selling Partner`.EasyShip.API.Packages.Bulk.Request.Create.LabelFormat": {
       "PDF": "pdf",
       "ZPL": "zpl"
     },
-    "Amazon.SellingPartner.EasyShip.Package.PackageStatus": {
+    "Amazon.`Selling Partner`.EasyShip.Package.PackageStatus": {
       "AtDestinationFC": "atDestinationFc",
       "AtOriginFC": "atOriginFc",
       "DamagedInTransit": "damagedInTransit",
@@ -25,35 +25,35 @@
       "ReturnedToSeller": "returnedToSeller",
       "Undeliverable": "undeliverable"
     },
-    "Amazon.SellingPartner.EasyShip.TimeSlot.HandoverMethod": {
+    "Amazon.`Selling Partner`.EasyShip.TimeSlot.HandoverMethod": {
       "DROPOFF": "dropoff",
       "PICKUP": "pickup"
     },
-    "Amazon.SellingPartner.EasyShip.Weight.Unit": {
+    "Amazon.`Selling Partner`.EasyShip.Weight.Unit": {
       "g": "g",
       "grams": "grams"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.EasyShip.API.Package.Reply.CreateHeaders",
-    "Amazon.SellingPartner.EasyShip.API.Package.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.EasyShip.API.Package.Reply.GetHeaders",
-    "Amazon.SellingPartner.EasyShip.API.Package.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.EasyShip.API.Package.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.EasyShip.API.Package.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.EasyShip.API.Package.Request.Create",
-    "Amazon.SellingPartner.EasyShip.API.Package.Request.GetQuery",
-    "Amazon.SellingPartner.EasyShip.API.Package.Request.Update",
-    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Reply.CreateHeaders",
-    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Request.Create",
-    "Amazon.SellingPartner.EasyShip.API.Packages.Bulk.Request.Create.LabelFormat",
-    "Amazon.SellingPartner.EasyShip.API.TimeSlot.Reply.ListHeaders",
-    "Amazon.SellingPartner.EasyShip.API.TimeSlot.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.EasyShip.API.TimeSlot.Request.List",
-    "Amazon.SellingPartner.EasyShip.Package.PackageStatus",
-    "Amazon.SellingPartner.EasyShip.TimeSlot.HandoverMethod",
-    "Amazon.SellingPartner.EasyShip.Weight.Unit"
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Request.Create",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Request.GetQuery",
+    "Amazon.`Selling Partner`.EasyShip.API.Package.Request.Update",
+    "Amazon.`Selling Partner`.EasyShip.API.Packages.Bulk.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.EasyShip.API.Packages.Bulk.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.EasyShip.API.Packages.Bulk.Request.Create",
+    "Amazon.`Selling Partner`.EasyShip.API.Packages.Bulk.Request.Create.LabelFormat",
+    "Amazon.`Selling Partner`.EasyShip.API.TimeSlot.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.EasyShip.API.TimeSlot.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.EasyShip.API.TimeSlot.Request.List",
+    "Amazon.`Selling Partner`.EasyShip.Package.PackageStatus",
+    "Amazon.`Selling Partner`.EasyShip.TimeSlot.HandoverMethod",
+    "Amazon.`Selling Partner`.EasyShip.Weight.Unit"
   ],
   "operations": {
     "GET /easyShip/2022-03-23/package": "package.get(_:)",

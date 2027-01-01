@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/vendor-direct-fulfillment-inventory-api-model/vendorDirectFulfillmentInventoryV1.json",
-  "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentInventory",
+  "namespace": "Amazon.`Selling Partner`.VendorDirectFulfillmentInventory",
   "module": "Amazon Selling Partner Vendor Direct Fulfillment Inventory",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Inventory Types",

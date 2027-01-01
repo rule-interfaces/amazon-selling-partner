@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/finances-api-model/transfers_2024-06-01.json",
-  "namespace": "Amazon.SellingPartner.Transfers",
+  "namespace": "Amazon.`Selling Partner`.Transfers",
   "module": "Amazon Selling Partner Transfers",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Transfers Types",

@@ -3,7 +3,7 @@
     "GET /listings/2021-08-01/restrictions": "restrictions.list"
   },
   "cases": {
-    "Amazon.SellingPartner.ListingsRestrictions.API.Restrictions.Request.ListQuery.ConditionType": {
+    "Amazon.`Selling Partner`.ListingsRestrictions.API.Restrictions.Request.ListQuery.ConditionType": {
       "club_club": "clubClub",
       "collectible_acceptable": "collectibleAcceptable",
       "collectible_good": "collectibleGood",
@@ -18,12 +18,12 @@
       "used_like_new": "usedLikeNew",
       "used_very_good": "usedVeryGood"
     },
-    "Amazon.SellingPartner.ListingsRestrictions.Reason.ReasonCode": {
+    "Amazon.`Selling Partner`.ListingsRestrictions.Reason.ReasonCode": {
       "APPROVAL_REQUIRED": "approvalRequired",
       "ASIN_NOT_FOUND": "asinNotFound",
       "NOT_ELIGIBLE": "notEligible"
     },
-    "Amazon.SellingPartner.ListingsRestrictions.Restriction.ConditionType": {
+    "Amazon.`Selling Partner`.ListingsRestrictions.Restriction.ConditionType": {
       "club_club": "clubClub",
       "collectible_acceptable": "collectibleAcceptable",
       "collectible_good": "collectibleGood",
@@ -40,12 +40,12 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.ListingsRestrictions.API.Restrictions.Reply.ListHeaders",
-    "Amazon.SellingPartner.ListingsRestrictions.API.Restrictions.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.ListingsRestrictions.API.Restrictions.Request.ListQuery",
-    "Amazon.SellingPartner.ListingsRestrictions.API.Restrictions.Request.ListQuery.ConditionType",
-    "Amazon.SellingPartner.ListingsRestrictions.Reason.ReasonCode",
-    "Amazon.SellingPartner.ListingsRestrictions.Restriction.ConditionType"
+    "Amazon.`Selling Partner`.ListingsRestrictions.API.Restrictions.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.ListingsRestrictions.API.Restrictions.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.ListingsRestrictions.API.Restrictions.Request.ListQuery",
+    "Amazon.`Selling Partner`.ListingsRestrictions.API.Restrictions.Request.ListQuery.ConditionType",
+    "Amazon.`Selling Partner`.ListingsRestrictions.Reason.ReasonCode",
+    "Amazon.`Selling Partner`.ListingsRestrictions.Restriction.ConditionType"
   ],
   "operations": {
     "GET /listings/2021-08-01/restrictions": "restrictions.list(_:)"

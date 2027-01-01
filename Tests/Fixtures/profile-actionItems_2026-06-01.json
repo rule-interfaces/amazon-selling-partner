@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/action-items-api-model/actionItems_2026-06-01.json",
-  "namespace": "Amazon.SellingPartner.ActionItems",
+  "namespace": "Amazon.`Selling Partner`.ActionItems",
   "module": "Amazon Selling Partner Action Items",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Action Items Types",

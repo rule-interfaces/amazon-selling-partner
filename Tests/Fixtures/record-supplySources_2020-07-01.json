@@ -8,69 +8,69 @@
     "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}/status": "supplySource(_:).status.update"
   },
   "cases": {
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Request.Update.Status": {
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Status.Request.Update.Status": {
       "Active": "active",
       "Inactive": "inactive"
     },
-    "Amazon.SellingPartner.SupplySources.Duration.TimeUnit": {
+    "Amazon.`Selling Partner`.SupplySources.Duration.TimeUnit": {
       "Days": "days",
       "Hours": "hours",
       "Minutes": "minutes"
     },
-    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingCostType": {
+    "Amazon.`Selling Partner`.SupplySources.ParkingConfiguration.ParkingCostType": {
       "Free": "free",
       "Other": "other"
     },
-    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingSpotIdentificationType": {
+    "Amazon.`Selling Partner`.SupplySources.ParkingConfiguration.ParkingSpotIdentificationType": {
       "Numbered": "numbered",
       "Other": "other"
     },
-    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingCostType": {
+    "Amazon.`Selling Partner`.SupplySources.ParkingWithAddressConfiguration.ParkingCostType": {
       "Free": "free",
       "Other": "other"
     },
-    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingSpotIdentificationType": {
+    "Amazon.`Selling Partner`.SupplySources.ParkingWithAddressConfiguration.ParkingSpotIdentificationType": {
       "Numbered": "numbered",
       "Other": "other"
     },
-    "Amazon.SellingPartner.SupplySources.SupplySource.Status": {
+    "Amazon.`Selling Partner`.SupplySources.SupplySource.Status": {
       "Active": "active",
       "Archived": "archived",
       "Inactive": "inactive"
     },
-    "Amazon.SellingPartner.SupplySources.ThroughputCap.TimeUnit": {
+    "Amazon.`Selling Partner`.SupplySources.ThroughputCap.TimeUnit": {
       "Days": "days",
       "Hours": "hours",
       "Minutes": "minutes"
     }
   },
   "nested": [
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ArchiveHeaders",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ArchiveHeaders.Values",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.CreateHeaders",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.GetHeaders",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ListHeaders",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Request.Create",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Request.ListQuery",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Request.Update",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Reply.UpdateHeaders",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Reply.UpdateHeaders.Values",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Request.Update",
-    "Amazon.SellingPartner.SupplySources.API.SupplySources.Status.Request.Update.Status",
-    "Amazon.SellingPartner.SupplySources.ContactDetails.Primary",
-    "Amazon.SellingPartner.SupplySources.Duration.TimeUnit",
-    "Amazon.SellingPartner.SupplySources.GetSupplySourcesResponse.SupplySources",
-    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingCostType",
-    "Amazon.SellingPartner.SupplySources.ParkingConfiguration.ParkingSpotIdentificationType",
-    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingCostType",
-    "Amazon.SellingPartner.SupplySources.ParkingWithAddressConfiguration.ParkingSpotIdentificationType",
-    "Amazon.SellingPartner.SupplySources.SupplySource.Status",
-    "Amazon.SellingPartner.SupplySources.ThroughputCap.TimeUnit"
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.ArchiveHeaders",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.ArchiveHeaders.Values",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Request.Create",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Request.ListQuery",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Request.Update",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Status.Reply.UpdateHeaders",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Status.Reply.UpdateHeaders.Values",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Status.Request.Update",
+    "Amazon.`Selling Partner`.SupplySources.API.SupplySources.Status.Request.Update.Status",
+    "Amazon.`Selling Partner`.SupplySources.ContactDetails.Primary",
+    "Amazon.`Selling Partner`.SupplySources.Duration.TimeUnit",
+    "Amazon.`Selling Partner`.SupplySources.GetSupplySourcesResponse.SupplySources",
+    "Amazon.`Selling Partner`.SupplySources.ParkingConfiguration.ParkingCostType",
+    "Amazon.`Selling Partner`.SupplySources.ParkingConfiguration.ParkingSpotIdentificationType",
+    "Amazon.`Selling Partner`.SupplySources.ParkingWithAddressConfiguration.ParkingCostType",
+    "Amazon.`Selling Partner`.SupplySources.ParkingWithAddressConfiguration.ParkingSpotIdentificationType",
+    "Amazon.`Selling Partner`.SupplySources.SupplySource.Status",
+    "Amazon.`Selling Partner`.SupplySources.ThroughputCap.TimeUnit"
   ],
   "operations": {
     "DELETE /supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySources.archive(supplySourceId:)",

@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/vendor-direct-fulfillment-transactions-api-model/vendorDirectFulfillmentTransactions_2021-12-28.json",
-  "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentTransactions",
+  "namespace": "Amazon.`Selling Partner`.VendorDirectFulfillmentTransactions",
   "module": "Amazon Selling Partner Vendor Direct Fulfillment Transactions",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Transactions Types",

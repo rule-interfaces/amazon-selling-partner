@@ -12,16 +12,16 @@
     "POST /notifications/v1/subscriptions/{notificationType}/testNotification": "notificationType(_:).sendTestNotification"
   },
   "cases": {
-    "Amazon.SellingPartner.Notifications.AggregationSettings.AggregationTimePeriod": {
+    "Amazon.`Selling Partner`.Notifications.AggregationSettings.AggregationTimePeriod": {
       "FiveMinutes": "fiveMinutes",
       "TenMinutes": "tenMinutes"
     },
-    "Amazon.SellingPartner.Notifications.EventFilter.EventFilterType": {
+    "Amazon.`Selling Partner`.Notifications.EventFilter.EventFilterType": {
       "ANY_OFFER_CHANGED": "anyOfferChanged",
       "ORDER_CHANGE": "orderChange",
       "SHIPMENT_TRACKING_MILESTONE_CHANGED": "shipmentTrackingMilestoneChanged"
     },
-    "Amazon.SellingPartner.Notifications.EventFilter.OrderChangeTypes": {
+    "Amazon.`Selling Partner`.Notifications.EventFilter.OrderChangeTypes": {
       "BuyerRequestedChange": "buyerRequestedChange",
       "DeliveryTipChange": "deliveryTipChange",
       "OrderStatusChange": "orderStatusChange",
@@ -29,35 +29,35 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.DeleteHeaders",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.DeleteHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.GetHeaders",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.ListHeaders",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Destinations.Request.Create",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.DeleteHeaders",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.DeleteHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeSubscriptionIdHeaders",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.GetNotificationTypeSubscriptionIdHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.ListHeaders",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.SendTestNotificationHeaders",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Reply.SendTestNotificationHeaders.Values",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.Create",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.GetNotificationTypeQuery",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.ListQuery",
-    "Amazon.SellingPartner.Notifications.API.Subscriptions.Request.SendTestNotification",
-    "Amazon.SellingPartner.Notifications.AggregationSettings.AggregationTimePeriod",
-    "Amazon.SellingPartner.Notifications.EventFilter.EventFilterType",
-    "Amazon.SellingPartner.Notifications.EventFilter.OrderChangeTypes",
-    "Amazon.SellingPartner.Notifications.TrackingIdentifier.CarrierTracking"
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.DeleteHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.DeleteHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Destinations.Request.Create",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.DeleteHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.DeleteHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.GetNotificationTypeSubscriptionIdHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.GetNotificationTypeSubscriptionIdHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.SendTestNotificationHeaders",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Reply.SendTestNotificationHeaders.Values",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Request.Create",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Request.GetNotificationTypeQuery",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Request.ListQuery",
+    "Amazon.`Selling Partner`.Notifications.API.Subscriptions.Request.SendTestNotification",
+    "Amazon.`Selling Partner`.Notifications.AggregationSettings.AggregationTimePeriod",
+    "Amazon.`Selling Partner`.Notifications.EventFilter.EventFilterType",
+    "Amazon.`Selling Partner`.Notifications.EventFilter.OrderChangeTypes",
+    "Amazon.`Selling Partner`.Notifications.TrackingIdentifier.CarrierTracking"
   ],
   "operations": {
     "DELETE /notifications/v1/destinations/{destinationId}": "destinations.delete(destinationId:)",

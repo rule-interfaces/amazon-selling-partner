@@ -4,7 +4,7 @@
     "GET /catalog/2022-04-01/items/{asin}": "item(_:).get"
   },
   "cases": {
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.GetQuery.IncludedData": {
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.GetQuery.IncludedData": {
       "attributes": "attributes",
       "classifications": "classifications",
       "dimensions": "dimensions",
@@ -16,7 +16,7 @@
       "summaries": "summaries",
       "vendorDetails": "vendorDetails"
     },
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IdentifiersType": {
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.ListQuery.IdentifiersType": {
       "ASIN": "asin",
       "EAN": "ean",
       "GTIN": "gtin",
@@ -26,7 +26,7 @@
       "SKU": "sku",
       "UPC": "upc"
     },
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IncludedData": {
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.ListQuery.IncludedData": {
       "attributes": "attributes",
       "classifications": "classifications",
       "dimensions": "dimensions",
@@ -38,7 +38,7 @@
       "summaries": "summaries",
       "vendorDetails": "vendorDetails"
     },
-    "Amazon.SellingPartner.CatalogItems.ItemImage.Variant": {
+    "Amazon.`Selling Partner`.CatalogItems.ItemImage.Variant": {
       "MAIN": "main",
       "PT01": "pt01",
       "PT02": "pt02",
@@ -50,17 +50,17 @@
       "PT08": "pt08",
       "SWCH": "swch"
     },
-    "Amazon.SellingPartner.CatalogItems.ItemRelationship.TypeValue": {
+    "Amazon.`Selling Partner`.CatalogItems.ItemRelationship.TypeValue": {
       "PACKAGE_HIERARCHY": "packageHierarchy",
       "VARIATION": "variation"
     },
-    "Amazon.SellingPartner.CatalogItems.ItemSummaryByMarketplace.ItemClassification": {
+    "Amazon.`Selling Partner`.CatalogItems.ItemSummaryByMarketplace.ItemClassification": {
       "BASE_PRODUCT": "baseProduct",
       "OTHER": "other",
       "PRODUCT_BUNDLE": "productBundle",
       "VARIATION_PARENT": "variationParent"
     },
-    "Amazon.SellingPartner.CatalogItems.ItemVendorDetailsByMarketplace.ReplenishmentCategory": {
+    "Amazon.`Selling Partner`.CatalogItems.ItemVendorDetailsByMarketplace.ReplenishmentCategory": {
       "ALLOCATED": "allocated",
       "BASIC_REPLENISHMENT": "basicReplenishment",
       "IN_SEASON": "inSeason",
@@ -74,19 +74,19 @@
     }
   },
   "nested": [
-    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.GetHeaders",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.GetHeaders.Values",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.ListHeaders",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Reply.ListHeaders.Values",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.GetQuery",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.GetQuery.IncludedData",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IdentifiersType",
-    "Amazon.SellingPartner.CatalogItems.API.Items.Request.ListQuery.IncludedData",
-    "Amazon.SellingPartner.CatalogItems.ItemImage.Variant",
-    "Amazon.SellingPartner.CatalogItems.ItemRelationship.TypeValue",
-    "Amazon.SellingPartner.CatalogItems.ItemSummaryByMarketplace.ItemClassification",
-    "Amazon.SellingPartner.CatalogItems.ItemVendorDetailsByMarketplace.ReplenishmentCategory"
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Reply.GetHeaders",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Reply.GetHeaders.Values",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Reply.ListHeaders",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Reply.ListHeaders.Values",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.GetQuery",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.GetQuery.IncludedData",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.ListQuery",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.ListQuery.IdentifiersType",
+    "Amazon.`Selling Partner`.CatalogItems.API.Items.Request.ListQuery.IncludedData",
+    "Amazon.`Selling Partner`.CatalogItems.ItemImage.Variant",
+    "Amazon.`Selling Partner`.CatalogItems.ItemRelationship.TypeValue",
+    "Amazon.`Selling Partner`.CatalogItems.ItemSummaryByMarketplace.ItemClassification",
+    "Amazon.`Selling Partner`.CatalogItems.ItemVendorDetailsByMarketplace.ReplenishmentCategory"
   ],
   "operations": {
     "GET /catalog/2022-04-01/items": "items.list(_:)",

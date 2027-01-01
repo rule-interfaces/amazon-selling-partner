@@ -3,9 +3,9 @@
     "POST /uploads/2020-11-01/uploadDestinations/{resource}": "uploadDestination(_:).create"
   },
   "nested": [
-    "Amazon.SellingPartner.Uploads.API.UploadDestinations.Reply.CreateHeaders",
-    "Amazon.SellingPartner.Uploads.API.UploadDestinations.Reply.CreateHeaders.Values",
-    "Amazon.SellingPartner.Uploads.API.UploadDestinations.Request.CreateQuery"
+    "Amazon.`Selling Partner`.Uploads.API.UploadDestinations.Reply.CreateHeaders",
+    "Amazon.`Selling Partner`.Uploads.API.UploadDestinations.Reply.CreateHeaders.Values",
+    "Amazon.`Selling Partner`.Uploads.API.UploadDestinations.Request.CreateQuery"
   ],
   "operations": {
     "POST /uploads/2020-11-01/uploadDestinations/{resource}": "uploadDestinations.create(resource:_:)"

@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/feeds-api-model/feeds_2021-06-30.json",
-  "namespace": "Amazon.SellingPartner.Feeds",
+  "namespace": "Amazon.`Selling Partner`.Feeds",
   "module": "Amazon Selling Partner Feeds",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Feeds Types",

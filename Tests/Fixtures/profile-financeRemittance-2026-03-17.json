@@ -1,6 +1,6 @@
 {
   "description": "Tests/Fixtures/models/finance-remittance-api-model/financeRemittance-2026-03-17.json",
-  "namespace": "Amazon.SellingPartner.FinanceRemittance",
+  "namespace": "Amazon.`Selling Partner`.FinanceRemittance",
   "module": "Amazon Selling Partner Finance Remittance",
   "outer": "Amazon Login Selling Partner Failure",
   "typesModule": "Amazon Selling Partner Finance Remittance Types",
