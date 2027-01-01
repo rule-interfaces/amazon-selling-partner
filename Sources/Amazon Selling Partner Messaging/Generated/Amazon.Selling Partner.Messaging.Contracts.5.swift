@@ -15,7 +15,9 @@ extension Amazon.`Selling Partner`.Messaging.Path {
 }
 
 extension Amazon.`Selling Partner`.Messaging.Path.AutomationConfiguration {
-    public func get(marketplaceIds: Amazon.`Selling Partner`.Messaging.Joined<String>) async throws(Amazon.`Selling Partner`.Messaging.Failure) -> Amazon.`Selling Partner`.Messaging.AutomationConfiguration {
+    public func get(
+        marketplaceIds: Amazon.`Selling Partner`.Messaging.Joined<String>
+    ) async throws(Amazon.`Selling Partner`.Messaging.Failure) -> Amazon.`Selling Partner`.Messaging.AutomationConfiguration {
         try await self.contract.automationConfigurations.get(
             automationId: self.automationId,
             AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.GetQuery(marketplaceIds: marketplaceIds)

@@ -88,7 +88,10 @@ extension AmazonSellingPartnerAPlusContentContracts.API.Media.Get: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerAPlusContentContracts.API.Media.Reply.GetHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.APlusContent.GetMediaResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerAPlusContentContracts.API.Media.Reply.GetHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.APlusContent.GetMediaResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.APlusContent.Failure.refusal
         )
     }

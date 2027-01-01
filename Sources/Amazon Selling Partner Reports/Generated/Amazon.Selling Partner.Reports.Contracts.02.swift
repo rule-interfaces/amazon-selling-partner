@@ -134,7 +134,10 @@ extension AmazonSellingPartnerReportsContracts.API.Schedules.Cancel: HTTP.Operat
             Amazon.`Selling Partner`.Reports.Failure.Refusal
         >
     {
-        .init(HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerReportsContracts.API.Schedules.Reply.CancelHeaders.self), HTTP.Reply.Nothing()), or: Amazon.`Selling Partner`.Reports.Failure.refusal)
+        .init(
+            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerReportsContracts.API.Schedules.Reply.CancelHeaders.self), HTTP.Reply.Nothing()),
+            or: Amazon.`Selling Partner`.Reports.Failure.refusal
+        )
     }
 }
 

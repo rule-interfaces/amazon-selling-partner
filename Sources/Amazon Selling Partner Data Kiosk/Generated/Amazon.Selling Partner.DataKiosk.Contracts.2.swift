@@ -48,7 +48,10 @@ extension AmazonSellingPartnerDataKioskContracts.API.Documents.Get: HTTP.Operati
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerDataKioskContracts.API.Documents.Reply.GetHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.DataKiosk.GetDocumentResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerDataKioskContracts.API.Documents.Reply.GetHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.DataKiosk.GetDocumentResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.DataKiosk.Failure.refusal
         )
     }

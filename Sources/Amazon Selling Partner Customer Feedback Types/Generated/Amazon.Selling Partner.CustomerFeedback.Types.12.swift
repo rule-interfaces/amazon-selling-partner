@@ -10,7 +10,10 @@ extension Amazon.`Selling Partner`.CustomerFeedback {
         @Named("negativeTopics")
         public var negativeTopics: [Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTrend]?
 
-        public init(positiveTopics: [Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTrend]? = nil, negativeTopics: [Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTrend]? = nil) {
+        public init(
+            positiveTopics: [Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTrend]? = nil,
+            negativeTopics: [Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTrend]? = nil
+        ) {
             self.positiveTopics = positiveTopics
             self.negativeTopics = negativeTopics
         }

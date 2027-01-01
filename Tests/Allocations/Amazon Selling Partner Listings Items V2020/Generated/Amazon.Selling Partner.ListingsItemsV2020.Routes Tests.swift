@@ -16,7 +16,9 @@
             Self.record("AmazonSellingPartnerListingsItemsV2020Contracts.API.Items.Delete.route", expected: 4) {
                 Benchmark.consume(AmazonSellingPartnerListingsItemsV2020Contracts.API.Items.Delete.route)
             }
-            Self.record("Amazon.`Selling Partner`.ListingsItemsV2020.Joined.Fields.shape", expected: 2) { Benchmark.consume(Amazon.`Selling Partner`.ListingsItemsV2020.Joined<Swift.Int64>.fields.shape) }
+            Self.record("Amazon.`Selling Partner`.ListingsItemsV2020.Joined.Fields.shape", expected: 2) {
+                Benchmark.consume(Amazon.`Selling Partner`.ListingsItemsV2020.Joined<Swift.Int64>.fields.shape)
+            }
             do {
                 var trail = Form.Shape.Trail()
                 Self.record("Amazon.`Selling Partner`.ListingsItemsV2020.Joined.Fields.shape(in:)", expected: 2) {

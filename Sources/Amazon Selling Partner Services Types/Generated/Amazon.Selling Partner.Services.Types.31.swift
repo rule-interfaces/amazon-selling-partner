@@ -8,7 +8,11 @@ extension Amazon.`Selling Partner`.Services {
         public var warnings: [Amazon.`Selling Partner`.Services.Warning]?
         public var errors: [Amazon.`Selling Partner`.Services.Error]?
 
-        public init(reservation: Amazon.`Selling Partner`.Services.Reservation? = nil, warnings: [Amazon.`Selling Partner`.Services.Warning]? = nil, errors: [Amazon.`Selling Partner`.Services.Error]? = nil) {
+        public init(
+            reservation: Amazon.`Selling Partner`.Services.Reservation? = nil,
+            warnings: [Amazon.`Selling Partner`.Services.Warning]? = nil,
+            errors: [Amazon.`Selling Partner`.Services.Error]? = nil
+        ) {
             self.reservation = reservation
             self.warnings = warnings
             self.errors = errors

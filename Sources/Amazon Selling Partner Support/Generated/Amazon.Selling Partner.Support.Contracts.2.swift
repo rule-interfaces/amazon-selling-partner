@@ -69,7 +69,10 @@ extension AmazonSellingPartnerSupportContracts.API.CasesValue.Get: HTTP.Operatio
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerSupportContracts.API.CasesValue.Reply.GetHeaders>, HTTP.Reply.JSON<Amazon.`Selling Partner`.Support.Case.Codec>>,
+            HTTP.Reply.Parts<
+                HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerSupportContracts.API.CasesValue.Reply.GetHeaders>,
+                HTTP.Reply.JSON<Amazon.`Selling Partner`.Support.Case.Codec>
+            >,
             Amazon.`Selling Partner`.Support.Failure.Refusal
         >
     {

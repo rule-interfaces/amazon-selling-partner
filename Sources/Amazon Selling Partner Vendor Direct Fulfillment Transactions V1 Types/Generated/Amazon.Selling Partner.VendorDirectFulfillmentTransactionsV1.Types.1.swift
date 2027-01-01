@@ -7,7 +7,10 @@ extension Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1 {
         public var payload: Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.TransactionStatus?
         public var errors: [Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.Error]?
 
-        public init(payload: Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.TransactionStatus? = nil, errors: [Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.Error]? = nil) {
+        public init(
+            payload: Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.TransactionStatus? = nil,
+            errors: [Amazon.`Selling Partner`.VendorDirectFulfillmentTransactionsV1.Error]? = nil
+        ) {
             self.payload = payload
             self.errors = errors
         }

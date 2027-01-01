@@ -33,7 +33,10 @@ extension AmazonSellingPartnerVendorDirectFulfillmentShippingContracts.API {
             func get(
                 purchaseOrderNumber: String
             ) async throws(Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerVendorDirectFulfillmentShippingContracts.API.PackingSlips.Reply.GetHeaders, Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.PackingSlip>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerVendorDirectFulfillmentShippingContracts.API.PackingSlips.Reply.GetHeaders,
+                    Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.PackingSlip
+                >
         }
     }
 }

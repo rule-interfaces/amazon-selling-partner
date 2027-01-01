@@ -211,7 +211,11 @@ extension AmazonSellingPartnerActionPlansContracts.API.Plans.Request {
         public var actionItem: Amazon.`Selling Partner`.ActionPlans.ActionItemResolutionReference?
         public var inputs: [String: Amazon.`Selling Partner`.ActionPlans.InputValue]?
 
-        public init(planTemplateId: String, actionItem: Amazon.`Selling Partner`.ActionPlans.ActionItemResolutionReference? = nil, inputs: [String: Amazon.`Selling Partner`.ActionPlans.InputValue]? = nil) {
+        public init(
+            planTemplateId: String,
+            actionItem: Amazon.`Selling Partner`.ActionPlans.ActionItemResolutionReference? = nil,
+            inputs: [String: Amazon.`Selling Partner`.ActionPlans.InputValue]? = nil
+        ) {
             self.planTemplateId = planTemplateId
             self.actionItem = actionItem
             self.inputs = inputs

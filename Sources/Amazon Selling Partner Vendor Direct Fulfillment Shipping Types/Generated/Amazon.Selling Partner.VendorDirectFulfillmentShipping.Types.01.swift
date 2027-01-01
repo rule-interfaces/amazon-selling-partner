@@ -9,7 +9,10 @@ extension Amazon.`Selling Partner`.VendorDirectFulfillmentShipping {
         @Named("shippingLabels")
         public var shippingLabels: [Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.ShippingLabel]?
 
-        public init(pagination: Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.Pagination? = nil, shippingLabels: [Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.ShippingLabel]? = nil) {
+        public init(
+            pagination: Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.Pagination? = nil,
+            shippingLabels: [Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.ShippingLabel]? = nil
+        ) {
             self.pagination = pagination
             self.shippingLabels = shippingLabels
         }

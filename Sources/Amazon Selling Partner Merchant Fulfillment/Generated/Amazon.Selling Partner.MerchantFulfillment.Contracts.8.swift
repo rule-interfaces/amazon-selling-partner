@@ -28,7 +28,10 @@ extension Amazon.`Selling Partner`.MerchantFulfillment.Path.AdditionalSellerInpu
         shipFromAddress: Amazon.`Selling Partner`.MerchantFulfillment.Address,
         orderId: String
     ) async throws(Amazon.`Selling Partner`.MerchantFulfillment.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerMerchantFulfillmentContracts.API.AdditionalSellerInputs.Reply.GetHeaders, Amazon.`Selling Partner`.MerchantFulfillment.GetAdditionalSellerInputsResponse>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerMerchantFulfillmentContracts.API.AdditionalSellerInputs.Reply.GetHeaders,
+            Amazon.`Selling Partner`.MerchantFulfillment.GetAdditionalSellerInputsResponse
+        >
     {
         try await self.contract.additionalSellerInputs.get(
             AmazonSellingPartnerMerchantFulfillmentContracts.API.AdditionalSellerInputs.Request.Get(shippingServiceId: shippingServiceId, shipFromAddress: shipFromAddress, orderId: orderId)

@@ -23,13 +23,16 @@ extension AmazonSellingPartnerEasyShipContracts.API {
         public protocol Interface {
             func get(
                 _ query: AmazonSellingPartnerEasyShipContracts.API.Package.Request.GetQuery
-            ) async throws(Amazon.`Selling Partner`.EasyShip.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerEasyShipContracts.API.Package.Reply.GetHeaders, Amazon.`Selling Partner`.EasyShip.Package>
+            ) async throws(Amazon.`Selling Partner`.EasyShip.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerEasyShipContracts.API.Package.Reply.GetHeaders, Amazon.`Selling Partner`.EasyShip.Package>
             func create(
                 _ request: AmazonSellingPartnerEasyShipContracts.API.Package.Request.Create
-            ) async throws(Amazon.`Selling Partner`.EasyShip.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerEasyShipContracts.API.Package.Reply.CreateHeaders, Amazon.`Selling Partner`.EasyShip.Package>
+            ) async throws(Amazon.`Selling Partner`.EasyShip.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerEasyShipContracts.API.Package.Reply.CreateHeaders, Amazon.`Selling Partner`.EasyShip.Package>
             func update(
                 _ request: AmazonSellingPartnerEasyShipContracts.API.Package.Request.Update
-            ) async throws(Amazon.`Selling Partner`.EasyShip.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerEasyShipContracts.API.Package.Reply.UpdateHeaders, Amazon.`Selling Partner`.EasyShip.Packages>
+            ) async throws(Amazon.`Selling Partner`.EasyShip.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerEasyShipContracts.API.Package.Reply.UpdateHeaders, Amazon.`Selling Partner`.EasyShip.Packages>
         }
     }
 }
@@ -46,7 +49,10 @@ extension AmazonSellingPartnerEasyShipContracts.API.Package.Get: HTTP.Operation 
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerEasyShipContracts.API.Package.Reply.GetHeaders>, HTTP.Reply.JSON<Amazon.`Selling Partner`.EasyShip.Package.Codec>>,
+            HTTP.Reply.Parts<
+                HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerEasyShipContracts.API.Package.Reply.GetHeaders>,
+                HTTP.Reply.JSON<Amazon.`Selling Partner`.EasyShip.Package.Codec>
+            >,
             Amazon.`Selling Partner`.EasyShip.Failure.Refusal
         >
     {

@@ -24,7 +24,10 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans {
                 inboundPlanId: String,
                 _ query: AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Boxes.Request.ListQuery
             ) async throws(Amazon.`Selling Partner`.FulfillmentInbound.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Boxes.Reply.ListHeaders, Amazon.`Selling Partner`.FulfillmentInbound.ListInboundPlanBoxesResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Boxes.Reply.ListHeaders,
+                    Amazon.`Selling Partner`.FulfillmentInbound.ListInboundPlanBoxesResponse
+                >
         }
     }
 }

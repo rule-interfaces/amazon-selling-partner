@@ -51,7 +51,10 @@ extension AmazonSellingPartnerFinancesContracts.API.Balances.List: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerFinancesContracts.API.Balances.Reply.ListHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.Finances.ListBalancesResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerFinancesContracts.API.Balances.Reply.ListHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.Finances.ListBalancesResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.Finances.Failure.refusal
         )
     }

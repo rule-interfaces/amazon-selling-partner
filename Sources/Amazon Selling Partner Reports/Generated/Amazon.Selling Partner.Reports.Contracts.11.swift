@@ -23,7 +23,9 @@ extension Amazon.`Selling Partner`.Reports.Path.Document {
 
     public func getReply(
         enableContentEncodingUrlHeader: Bool? = nil
-    ) async throws(Amazon.`Selling Partner`.Reports.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerReportsContracts.API.Documents.Reply.GetHeaders, Amazon.`Selling Partner`.Reports.ReportDocument> {
+    ) async throws(Amazon.`Selling Partner`.Reports.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerReportsContracts.API.Documents.Reply.GetHeaders, Amazon.`Selling Partner`.Reports.ReportDocument>
+    {
         try await self.contract.documents.get(
             reportDocumentId: self.reportDocumentId,
             AmazonSellingPartnerReportsContracts.API.Documents.Request.GetQuery(enableContentEncodingUrlHeader: enableContentEncodingUrlHeader)

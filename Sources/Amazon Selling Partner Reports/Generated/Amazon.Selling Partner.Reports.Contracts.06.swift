@@ -65,7 +65,9 @@ extension Amazon.`Selling Partner`.Reports.Path.Reports {
         createdSince: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
         createdUntil: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
         nextToken: String? = nil
-    ) async throws(Amazon.`Selling Partner`.Reports.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerReportsContracts.API.Reports.Reply.ListHeaders, Amazon.`Selling Partner`.Reports.GetReportsResponse> {
+    ) async throws(Amazon.`Selling Partner`.Reports.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerReportsContracts.API.Reports.Reply.ListHeaders, Amazon.`Selling Partner`.Reports.GetReportsResponse>
+    {
         try await self.contract.reports.list(
             AmazonSellingPartnerReportsContracts.API.Reports.Request.ListQuery(
                 reportTypes: reportTypes,

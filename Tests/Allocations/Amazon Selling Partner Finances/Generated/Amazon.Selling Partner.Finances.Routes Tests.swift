@@ -13,7 +13,9 @@
             Self.record("Amazon.`Selling Partner`.Finances.Joined.Fields.shape", expected: 2) { Benchmark.consume(Amazon.`Selling Partner`.Finances.Joined<Swift.Int64>.fields.shape) }
             do {
                 var trail = Form.Shape.Trail()
-                Self.record("Amazon.`Selling Partner`.Finances.Joined.Fields.shape(in:)", expected: 2) { Benchmark.consume(Amazon.`Selling Partner`.Finances.Joined<Swift.Int64>.fields.shape(in: &trail)) }
+                Self.record("Amazon.`Selling Partner`.Finances.Joined.Fields.shape(in:)", expected: 2) {
+                    Benchmark.consume(Amazon.`Selling Partner`.Finances.Joined<Swift.Int64>.fields.shape(in: &trail))
+                }
             }
             do {
                 var node = Form.Node.value("1,2")

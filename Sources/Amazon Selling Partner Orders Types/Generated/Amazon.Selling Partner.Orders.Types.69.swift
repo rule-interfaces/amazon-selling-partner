@@ -10,7 +10,10 @@ extension Amazon.`Selling Partner`.Orders {
         @Named("substitutionOptions")
         public var substitutionOptions: [Amazon.`Selling Partner`.Orders.ItemSubstitutionOption]?
 
-        public init(substitutionType: Amazon.`Selling Partner`.Orders.ItemSubstitutionPreference.SubstitutionType, substitutionOptions: [Amazon.`Selling Partner`.Orders.ItemSubstitutionOption]? = nil) {
+        public init(
+            substitutionType: Amazon.`Selling Partner`.Orders.ItemSubstitutionPreference.SubstitutionType,
+            substitutionOptions: [Amazon.`Selling Partner`.Orders.ItemSubstitutionOption]? = nil
+        ) {
             self.substitutionType = substitutionType
             self.substitutionOptions = substitutionOptions
         }

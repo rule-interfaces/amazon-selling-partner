@@ -11,7 +11,11 @@ extension Amazon.`Selling Partner`.VendorShipments {
         @Named("taxRegistrationDetails")
         public var taxRegistrationDetails: [Amazon.`Selling Partner`.VendorShipments.TaxRegistrationDetails]?
 
-        public init(partyId: String, address: Amazon.`Selling Partner`.VendorShipments.Address? = nil, taxRegistrationDetails: [Amazon.`Selling Partner`.VendorShipments.TaxRegistrationDetails]? = nil) {
+        public init(
+            partyId: String,
+            address: Amazon.`Selling Partner`.VendorShipments.Address? = nil,
+            taxRegistrationDetails: [Amazon.`Selling Partner`.VendorShipments.TaxRegistrationDetails]? = nil
+        ) {
             self.partyId = partyId
             self.address = address
             self.taxRegistrationDetails = taxRegistrationDetails

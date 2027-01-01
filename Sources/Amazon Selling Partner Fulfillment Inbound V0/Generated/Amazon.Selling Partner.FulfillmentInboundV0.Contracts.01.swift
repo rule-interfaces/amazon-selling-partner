@@ -23,7 +23,10 @@ extension AmazonSellingPartnerFulfillmentInboundV0Contracts.API {
             func get(
                 _ query: AmazonSellingPartnerFulfillmentInboundV0Contracts.API.PrepInstructions.Request.GetQuery
             ) async throws(Amazon.`Selling Partner`.FulfillmentInboundV0.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentInboundV0Contracts.API.PrepInstructions.Reply.GetHeaders, Amazon.`Selling Partner`.FulfillmentInboundV0.GetPrepInstructionsResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerFulfillmentInboundV0Contracts.API.PrepInstructions.Reply.GetHeaders,
+                    Amazon.`Selling Partner`.FulfillmentInboundV0.GetPrepInstructionsResponse
+                >
         }
     }
 }

@@ -29,7 +29,10 @@ extension AmazonSellingPartnerNotificationsContracts.API {
                 notificationType: String,
                 _ query: AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Request.GetNotificationTypeQuery
             ) async throws(Amazon.`Selling Partner`.Notifications.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders, Amazon.`Selling Partner`.Notifications.GetSubscriptionResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Reply.GetNotificationTypeQueryHeaders,
+                    Amazon.`Selling Partner`.Notifications.GetSubscriptionResponse
+                >
             func create(
                 notificationType: String,
                 _ request: AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Request.Create
@@ -52,7 +55,10 @@ extension AmazonSellingPartnerNotificationsContracts.API {
                 notificationType: String,
                 _ request: AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Request.SendTestNotification
             ) async throws(Amazon.`Selling Partner`.Notifications.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Reply.SendTestNotificationHeaders, Amazon.`Selling Partner`.Notifications.SendTestNotificationResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerNotificationsContracts.API.Subscriptions.Reply.SendTestNotificationHeaders,
+                    Amazon.`Selling Partner`.Notifications.SendTestNotificationResponse
+                >
         }
     }
 }

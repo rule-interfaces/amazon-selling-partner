@@ -12,7 +12,11 @@ extension Amazon.`Selling Partner`.Promotions {
         @Named("segmentDetails")
         public var segmentDetails: Amazon.`Selling Partner`.Promotions.CustomerSegmentDetails?
 
-        public init(segmentType: Amazon.`Selling Partner`.Promotions.CustomerSegment.SegmentType, segmentId: String, segmentDetails: Amazon.`Selling Partner`.Promotions.CustomerSegmentDetails? = nil) {
+        public init(
+            segmentType: Amazon.`Selling Partner`.Promotions.CustomerSegment.SegmentType,
+            segmentId: String,
+            segmentDetails: Amazon.`Selling Partner`.Promotions.CustomerSegmentDetails? = nil
+        ) {
             self.segmentType = segmentType
             self.segmentId = segmentId
             self.segmentDetails = segmentDetails

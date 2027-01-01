@@ -24,7 +24,9 @@ extension Amazon.`Selling Partner`.DataKiosk.Path.Query {
         try await self.contract.queries.get(queryId: self.queryId)
     }
 
-    public func cancelReply() async throws(Amazon.`Selling Partner`.DataKiosk.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.CancelHeaders, HTTP.Reply.Nothing> {
+    public func cancelReply() async throws(Amazon.`Selling Partner`.DataKiosk.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.CancelHeaders, HTTP.Reply.Nothing>
+    {
         try await self.contract.queries.cancel(queryId: self.queryId)
     }
 }

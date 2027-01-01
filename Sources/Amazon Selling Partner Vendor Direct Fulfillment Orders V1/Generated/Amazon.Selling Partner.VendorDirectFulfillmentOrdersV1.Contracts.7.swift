@@ -21,7 +21,10 @@ extension Amazon.`Selling Partner`.VendorDirectFulfillmentOrdersV1.Path.Purchase
     }
 
     public func getReply() async throws(Amazon.`Selling Partner`.VendorDirectFulfillmentOrdersV1.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerVendorDirectFulfillmentOrdersV1Contracts.API.PurchaseOrders.Reply.GetHeaders, Amazon.`Selling Partner`.VendorDirectFulfillmentOrdersV1.GetOrderResponse>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerVendorDirectFulfillmentOrdersV1Contracts.API.PurchaseOrders.Reply.GetHeaders,
+            Amazon.`Selling Partner`.VendorDirectFulfillmentOrdersV1.GetOrderResponse
+        >
     {
         try await self.contract.purchaseOrders.get(purchaseOrderNumber: self.purchaseOrderNumber)
     }

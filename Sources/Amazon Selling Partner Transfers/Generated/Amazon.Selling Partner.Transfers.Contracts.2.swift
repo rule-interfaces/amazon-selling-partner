@@ -57,7 +57,10 @@ extension AmazonSellingPartnerTransfersContracts.API.Payouts.List: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerTransfersContracts.API.Payouts.Reply.ListHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.Transfers.ListPayoutsResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerTransfersContracts.API.Payouts.Reply.ListHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.Transfers.ListPayoutsResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.Transfers.Failure.refusal
         )
     }

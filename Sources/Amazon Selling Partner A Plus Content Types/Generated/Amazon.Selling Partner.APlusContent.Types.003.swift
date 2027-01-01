@@ -11,7 +11,11 @@ extension Amazon.`Selling Partner`.APlusContent {
         @Named("nextPageToken")
         public var nextPageToken: String?
 
-        public init(contentMetadataRecords: [Amazon.`Selling Partner`.APlusContent.ContentMetadataRecord], warnings: [Amazon.`Selling Partner`.APlusContent.Error]? = nil, nextPageToken: String? = nil) {
+        public init(
+            contentMetadataRecords: [Amazon.`Selling Partner`.APlusContent.ContentMetadataRecord],
+            warnings: [Amazon.`Selling Partner`.APlusContent.Error]? = nil,
+            nextPageToken: String? = nil
+        ) {
             self.contentMetadataRecords = contentMetadataRecords
             self.warnings = warnings
             self.nextPageToken = nextPageToken

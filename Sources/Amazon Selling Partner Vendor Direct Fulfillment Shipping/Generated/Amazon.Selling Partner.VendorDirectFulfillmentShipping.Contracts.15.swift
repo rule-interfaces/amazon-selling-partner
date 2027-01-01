@@ -42,7 +42,10 @@ extension Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.Path.Shipping
         shipFromParty: Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.PartyIdentification,
         containers: [Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.Container]? = nil
     ) async throws(Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerVendorDirectFulfillmentShippingContracts.API.ShippingLabels.Reply.CreateHeaders, Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.ShippingLabel>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerVendorDirectFulfillmentShippingContracts.API.ShippingLabels.Reply.CreateHeaders,
+            Amazon.`Selling Partner`.VendorDirectFulfillmentShipping.ShippingLabel
+        >
     {
         try await self.contract.shippingLabels.create(
             purchaseOrderNumber: self.purchaseOrderNumber,

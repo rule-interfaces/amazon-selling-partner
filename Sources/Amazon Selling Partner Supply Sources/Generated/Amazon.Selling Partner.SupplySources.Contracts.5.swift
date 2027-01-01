@@ -13,7 +13,10 @@ extension Amazon.`Selling Partner`.SupplySources.Path {
 }
 
 extension Amazon.`Selling Partner`.SupplySources.Path.SupplySources {
-    public func list(nextPageToken: String? = nil, pageSize: Int64? = nil) async throws(Amazon.`Selling Partner`.SupplySources.Failure) -> Amazon.`Selling Partner`.SupplySources.GetSupplySourcesResponse {
+    public func list(
+        nextPageToken: String? = nil,
+        pageSize: Int64? = nil
+    ) async throws(Amazon.`Selling Partner`.SupplySources.Failure) -> Amazon.`Selling Partner`.SupplySources.GetSupplySourcesResponse {
         try await self.contract.supplySources.list(AmazonSellingPartnerSupplySourcesContracts.API.SupplySources.Request.ListQuery(nextPageToken: nextPageToken, pageSize: pageSize)).body
     }
 

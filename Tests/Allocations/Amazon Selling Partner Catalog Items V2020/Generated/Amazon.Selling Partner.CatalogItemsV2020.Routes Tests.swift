@@ -9,7 +9,9 @@
         func `Routes 1`() {
             Self.record("AmazonSellingPartnerCatalogItemsV2020Contracts.API.Items.List.route", expected: 2) { Benchmark.consume(AmazonSellingPartnerCatalogItemsV2020Contracts.API.Items.List.route) }
             Self.record("AmazonSellingPartnerCatalogItemsV2020Contracts.API.Items.Get.route", expected: 2) { Benchmark.consume(AmazonSellingPartnerCatalogItemsV2020Contracts.API.Items.Get.route) }
-            Self.record("Amazon.`Selling Partner`.CatalogItemsV2020.Joined.Fields.shape", expected: 2) { Benchmark.consume(Amazon.`Selling Partner`.CatalogItemsV2020.Joined<Swift.Int64>.fields.shape) }
+            Self.record("Amazon.`Selling Partner`.CatalogItemsV2020.Joined.Fields.shape", expected: 2) {
+                Benchmark.consume(Amazon.`Selling Partner`.CatalogItemsV2020.Joined<Swift.Int64>.fields.shape)
+            }
             do {
                 var trail = Form.Shape.Trail()
                 Self.record("Amazon.`Selling Partner`.CatalogItemsV2020.Joined.Fields.shape(in:)", expected: 2) {

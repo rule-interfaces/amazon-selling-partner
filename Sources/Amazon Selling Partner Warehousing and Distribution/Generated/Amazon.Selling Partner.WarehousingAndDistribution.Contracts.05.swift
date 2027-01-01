@@ -30,11 +30,17 @@ extension AmazonSellingPartnerWarehousingAndDistributionContracts.API {
                 shipmentId: String,
                 _ query: AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundShipments.Request.GetQuery
             ) async throws(Amazon.`Selling Partner`.WarehousingAndDistribution.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundShipments.Reply.GetHeaders, Amazon.`Selling Partner`.WarehousingAndDistribution.InboundShipment>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundShipments.Reply.GetHeaders,
+                    Amazon.`Selling Partner`.WarehousingAndDistribution.InboundShipment
+                >
             func list(
                 _ query: AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundShipments.Request.ListQuery
             ) async throws(Amazon.`Selling Partner`.WarehousingAndDistribution.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundShipments.Reply.ListHeaders, Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentListing>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundShipments.Reply.ListHeaders,
+                    Amazon.`Selling Partner`.WarehousingAndDistribution.ShipmentListing
+                >
         }
     }
 }

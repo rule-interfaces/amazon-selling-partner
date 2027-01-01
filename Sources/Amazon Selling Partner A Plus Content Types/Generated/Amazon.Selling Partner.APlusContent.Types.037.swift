@@ -9,7 +9,10 @@ extension Amazon.`Selling Partner`.APlusContent {
         public var imagePositionType: Amazon.`Selling Partner`.APlusContent.StandardSingleSideImageModule.ImagePositionType
         public var block: Amazon.`Selling Partner`.APlusContent.StandardImageTextBlock?
 
-        public init(imagePositionType: Amazon.`Selling Partner`.APlusContent.StandardSingleSideImageModule.ImagePositionType, block: Amazon.`Selling Partner`.APlusContent.StandardImageTextBlock? = nil) {
+        public init(
+            imagePositionType: Amazon.`Selling Partner`.APlusContent.StandardSingleSideImageModule.ImagePositionType,
+            block: Amazon.`Selling Partner`.APlusContent.StandardImageTextBlock? = nil
+        ) {
             self.imagePositionType = imagePositionType
             self.block = block
         }

@@ -12,7 +12,11 @@ extension Amazon.`Selling Partner`.ProductFees {
         @Named("FeesEstimateRequest")
         public var feesEstimateRequest: Amazon.`Selling Partner`.ProductFees.FeesEstimateRequest?
 
-        public init(idType: Amazon.`Selling Partner`.ProductFees.FeesEstimateByIdRequest.IdType, idValue: String, feesEstimateRequest: Amazon.`Selling Partner`.ProductFees.FeesEstimateRequest? = nil) {
+        public init(
+            idType: Amazon.`Selling Partner`.ProductFees.FeesEstimateByIdRequest.IdType,
+            idValue: String,
+            feesEstimateRequest: Amazon.`Selling Partner`.ProductFees.FeesEstimateRequest? = nil
+        ) {
             self.idType = idType
             self.idValue = idValue
             self.feesEstimateRequest = feesEstimateRequest

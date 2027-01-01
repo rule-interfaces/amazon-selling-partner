@@ -77,7 +77,9 @@ extension Amazon.`Selling Partner`.ListingsItems.Path.Item {
         marketplaceIds: Amazon.`Selling Partner`.ListingsItems.Joined<String>,
         issueLocale: String? = nil,
         includedData: Amazon.`Selling Partner`.ListingsItems.Joined<AmazonSellingPartnerListingsItemsContracts.API.Items.Request.GetQuery.IncludedData>? = nil
-    ) async throws(Amazon.`Selling Partner`.ListingsItems.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerListingsItemsContracts.API.Items.Reply.GetHeaders, Amazon.`Selling Partner`.ListingsItems.Item> {
+    ) async throws(Amazon.`Selling Partner`.ListingsItems.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerListingsItemsContracts.API.Items.Reply.GetHeaders, Amazon.`Selling Partner`.ListingsItems.Item>
+    {
         try await self.contract.items.get(
             sellerId: self.sellerId,
             sku: self.sku,

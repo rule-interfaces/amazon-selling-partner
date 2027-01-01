@@ -11,7 +11,9 @@ extension Amazon.`Selling Partner`.FulfillmentInbound.Path.InboundPlan.Shipment 
 }
 
 extension Amazon.`Selling Partner`.FulfillmentInbound.Path.InboundPlan.Shipment {
-    public var trackingDetails: Amazon.`Selling Partner`.FulfillmentInbound.Path.InboundPlan.Shipment.TrackingDetails { .init(contract: contract, inboundPlanId: inboundPlanId, shipmentId: shipmentId) }
+    public var trackingDetails: Amazon.`Selling Partner`.FulfillmentInbound.Path.InboundPlan.Shipment.TrackingDetails {
+        .init(contract: contract, inboundPlanId: inboundPlanId, shipmentId: shipmentId)
+    }
 }
 
 extension Amazon.`Selling Partner`.FulfillmentInbound.Path.InboundPlan.Shipment.TrackingDetails {

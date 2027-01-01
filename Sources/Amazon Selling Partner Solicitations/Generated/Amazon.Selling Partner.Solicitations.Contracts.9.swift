@@ -11,7 +11,9 @@ extension Amazon.`Selling Partner`.Solicitations.Path.Order.Solicitations {
 }
 
 extension Amazon.`Selling Partner`.Solicitations.Path.Order.Solicitations {
-    public var productReviewAndSellerFeedback: Amazon.`Selling Partner`.Solicitations.Path.Order.Solicitations.ProductReviewAndSellerFeedback { .init(contract: contract, amazonOrderId: amazonOrderId) }
+    public var productReviewAndSellerFeedback: Amazon.`Selling Partner`.Solicitations.Path.Order.Solicitations.ProductReviewAndSellerFeedback {
+        .init(contract: contract, amazonOrderId: amazonOrderId)
+    }
 }
 
 extension Amazon.`Selling Partner`.Solicitations.Path.Order.Solicitations.ProductReviewAndSellerFeedback {

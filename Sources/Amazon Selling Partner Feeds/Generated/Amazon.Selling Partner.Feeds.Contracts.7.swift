@@ -18,7 +18,9 @@ extension Amazon.`Selling Partner`.Feeds.Path.Feed {
 
     public func cancel() async throws(Amazon.`Selling Partner`.Feeds.Failure) { _ = try await self.contract.feeds.cancel(feedId: self.feedId) }
 
-    public func getReply() async throws(Amazon.`Selling Partner`.Feeds.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.GetHeaders, Amazon.`Selling Partner`.Feeds.Feed> {
+    public func getReply() async throws(Amazon.`Selling Partner`.Feeds.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.GetHeaders, Amazon.`Selling Partner`.Feeds.Feed>
+    {
         try await self.contract.feeds.get(feedId: self.feedId)
     }
 

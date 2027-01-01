@@ -15,7 +15,10 @@ extension Amazon.`Selling Partner`.ProductPricing {
             self.offerType = .consumer
         }
 
-        private init(itemCondition: Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.ItemCondition, offerType: Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.OfferType) {
+        private init(
+            itemCondition: Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.ItemCondition,
+            offerType: Amazon.`Selling Partner`.ProductPricing.LowestPricedOffersInput.OfferType
+        ) {
             self.itemCondition = itemCondition
             self.offerType = offerType
         }

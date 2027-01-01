@@ -13,7 +13,9 @@ extension Amazon.`Selling Partner`.FulfillmentOutboundV2020.Path {
 }
 
 extension Amazon.`Selling Partner`.FulfillmentOutboundV2020.Path.Tracking {
-    public func get(packageNumber: Int32) async throws(Amazon.`Selling Partner`.FulfillmentOutboundV2020.Failure) -> Amazon.`Selling Partner`.FulfillmentOutboundV2020.GetPackageTrackingDetailsResponse {
+    public func get(
+        packageNumber: Int32
+    ) async throws(Amazon.`Selling Partner`.FulfillmentOutboundV2020.Failure) -> Amazon.`Selling Partner`.FulfillmentOutboundV2020.GetPackageTrackingDetailsResponse {
         try await self.contract.tracking.get(AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Tracking.Request.GetQuery(packageNumber: packageNumber)).body
     }
 

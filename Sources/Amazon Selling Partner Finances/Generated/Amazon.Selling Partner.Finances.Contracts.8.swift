@@ -47,7 +47,9 @@ extension Amazon.`Selling Partner`.Finances.Path.Summary {
         periodStart: Coder::Coder.Text<IETF.RFC.`3339`.FullDate>? = nil,
         periodEnd: Coder::Coder.Text<IETF.RFC.`3339`.FullDate>? = nil,
         nextToken: String? = nil
-    ) async throws(Amazon.`Selling Partner`.Finances.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerFinancesContracts.API.Summary.Reply.GetHeaders, Amazon.`Selling Partner`.Finances.SummaryResponse> {
+    ) async throws(Amazon.`Selling Partner`.Finances.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerFinancesContracts.API.Summary.Reply.GetHeaders, Amazon.`Selling Partner`.Finances.SummaryResponse>
+    {
         try await self.contract.summary.get(
             AmazonSellingPartnerFinancesContracts.API.Summary.Request.GetQuery(
                 marketplaceIds: marketplaceIds,

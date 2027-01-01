@@ -90,7 +90,10 @@ extension AmazonSellingPartnerReportsContracts.API.Reports.Create: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerReportsContracts.API.Reports.Reply.CreateHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.Reports.CreateReportResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerReportsContracts.API.Reports.Reply.CreateHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.Reports.CreateReportResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.Reports.Failure.refusal
         )
     }
@@ -131,7 +134,10 @@ extension AmazonSellingPartnerReportsContracts.API.Reports.Cancel: HTTP.Operatio
             Amazon.`Selling Partner`.Reports.Failure.Refusal
         >
     {
-        .init(HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerReportsContracts.API.Reports.Reply.CancelHeaders.self), HTTP.Reply.Nothing()), or: Amazon.`Selling Partner`.Reports.Failure.refusal)
+        .init(
+            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerReportsContracts.API.Reports.Reply.CancelHeaders.self), HTTP.Reply.Nothing()),
+            or: Amazon.`Selling Partner`.Reports.Failure.refusal
+        )
     }
 }
 

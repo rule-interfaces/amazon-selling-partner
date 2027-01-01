@@ -31,7 +31,8 @@ extension AmazonSellingPartnerOrdersContracts.API {
             func get(
                 orderId: String,
                 _ query: AmazonSellingPartnerOrdersContracts.API.Orders.Request.GetQuery
-            ) async throws(Amazon.`Selling Partner`.Orders.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerOrdersContracts.API.Orders.Reply.GetHeaders, Amazon.`Selling Partner`.Orders.GetOrderResponse>
+            ) async throws(Amazon.`Selling Partner`.Orders.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerOrdersContracts.API.Orders.Reply.GetHeaders, Amazon.`Selling Partner`.Orders.GetOrderResponse>
         }
     }
 }

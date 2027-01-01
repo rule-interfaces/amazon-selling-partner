@@ -27,7 +27,10 @@ extension AmazonSellingPartnerFinancesV0Contracts.API.FinancialEventGroups {
                 eventGroupId: String,
                 _ query: AmazonSellingPartnerFinancesV0Contracts.API.FinancialEventGroups.FinancialEvents.Request.ListQuery
             ) async throws(Amazon.`Selling Partner`.FinancesV0.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerFinancesV0Contracts.API.FinancialEventGroups.FinancialEvents.Reply.ListHeaders, Amazon.`Selling Partner`.FinancesV0.ListFinancialEventsResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerFinancesV0Contracts.API.FinancialEventGroups.FinancialEvents.Reply.ListHeaders,
+                    Amazon.`Selling Partner`.FinancesV0.ListFinancialEventsResponse
+                >
         }
     }
 }

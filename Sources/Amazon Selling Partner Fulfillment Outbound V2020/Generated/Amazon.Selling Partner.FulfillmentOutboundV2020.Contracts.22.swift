@@ -56,7 +56,10 @@ extension Amazon.`Selling Partner`.FulfillmentOutboundV2020.Path.FulfillmentOrde
     }
 
     public func getReply() async throws(Amazon.`Selling Partner`.FulfillmentOutboundV2020.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.FulfillmentOrders.Reply.GetHeaders, Amazon.`Selling Partner`.FulfillmentOutboundV2020.GetFulfillmentOrderResponse>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.FulfillmentOrders.Reply.GetHeaders,
+            Amazon.`Selling Partner`.FulfillmentOutboundV2020.GetFulfillmentOrderResponse
+        >
     {
         try await self.contract.fulfillmentOrders.get(sellerFulfillmentOrderId: self.sellerFulfillmentOrderId)
     }

@@ -13,7 +13,9 @@ extension Amazon.`Selling Partner`.Notifications.Path {
 }
 
 extension Amazon.`Selling Partner`.Notifications.Path.Destinations {
-    public func list() async throws(Amazon.`Selling Partner`.Notifications.Failure) -> Amazon.`Selling Partner`.Notifications.GetDestinationsResponse { try await self.contract.destinations.list().body }
+    public func list() async throws(Amazon.`Selling Partner`.Notifications.Failure) -> Amazon.`Selling Partner`.Notifications.GetDestinationsResponse {
+        try await self.contract.destinations.list().body
+    }
 
     public func create(
         resourceSpecification: Amazon.`Selling Partner`.Notifications.DestinationResourceSpecification,

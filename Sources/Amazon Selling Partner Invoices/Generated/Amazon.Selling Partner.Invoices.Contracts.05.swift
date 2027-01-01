@@ -56,7 +56,10 @@ extension AmazonSellingPartnerInvoicesContracts.API.Invoices.List: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerInvoicesContracts.API.Invoices.Reply.ListHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.Invoices.GetInvoicesResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerInvoicesContracts.API.Invoices.Reply.ListHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.Invoices.GetInvoicesResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.Invoices.Failure.refusal
         )
     }

@@ -30,7 +30,10 @@ extension Amazon.`Selling Partner`.MessagingV1.Path.Order.Messages.LegalDisclosu
         marketplaceIds: Amazon.`Selling Partner`.MessagingV1.Joined<String>,
         attachments: [Amazon.`Selling Partner`.MessagingV1.Attachment]? = nil
     ) async throws(Amazon.`Selling Partner`.MessagingV1.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.LegalDisclosure.Reply.CallAsFunctionHeaders, Amazon.`Selling Partner`.MessagingV1.CreateLegalDisclosureResponse>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.LegalDisclosure.Reply.CallAsFunctionHeaders,
+            Amazon.`Selling Partner`.MessagingV1.CreateLegalDisclosureResponse
+        >
     {
         try await self.contract.orders.messages.legalDisclosure(
             amazonOrderId: self.amazonOrderId,

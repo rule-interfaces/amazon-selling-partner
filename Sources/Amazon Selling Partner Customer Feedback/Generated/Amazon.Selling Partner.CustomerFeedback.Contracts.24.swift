@@ -14,7 +14,10 @@ extension Amazon.`Selling Partner`.CustomerFeedback.Path.BrowseNode.Reviews {
 }
 
 extension Amazon.`Selling Partner`.CustomerFeedback.Path.BrowseNode.Reviews.Topics {
-    public func get(marketplaceId: String, sortBy: String) async throws(Amazon.`Selling Partner`.CustomerFeedback.Failure) -> Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTopicsResponse? {
+    public func get(
+        marketplaceId: String,
+        sortBy: String
+    ) async throws(Amazon.`Selling Partner`.CustomerFeedback.Failure) -> Amazon.`Selling Partner`.CustomerFeedback.BrowseNodeReviewTopicsResponse? {
         try await self.contract.browseNodes.reviews.topics.get(
             browseNodeId: self.browseNodeId,
             AmazonSellingPartnerCustomerFeedbackContracts.API.BrowseNodes.Reviews.Topics.Request.GetQuery(marketplaceId: marketplaceId, sortBy: sortBy)

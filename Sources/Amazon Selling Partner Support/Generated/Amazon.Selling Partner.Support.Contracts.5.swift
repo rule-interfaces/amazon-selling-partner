@@ -25,7 +25,9 @@ extension Amazon.`Selling Partner`.Support.Path.Cases {
         sortOrder: AmazonSellingPartnerSupportContracts.API.CasesValue.Request.List.SortOrder? = nil,
         maxResults: Int32? = nil,
         nextToken: String? = nil
-    ) async throws(Amazon.`Selling Partner`.Support.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerSupportContracts.API.CasesValue.Reply.ListHeaders, Amazon.`Selling Partner`.Support.ListCasesResult> {
+    ) async throws(Amazon.`Selling Partner`.Support.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerSupportContracts.API.CasesValue.Reply.ListHeaders, Amazon.`Selling Partner`.Support.ListCasesResult>
+    {
         try await self.contract.casesValue.list(AmazonSellingPartnerSupportContracts.API.CasesValue.Request.List(sortOrder: sortOrder, maxResults: maxResults, nextToken: nextToken))
     }
 }

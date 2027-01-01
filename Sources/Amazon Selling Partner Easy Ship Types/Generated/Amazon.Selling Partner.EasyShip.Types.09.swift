@@ -12,7 +12,11 @@ extension Amazon.`Selling Partner`.EasyShip {
         @Named("printableDocumentsUrl")
         public var printableDocumentsUrl: String?
 
-        public init(scheduledPackages: [Amazon.`Selling Partner`.EasyShip.Package]? = nil, rejectedOrders: [Amazon.`Selling Partner`.EasyShip.RejectedOrder]? = nil, printableDocumentsUrl: String? = nil) {
+        public init(
+            scheduledPackages: [Amazon.`Selling Partner`.EasyShip.Package]? = nil,
+            rejectedOrders: [Amazon.`Selling Partner`.EasyShip.RejectedOrder]? = nil,
+            printableDocumentsUrl: String? = nil
+        ) {
             self.scheduledPackages = scheduledPackages
             self.rejectedOrders = rejectedOrders
             self.printableDocumentsUrl = printableDocumentsUrl

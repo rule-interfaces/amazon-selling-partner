@@ -39,7 +39,9 @@ extension Amazon.`Selling Partner`.Shipping.Path.Rates {
         serviceTypes: [AmazonSellingPartnerShippingContracts.API.Rates.Request.Get.ServiceTypes],
         containerSpecifications: [Amazon.`Selling Partner`.Shipping.ContainerSpecification],
         shipDate: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil
-    ) async throws(Amazon.`Selling Partner`.Shipping.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerShippingContracts.API.Rates.Reply.GetHeaders, Amazon.`Selling Partner`.Shipping.GetRatesResponse> {
+    ) async throws(Amazon.`Selling Partner`.Shipping.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerShippingContracts.API.Rates.Reply.GetHeaders, Amazon.`Selling Partner`.Shipping.GetRatesResponse>
+    {
         try await self.contract.rates.get(
             AmazonSellingPartnerShippingContracts.API.Rates.Request.Get(
                 shipTo: shipTo,

@@ -91,7 +91,9 @@ extension Amazon.`Selling Partner`.OrdersV0.Path.Orders {
         earliestDeliveryDateAfter: String? = nil,
         latestDeliveryDateBefore: String? = nil,
         latestDeliveryDateAfter: String? = nil
-    ) async throws(Amazon.`Selling Partner`.OrdersV0.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerOrdersV0Contracts.API.Orders.Reply.ListHeaders, Amazon.`Selling Partner`.OrdersV0.GetOrdersResponse> {
+    ) async throws(Amazon.`Selling Partner`.OrdersV0.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerOrdersV0Contracts.API.Orders.Reply.ListHeaders, Amazon.`Selling Partner`.OrdersV0.GetOrdersResponse>
+    {
         try await self.contract.orders.list(
             AmazonSellingPartnerOrdersV0Contracts.API.Orders.Request.ListQuery(
                 marketplaceIds: marketplaceIds,

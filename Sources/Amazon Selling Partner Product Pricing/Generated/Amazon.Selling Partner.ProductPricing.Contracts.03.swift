@@ -24,7 +24,10 @@ extension AmazonSellingPartnerProductPricingContracts.API.Items {
             func get(
                 _ request: AmazonSellingPartnerProductPricingContracts.API.Items.CompetitiveSummary.Request.Get
             ) async throws(Amazon.`Selling Partner`.ProductPricing.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerProductPricingContracts.API.Items.CompetitiveSummary.Reply.GetHeaders, Amazon.`Selling Partner`.ProductPricing.CompetitiveSummaryBatchResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerProductPricingContracts.API.Items.CompetitiveSummary.Reply.GetHeaders,
+                    Amazon.`Selling Partner`.ProductPricing.CompetitiveSummaryBatchResponse
+                >
         }
     }
 }

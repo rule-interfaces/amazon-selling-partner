@@ -23,7 +23,10 @@ extension AmazonSellingPartnerFulfillmentInboundV0Contracts.API.Shipments {
             func get(
                 shipmentId: String
             ) async throws(Amazon.`Selling Partner`.FulfillmentInboundV0.Failure)
-                -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentInboundV0Contracts.API.Shipments.BillOfLading.Reply.GetHeaders, Amazon.`Selling Partner`.FulfillmentInboundV0.GetBillOfLadingResponse>
+                -> HTTP.Reply.Message<
+                    AmazonSellingPartnerFulfillmentInboundV0Contracts.API.Shipments.BillOfLading.Reply.GetHeaders,
+                    Amazon.`Selling Partner`.FulfillmentInboundV0.GetBillOfLadingResponse
+                >
         }
     }
 }

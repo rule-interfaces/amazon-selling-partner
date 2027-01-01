@@ -81,7 +81,10 @@ extension Amazon.`Selling Partner`.WarehousingAndDistribution.Path.OutboundOrder
         shippedOutboundProducts: [Amazon.`Selling Partner`.WarehousingAndDistribution.ProductQuantity]? = nil,
         updatedAt: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil
     ) async throws(Amazon.`Selling Partner`.WarehousingAndDistribution.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.UpdateHeaders, Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundOrderReference>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.UpdateHeaders,
+            Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundOrderReference
+        >
     {
         try await self.contract.outboundOrders.update(
             orderId: self.orderId,

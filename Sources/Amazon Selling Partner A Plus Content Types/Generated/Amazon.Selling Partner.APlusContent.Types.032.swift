@@ -9,7 +9,10 @@ extension Amazon.`Selling Partner`.APlusContent {
         public var overlayColorType: Amazon.`Selling Partner`.APlusContent.StandardImageTextOverlayModule.OverlayColorType
         public var block: Amazon.`Selling Partner`.APlusContent.StandardImageTextBlock?
 
-        public init(overlayColorType: Amazon.`Selling Partner`.APlusContent.StandardImageTextOverlayModule.OverlayColorType, block: Amazon.`Selling Partner`.APlusContent.StandardImageTextBlock? = nil) {
+        public init(
+            overlayColorType: Amazon.`Selling Partner`.APlusContent.StandardImageTextOverlayModule.OverlayColorType,
+            block: Amazon.`Selling Partner`.APlusContent.StandardImageTextBlock? = nil
+        ) {
             self.overlayColorType = overlayColorType
             self.block = block
         }

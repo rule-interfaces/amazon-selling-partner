@@ -14,7 +14,12 @@ extension Amazon.`Selling Partner`.Orders {
         @Named("deliveryCapabilities")
         public var deliveryCapabilities: [String]?
 
-        public init(dropOffLocation: String? = nil, addressInstruction: String? = nil, deliveryTime: Amazon.`Selling Partner`.Orders.PreferredDeliveryTime? = nil, deliveryCapabilities: [String]? = nil) {
+        public init(
+            dropOffLocation: String? = nil,
+            addressInstruction: String? = nil,
+            deliveryTime: Amazon.`Selling Partner`.Orders.PreferredDeliveryTime? = nil,
+            deliveryCapabilities: [String]? = nil
+        ) {
             self.dropOffLocation = dropOffLocation
             self.addressInstruction = addressInstruction
             self.deliveryTime = deliveryTime

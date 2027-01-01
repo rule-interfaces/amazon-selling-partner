@@ -26,10 +26,12 @@ extension AmazonSellingPartnerFeedsContracts.API {
         public protocol Interface {
             func list(
                 _ query: AmazonSellingPartnerFeedsContracts.API.Feeds.Request.ListQuery
-            ) async throws(Amazon.`Selling Partner`.Feeds.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.ListHeaders, Amazon.`Selling Partner`.Feeds.GetFeedsResponse>
+            ) async throws(Amazon.`Selling Partner`.Feeds.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.ListHeaders, Amazon.`Selling Partner`.Feeds.GetFeedsResponse>
             func create(
                 _ request: AmazonSellingPartnerFeedsContracts.API.Feeds.Request.Create
-            ) async throws(Amazon.`Selling Partner`.Feeds.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.CreateHeaders, Amazon.`Selling Partner`.Feeds.CreateFeedResponse>
+            ) async throws(Amazon.`Selling Partner`.Feeds.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.CreateHeaders, Amazon.`Selling Partner`.Feeds.CreateFeedResponse>
             func get(
                 feedId: String
             ) async throws(Amazon.`Selling Partner`.Feeds.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerFeedsContracts.API.Feeds.Reply.GetHeaders, Amazon.`Selling Partner`.Feeds.Feed>

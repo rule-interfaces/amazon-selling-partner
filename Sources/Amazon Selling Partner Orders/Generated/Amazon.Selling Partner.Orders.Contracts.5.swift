@@ -56,7 +56,9 @@ extension Amazon.`Selling Partner`.Orders.Path.Orders {
         maxResultsPerPage: Int64? = nil,
         paginationToken: String? = nil,
         includedData: Amazon.`Selling Partner`.Orders.Joined<AmazonSellingPartnerOrdersContracts.API.Orders.Request.ListQuery.IncludedData>? = nil
-    ) async throws(Amazon.`Selling Partner`.Orders.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerOrdersContracts.API.Orders.Reply.ListHeaders, Amazon.`Selling Partner`.Orders.SearchOrdersResponse> {
+    ) async throws(Amazon.`Selling Partner`.Orders.Failure)
+        -> HTTP.Reply.Message<AmazonSellingPartnerOrdersContracts.API.Orders.Reply.ListHeaders, Amazon.`Selling Partner`.Orders.SearchOrdersResponse>
+    {
         try await self.contract.orders.list(
             AmazonSellingPartnerOrdersContracts.API.Orders.Request.ListQuery(
                 createdAfter: createdAfter,

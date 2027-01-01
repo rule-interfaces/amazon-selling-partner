@@ -10,7 +10,10 @@ extension Amazon.`Selling Partner`.FulfillmentInboundV0 {
         @Named("FeePerUnit")
         public var feePerUnit: Amazon.`Selling Partner`.FulfillmentInboundV0.Amount?
 
-        public init(prepInstruction: Amazon.`Selling Partner`.FulfillmentInboundV0.AmazonPrepFeesDetails.PrepInstruction? = nil, feePerUnit: Amazon.`Selling Partner`.FulfillmentInboundV0.Amount? = nil) {
+        public init(
+            prepInstruction: Amazon.`Selling Partner`.FulfillmentInboundV0.AmazonPrepFeesDetails.PrepInstruction? = nil,
+            feePerUnit: Amazon.`Selling Partner`.FulfillmentInboundV0.Amount? = nil
+        ) {
             self.prepInstruction = prepInstruction
             self.feePerUnit = feePerUnit
         }

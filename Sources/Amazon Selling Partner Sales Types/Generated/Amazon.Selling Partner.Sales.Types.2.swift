@@ -17,7 +17,14 @@ extension Amazon.`Selling Partner`.Sales {
         @Named("totalSales")
         public var totalSales: Amazon.`Selling Partner`.Sales.Money
 
-        public init(interval: String, unitCount: Int64, orderItemCount: Int64, orderCount: Int64, averageUnitPrice: Amazon.`Selling Partner`.Sales.Money, totalSales: Amazon.`Selling Partner`.Sales.Money) {
+        public init(
+            interval: String,
+            unitCount: Int64,
+            orderItemCount: Int64,
+            orderCount: Int64,
+            averageUnitPrice: Amazon.`Selling Partner`.Sales.Money,
+            totalSales: Amazon.`Selling Partner`.Sales.Money
+        ) {
             self.interval = interval
             self.unitCount = unitCount
             self.orderItemCount = orderItemCount

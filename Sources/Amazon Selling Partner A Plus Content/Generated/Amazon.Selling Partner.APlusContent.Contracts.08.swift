@@ -13,7 +13,10 @@ extension Amazon.`Selling Partner`.APlusContent.Path {
 }
 
 extension Amazon.`Selling Partner`.APlusContent.Path.ContentDocuments {
-    public func list(marketplaceId: String, pageToken: String? = nil) async throws(Amazon.`Selling Partner`.APlusContent.Failure) -> Amazon.`Selling Partner`.APlusContent.SearchContentDocumentsResponse {
+    public func list(
+        marketplaceId: String,
+        pageToken: String? = nil
+    ) async throws(Amazon.`Selling Partner`.APlusContent.Failure) -> Amazon.`Selling Partner`.APlusContent.SearchContentDocumentsResponse {
         try await self.contract.contentDocuments.list(AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.ListQuery(marketplaceId: marketplaceId, pageToken: pageToken)).body
     }
 

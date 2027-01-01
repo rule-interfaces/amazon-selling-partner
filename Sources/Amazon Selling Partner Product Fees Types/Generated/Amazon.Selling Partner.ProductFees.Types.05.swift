@@ -12,7 +12,11 @@ extension Amazon.`Selling Partner`.ProductFees {
         @Named("Points")
         public var points: Amazon.`Selling Partner`.ProductFees.Points?
 
-        public init(listingPrice: Amazon.`Selling Partner`.ProductFees.MoneyType, shipping: Amazon.`Selling Partner`.ProductFees.MoneyType? = nil, points: Amazon.`Selling Partner`.ProductFees.Points? = nil) {
+        public init(
+            listingPrice: Amazon.`Selling Partner`.ProductFees.MoneyType,
+            shipping: Amazon.`Selling Partner`.ProductFees.MoneyType? = nil,
+            points: Amazon.`Selling Partner`.ProductFees.Points? = nil
+        ) {
             self.listingPrice = listingPrice
             self.shipping = shipping
             self.points = points

@@ -48,7 +48,10 @@ extension AmazonSellingPartnerSalesContracts.API.OrderMetrics.List: HTTP.Operati
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerSalesContracts.API.OrderMetrics.Reply.ListHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.Sales.GetOrderMetricsResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerSalesContracts.API.OrderMetrics.Reply.ListHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.Sales.GetOrderMetricsResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.Sales.Failure.refusal
         )
     }

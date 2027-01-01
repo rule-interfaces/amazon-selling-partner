@@ -90,7 +90,10 @@ extension AmazonSellingPartnerShippingContracts.API.Shipments.Get: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerShippingContracts.API.Shipments.Reply.GetHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.Shipping.GetShipmentResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerShippingContracts.API.Shipments.Reply.GetHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.Shipping.GetShipmentResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.Shipping.Failure.refusal
         )
     }

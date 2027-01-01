@@ -10,7 +10,10 @@ extension Amazon.`Selling Partner`.MerchantFulfillment {
         @Named("ItemLevelFieldsList")
         public var itemLevelFieldsList: [Amazon.`Selling Partner`.MerchantFulfillment.ItemLevelFields]?
 
-        public init(shipmentLevelFields: [Amazon.`Selling Partner`.MerchantFulfillment.AdditionalInputs]? = nil, itemLevelFieldsList: [Amazon.`Selling Partner`.MerchantFulfillment.ItemLevelFields]? = nil) {
+        public init(
+            shipmentLevelFields: [Amazon.`Selling Partner`.MerchantFulfillment.AdditionalInputs]? = nil,
+            itemLevelFieldsList: [Amazon.`Selling Partner`.MerchantFulfillment.ItemLevelFields]? = nil
+        ) {
             self.shipmentLevelFields = shipmentLevelFields
             self.itemLevelFieldsList = itemLevelFieldsList
         }

@@ -72,7 +72,10 @@ extension Amazon.`Selling Partner`.WarehousingAndDistribution.Path.OutboundOrder
         packagesToOutbound: [Amazon.`Selling Partner`.WarehousingAndDistribution.DistributionPackageQuantity]? = nil,
         productsToOutbound: [Amazon.`Selling Partner`.WarehousingAndDistribution.ProductQuantity]? = nil
     ) async throws(Amazon.`Selling Partner`.WarehousingAndDistribution.Failure)
-        -> HTTP.Reply.Message<AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.CreateHeaders, Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundOrderReference>
+        -> HTTP.Reply.Message<
+            AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Reply.CreateHeaders,
+            Amazon.`Selling Partner`.WarehousingAndDistribution.OutboundOrderReference
+        >
     {
         try await self.contract.outboundOrders.create(
             AmazonSellingPartnerWarehousingAndDistributionContracts.API.OutboundOrders.Request.Create(

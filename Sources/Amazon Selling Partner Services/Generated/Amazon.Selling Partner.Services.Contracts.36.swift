@@ -27,7 +27,9 @@ extension Amazon.`Selling Partner`.Services.Path.ReservationId {
         ).body
     }
 
-    public func cancel(marketplaceIds: Amazon.`Selling Partner`.Services.Joined<String>) async throws(Amazon.`Selling Partner`.Services.Failure) -> Amazon.`Selling Partner`.Services.CancelReservationResponse {
+    public func cancel(
+        marketplaceIds: Amazon.`Selling Partner`.Services.Joined<String>
+    ) async throws(Amazon.`Selling Partner`.Services.Failure) -> Amazon.`Selling Partner`.Services.CancelReservationResponse {
         try await self.contract.reservation.cancel(reservationId: self.reservationId, AmazonSellingPartnerServicesContracts.API.Reservation.Request.CancelQuery(marketplaceIds: marketplaceIds)).body
     }
 

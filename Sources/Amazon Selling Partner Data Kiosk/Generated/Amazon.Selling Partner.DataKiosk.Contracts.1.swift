@@ -34,7 +34,8 @@ extension AmazonSellingPartnerDataKioskContracts.API {
                 -> HTTP.Reply.Message<AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.CreateHeaders, Amazon.`Selling Partner`.DataKiosk.CreateQueryResponse>
             func get(
                 queryId: String
-            ) async throws(Amazon.`Selling Partner`.DataKiosk.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.GetHeaders, Amazon.`Selling Partner`.DataKiosk.Query>
+            ) async throws(Amazon.`Selling Partner`.DataKiosk.Failure)
+                -> HTTP.Reply.Message<AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.GetHeaders, Amazon.`Selling Partner`.DataKiosk.Query>
             func cancel(
                 queryId: String
             ) async throws(Amazon.`Selling Partner`.DataKiosk.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.CancelHeaders, HTTP.Reply.Nothing>
@@ -62,7 +63,10 @@ extension AmazonSellingPartnerDataKioskContracts.API.Queries.List: HTTP.Operatio
         >
     {
         .init(
-            HTTP.Reply.Parts(HTTP.Header.reply(AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.ListHeaders.self), HTTP.Reply.JSON(Amazon.`Selling Partner`.DataKiosk.GetQueriesResponse.coder)),
+            HTTP.Reply.Parts(
+                HTTP.Header.reply(AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.ListHeaders.self),
+                HTTP.Reply.JSON(Amazon.`Selling Partner`.DataKiosk.GetQueriesResponse.coder)
+            ),
             or: Amazon.`Selling Partner`.DataKiosk.Failure.refusal
         )
     }
@@ -105,7 +109,10 @@ extension AmazonSellingPartnerDataKioskContracts.API.Queries.Get: HTTP.Operation
 
     public static var reply:
         HTTP.Reply.Answer<
-            HTTP.Reply.Parts<HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.GetHeaders>, HTTP.Reply.JSON<Amazon.`Selling Partner`.DataKiosk.Query.Codec>>,
+            HTTP.Reply.Parts<
+                HTTP.Header.Form<HTTP.Router.Response, AmazonSellingPartnerDataKioskContracts.API.Queries.Reply.GetHeaders>,
+                HTTP.Reply.JSON<Amazon.`Selling Partner`.DataKiosk.Query.Codec>
+            >,
             Amazon.`Selling Partner`.DataKiosk.Failure.Refusal
         >
     {
