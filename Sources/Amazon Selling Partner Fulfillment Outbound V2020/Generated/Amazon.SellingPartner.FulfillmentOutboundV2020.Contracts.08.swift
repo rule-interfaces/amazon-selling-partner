@@ -89,7 +89,7 @@ extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.ReturnReason
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.ReturnReasonCodes.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

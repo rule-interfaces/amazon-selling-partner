@@ -35,10 +35,21 @@ extension Amazon.SellingPartner.Messaging.Path.AutomationConfigurations {
     }
 
     public func create(
-        _ query: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.CreateQuery,
-        _ request: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Create
+        marketplaceIds: Amazon.SellingPartner.Messaging.Joined<String>,
+        automationDisplayName: String,
+        automationType: String,
+        marketplaceAutomations: [Amazon.SellingPartner.Messaging.MarketplaceAutomation],
+        automationSubType: String? = nil
     ) async throws(Amazon.SellingPartner.Messaging.Failure) -> Amazon.SellingPartner.Messaging.AutomationConfiguration {
-        try await self.contract.automationConfigurations.create(query, request).body
+        try await self.contract.automationConfigurations.create(
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.CreateQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Create(
+                automationDisplayName: automationDisplayName,
+                automationType: automationType,
+                marketplaceAutomations: marketplaceAutomations,
+                automationSubType: automationSubType
+            )
+        ).body
     }
 
     public func listReply(
@@ -64,11 +75,22 @@ extension Amazon.SellingPartner.Messaging.Path.AutomationConfigurations {
     }
 
     public func createReply(
-        _ query: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.CreateQuery,
-        _ request: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Create
+        marketplaceIds: Amazon.SellingPartner.Messaging.Joined<String>,
+        automationDisplayName: String,
+        automationType: String,
+        marketplaceAutomations: [Amazon.SellingPartner.Messaging.MarketplaceAutomation],
+        automationSubType: String? = nil
     ) async throws(Amazon.SellingPartner.Messaging.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Reply.CreateHeaders, Amazon.SellingPartner.Messaging.AutomationConfiguration>
     {
-        try await self.contract.automationConfigurations.create(query, request)
+        try await self.contract.automationConfigurations.create(
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.CreateQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Create(
+                automationDisplayName: automationDisplayName,
+                automationType: automationType,
+                marketplaceAutomations: marketplaceAutomations,
+                automationSubType: automationSubType
+            )
+        )
     }
 }

@@ -205,7 +205,7 @@ extension AmazonSellingPartnerInvoicesContracts.API.GovernmentInvoiceRequests {
 }
 
 extension AmazonSellingPartnerInvoicesContracts.API.GovernmentInvoiceRequests.Reply {
-    public struct GetQueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetQueryHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -217,7 +217,7 @@ extension AmazonSellingPartnerInvoicesContracts.API.GovernmentInvoiceRequests.Re
 }
 
 extension AmazonSellingPartnerInvoicesContracts.API.GovernmentInvoiceRequests.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -229,7 +229,7 @@ extension AmazonSellingPartnerInvoicesContracts.API.GovernmentInvoiceRequests.Re
 }
 
 extension AmazonSellingPartnerInvoicesContracts.API.GovernmentInvoiceRequests.Reply {
-    public struct GetShipmentIdHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetShipmentIdHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

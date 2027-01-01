@@ -1351,4 +1351,4 @@ An identifier of a catalog item, an invoice line or a container stays the text A
 
 ### Writing the code again
 
-`swift run --traits Generator "Amazon Selling Partner Generator" generate --description Tests/Fixtures/models/<folder>/<file>.json --profile Tests/Fixtures/profiles/<file>.json --record Tests/Fixtures/records/<file>.json`, once for each file, writes the `Generated` folders again. `coverage` with the first two lists what is missing.
+`swift run --traits Generator "Amazon Selling Partner Generator" generate` writes the `Generated` folders again: one run for `Tests/Fixtures/profile.json` (the Sellers API) and one for each `Tests/Fixtures/profile-<name>.json`, each naming its description and keeping its names in `record.json` or `record-<name>.json`. `coverage --profile Tests/Fixtures/profile-<name>.json` lists what one of them is missing.

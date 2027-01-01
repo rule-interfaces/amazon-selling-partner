@@ -164,7 +164,7 @@ extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Request {
 }
 
 extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var destAccountDigitalSignature: String
         public var amountDigitalSignature: String
 
@@ -239,7 +239,7 @@ extension AmazonSellingPartnerSellerWalletContracts.API.Transactions {
 }
 
 extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -251,7 +251,7 @@ extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Reply {
 }
 
 extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -263,7 +263,7 @@ extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Reply {
 }
 
 extension AmazonSellingPartnerSellerWalletContracts.API.Transactions.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

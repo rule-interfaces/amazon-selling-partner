@@ -19,10 +19,15 @@ extension Amazon.SellingPartner.APlusContent.Path.MediaItem {
     }
 
     public func update(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.Media.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.Media.Request.Update
+        associatedMediaId: String? = nil,
+        title: String? = nil,
+        descriptions: [Amazon.SellingPartner.APlusContent.Description]? = nil
     ) async throws(Amazon.SellingPartner.APlusContent.Failure) -> Amazon.SellingPartner.APlusContent.UpdateMediaResponse {
-        try await self.contract.media.update(mediaId: self.mediaId, query, request).body
+        try await self.contract.media.update(
+            mediaId: self.mediaId,
+            AmazonSellingPartnerAPlusContentContracts.API.Media.Request.UpdateQuery(associatedMediaId: associatedMediaId),
+            AmazonSellingPartnerAPlusContentContracts.API.Media.Request.Update(title: title, descriptions: descriptions)
+        ).body
     }
 
     public func getReply(
@@ -34,11 +39,16 @@ extension Amazon.SellingPartner.APlusContent.Path.MediaItem {
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.Media.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.Media.Request.Update
+        associatedMediaId: String? = nil,
+        title: String? = nil,
+        descriptions: [Amazon.SellingPartner.APlusContent.Description]? = nil
     ) async throws(Amazon.SellingPartner.APlusContent.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerAPlusContentContracts.API.Media.Reply.UpdateHeaders, Amazon.SellingPartner.APlusContent.UpdateMediaResponse>
     {
-        try await self.contract.media.update(mediaId: self.mediaId, query, request)
+        try await self.contract.media.update(
+            mediaId: self.mediaId,
+            AmazonSellingPartnerAPlusContentContracts.API.Media.Request.UpdateQuery(associatedMediaId: associatedMediaId),
+            AmazonSellingPartnerAPlusContentContracts.API.Media.Request.Update(title: title, descriptions: descriptions)
+        )
     }
 }

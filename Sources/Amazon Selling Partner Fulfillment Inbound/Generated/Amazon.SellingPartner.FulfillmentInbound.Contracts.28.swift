@@ -127,7 +127,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.Items.PrepDetails 
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.Items.PrepDetails.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -139,7 +139,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.Items.PrepDetails.
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.Items.PrepDetails.Reply {
-    public struct SetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

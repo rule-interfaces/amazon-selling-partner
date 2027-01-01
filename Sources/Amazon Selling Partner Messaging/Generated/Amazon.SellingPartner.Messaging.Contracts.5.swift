@@ -23,10 +23,20 @@ extension Amazon.SellingPartner.Messaging.Path.AutomationConfiguration {
     }
 
     public func update(
-        _ query: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Update
+        marketplaceIds: Amazon.SellingPartner.Messaging.Joined<String>,
+        automationDisplayName: String,
+        automationStatus: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Update.AutomationStatus,
+        marketplaceAutomations: [Amazon.SellingPartner.Messaging.MarketplaceAutomation]
     ) async throws(Amazon.SellingPartner.Messaging.Failure) -> Amazon.SellingPartner.Messaging.AutomationConfiguration {
-        try await self.contract.automationConfigurations.update(automationId: self.automationId, query, request).body
+        try await self.contract.automationConfigurations.update(
+            automationId: self.automationId,
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.UpdateQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Update(
+                automationDisplayName: automationDisplayName,
+                automationStatus: automationStatus,
+                marketplaceAutomations: marketplaceAutomations
+            )
+        ).body
     }
 
     public func getReply(
@@ -41,11 +51,21 @@ extension Amazon.SellingPartner.Messaging.Path.AutomationConfiguration {
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Update
+        marketplaceIds: Amazon.SellingPartner.Messaging.Joined<String>,
+        automationDisplayName: String,
+        automationStatus: AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Update.AutomationStatus,
+        marketplaceAutomations: [Amazon.SellingPartner.Messaging.MarketplaceAutomation]
     ) async throws(Amazon.SellingPartner.Messaging.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Reply.UpdateHeaders, Amazon.SellingPartner.Messaging.AutomationConfiguration>
     {
-        try await self.contract.automationConfigurations.update(automationId: self.automationId, query, request)
+        try await self.contract.automationConfigurations.update(
+            automationId: self.automationId,
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.UpdateQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerMessagingContracts.API.AutomationConfigurations.Request.Update(
+                automationDisplayName: automationDisplayName,
+                automationStatus: automationStatus,
+                marketplaceAutomations: marketplaceAutomations
+            )
+        )
     }
 }

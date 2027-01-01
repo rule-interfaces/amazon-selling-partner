@@ -16,10 +16,15 @@ extension Amazon.SellingPartner.Services.Path {
 
 extension Amazon.SellingPartner.Services.Path.ReservationId {
     public func update(
-        _ query: AmazonSellingPartnerServicesContracts.API.Reservation.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerServicesContracts.API.Reservation.Request.Update
+        marketplaceIds: Amazon.SellingPartner.Services.Joined<String>,
+        resourceId: String,
+        reservation: Amazon.SellingPartner.Services.Reservation
     ) async throws(Amazon.SellingPartner.Services.Failure) -> Amazon.SellingPartner.Services.UpdateReservationResponse {
-        try await self.contract.reservation.update(reservationId: self.reservationId, query, request).body
+        try await self.contract.reservation.update(
+            reservationId: self.reservationId,
+            AmazonSellingPartnerServicesContracts.API.Reservation.Request.UpdateQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerServicesContracts.API.Reservation.Request.Update(resourceId: resourceId, reservation: reservation)
+        ).body
     }
 
     public func cancel(marketplaceIds: Amazon.SellingPartner.Services.Joined<String>) async throws(Amazon.SellingPartner.Services.Failure) -> Amazon.SellingPartner.Services.CancelReservationResponse {
@@ -27,12 +32,17 @@ extension Amazon.SellingPartner.Services.Path.ReservationId {
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerServicesContracts.API.Reservation.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerServicesContracts.API.Reservation.Request.Update
+        marketplaceIds: Amazon.SellingPartner.Services.Joined<String>,
+        resourceId: String,
+        reservation: Amazon.SellingPartner.Services.Reservation
     ) async throws(Amazon.SellingPartner.Services.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerServicesContracts.API.Reservation.Reply.UpdateHeaders, Amazon.SellingPartner.Services.UpdateReservationResponse>
     {
-        try await self.contract.reservation.update(reservationId: self.reservationId, query, request)
+        try await self.contract.reservation.update(
+            reservationId: self.reservationId,
+            AmazonSellingPartnerServicesContracts.API.Reservation.Request.UpdateQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerServicesContracts.API.Reservation.Request.Update(resourceId: resourceId, reservation: reservation)
+        )
     }
 
     public func cancelReply(

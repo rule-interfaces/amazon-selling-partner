@@ -65,7 +65,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -114,7 +114,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?

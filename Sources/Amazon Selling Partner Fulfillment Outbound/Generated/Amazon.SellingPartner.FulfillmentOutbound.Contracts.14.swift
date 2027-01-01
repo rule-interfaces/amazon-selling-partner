@@ -14,19 +14,24 @@ extension Amazon.SellingPartner.FulfillmentOutbound.Path.Order {
 }
 
 extension Amazon.SellingPartner.FulfillmentOutbound.Path.Order.Status {
-    public func update(
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.UpdateHeaders,
-        _ request: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.Update
-    ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure) {
-        _ = try await self.contract.orders.status.update(orderId: self.orderId, headers, request)
+    public func update(status: String, xAmznFulfillmentServiceId: String? = nil) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure) {
+        _ = try await self.contract.orders.status.update(
+            orderId: self.orderId,
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.UpdateHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.Update(status: status)
+        )
     }
 
     public func updateReply(
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.UpdateHeaders,
-        _ request: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.Update
+        status: String,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Reply.UpdateHeaders, HTTP.Reply.Nothing>
     {
-        try await self.contract.orders.status.update(orderId: self.orderId, headers, request)
+        try await self.contract.orders.status.update(
+            orderId: self.orderId,
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.UpdateHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Status.Request.Update(status: status)
+        )
     }
 }

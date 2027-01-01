@@ -1,0 +1,84 @@
+{
+  "description": "Tests/Fixtures/models/data-kiosk-api-model/dataKiosk_2023-11-15.json",
+  "namespace": "Amazon.SellingPartner.DataKiosk",
+  "module": "Amazon Selling Partner Data Kiosk",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Data Kiosk Types",
+  "root": "/dataKiosk/2023-11-15",
+  "steps": {
+    "/dataKiosk/2023-11-15/queries/{queryId}": "query",
+    "/dataKiosk/2023-11-15/documents/{documentId}": "document"
+  },
+  "operations": {
+    "GET /dataKiosk/2023-11-15/queries": "list",
+    "POST /dataKiosk/2023-11-15/queries": "create",
+    "DELETE /dataKiosk/2023-11-15/queries/{queryId}": "cancel",
+    "GET /dataKiosk/2023-11-15/queries/{queryId}": "get",
+    "GET /dataKiosk/2023-11-15/documents/{documentId}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/dataKiosk/2023-11-15/queries": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/dataKiosk/2023-11-15/queries/{queryId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/dataKiosk/2023-11-15/documents/{documentId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -93,7 +93,7 @@ extension AmazonSellingPartnerPromotionsContracts.API.Promotions.Selections {
 }
 
 extension AmazonSellingPartnerPromotionsContracts.API.Promotions.Selections.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

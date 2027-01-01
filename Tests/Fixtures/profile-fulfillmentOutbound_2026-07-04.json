@@ -1,0 +1,121 @@
+{
+  "description": "Tests/Fixtures/models/fulfillment-outbound-api-model/fulfillmentOutbound_2026-07-04.json",
+  "namespace": "Amazon.SellingPartner.FulfillmentOutbound",
+  "module": "Amazon Selling Partner Fulfillment Outbound",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Fulfillment Outbound Types",
+  "root": "/fulfillment/outbound/2026-07-04",
+  "steps": {
+    "/fulfillment/outbound/2026-07-04/orders/{orderId}": "order",
+    "/fulfillment/outbound/2026-07-04/orders/{orderId}/packages/{packageId}": "package"
+  },
+  "operations": {
+    "POST /fulfillment/outbound/2026-07-04/previews": "get",
+    "POST /fulfillment/outbound/2026-07-04/offers": "get",
+    "PUT /fulfillment/outbound/2026-07-04/orders/{orderId}/cancel": "callAsFunction",
+    "PUT /fulfillment/outbound/2026-07-04/orders/{orderId}/status": "update",
+    "PUT /fulfillment/outbound/2026-07-04/orders/{orderId}/packages/{packageId}": "update",
+    "PUT /fulfillment/outbound/2026-07-04/orders/{orderId}": "update",
+    "GET /fulfillment/outbound/2026-07-04/orders/{orderId}": "get",
+    "GET /fulfillment/outbound/2026-07-04/orders": "list",
+    "POST /fulfillment/outbound/2026-07-04/orders": "create"
+  },
+  "corrections": {
+    "paths": {
+      "/fulfillment/outbound/2026-07-04/previews": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fulfillment/outbound/2026-07-04/offers": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fulfillment/outbound/2026-07-04/orders/{orderId}/cancel": {
+        "put": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fulfillment/outbound/2026-07-04/orders/{orderId}": {
+        "put": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/fulfillment/outbound/2026-07-04/orders": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            },
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "description": "Tests/Fixtures/models/listings-restrictions-api-model/listingsRestrictions_2021-08-01.json",
+  "namespace": "Amazon.SellingPartner.ListingsRestrictions",
+  "module": "Amazon Selling Partner Listings Restrictions",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Listings Restrictions Types",
+  "root": "/listings/2021-08-01",
+  "operations": {
+    "GET /listings/2021-08-01/restrictions": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/listings/2021-08-01/restrictions": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "Link": {
+        "properties": {
+          "verb": {
+            "enum": null
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "description": "Tests/Fixtures/models/finances-api-model/finances_2024-06-19.json",
+  "namespace": "Amazon.SellingPartner.Finances",
+  "module": "Amazon Selling Partner Finances",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Finances Types",
+  "root": "/finances/2024-06-19",
+  "operations": {
+    "GET /finances/2024-06-19/transactions": "list",
+    "GET /finances/2024-06-19/balances": "list",
+    "GET /finances/2024-06-19/summary": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/finances/2024-06-19/transactions": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/2024-06-19/balances": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/2024-06-19/summary": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/BigDecimal"
+  ]
+}

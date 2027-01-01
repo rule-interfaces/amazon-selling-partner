@@ -1,0 +1,110 @@
+{
+  "description": "Tests/Fixtures/models/supply-sources-api-model/supplySources_2020-07-01.json",
+  "namespace": "Amazon.SellingPartner.SupplySources",
+  "module": "Amazon Selling Partner Supply Sources",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Supply Sources Types",
+  "root": "/supplySources/2020-07-01",
+  "steps": {
+    "/supplySources/2020-07-01/supplySources/{supplySourceId}": "supplySource"
+  },
+  "operations": {
+    "GET /supplySources/2020-07-01/supplySources": "list",
+    "POST /supplySources/2020-07-01/supplySources": "create",
+    "GET /supplySources/2020-07-01/supplySources/{supplySourceId}": "get",
+    "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}": "update",
+    "DELETE /supplySources/2020-07-01/supplySources/{supplySourceId}": "archive",
+    "PUT /supplySources/2020-07-01/supplySources/{supplySourceId}/status": "update"
+  },
+  "corrections": {
+    "paths": {
+      "/supplySources/2020-07-01/supplySources": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/supplySources/2020-07-01/supplySources/{supplySourceId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "delete": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/supplySources/2020-07-01/supplySources/{supplySourceId}/status": {
+        "put": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "Address": {
+        "required": [
+          "addressLine1",
+          "countryCode",
+          "stateOrRegion"
+        ]
+      },
+      "ThroughputUnit": {
+        "enum": null
+      }
+    }
+  },
+  "integers": [
+    "/paths/~1supplySources~12020-07-01~1supplySources/get/parameters/1"
+  ]
+}

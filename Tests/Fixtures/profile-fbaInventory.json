@@ -1,0 +1,34 @@
+{
+  "description": "Tests/Fixtures/models/fba-inventory-api-model/fbaInventory.json",
+  "namespace": "Amazon.SellingPartner.FBAInventory",
+  "module": "Amazon Selling Partner FBA Inventory",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner FBA Inventory Types",
+  "root": "/fba/inventory/v1",
+  "steps": {
+    "/fba/inventory/v1/items/{sellerSku}": "item"
+  },
+  "operations": {
+    "GET /fba/inventory/v1/summaries": "list",
+    "POST /fba/inventory/v1/items": "create",
+    "DELETE /fba/inventory/v1/items/{sellerSku}": "delete",
+    "POST /fba/inventory/v1/items/inventory": "add"
+  },
+  "corrections": {
+    "paths": {
+      "/fba/inventory/v1/summaries": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

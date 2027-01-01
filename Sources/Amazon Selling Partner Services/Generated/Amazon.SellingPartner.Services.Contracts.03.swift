@@ -87,7 +87,7 @@ extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Res
 }
 
 extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Resources.Reply {
-    public struct AssignHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AssignHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

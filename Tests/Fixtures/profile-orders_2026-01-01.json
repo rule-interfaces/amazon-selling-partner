@@ -1,0 +1,59 @@
+{
+  "description": "Tests/Fixtures/models/orders-api-model/orders_2026-01-01.json",
+  "namespace": "Amazon.SellingPartner.Orders",
+  "module": "Amazon Selling Partner Orders",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Orders Types",
+  "root": "/orders/2026-01-01",
+  "steps": {
+    "/orders/2026-01-01/orders/{orderId}": "order"
+  },
+  "operations": {
+    "GET /orders/2026-01-01/orders": "list",
+    "GET /orders/2026-01-01/orders/{orderId}": "get",
+    "PUT /orders/2026-01-01/orders/{orderId}/cancellation": "callAsFunction"
+  },
+  "corrections": {
+    "paths": {
+      "/orders/2026-01-01/orders": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/orders/2026-01-01/orders/{orderId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/orders/2026-01-01/orders/{orderId}/cancellation": {
+        "put": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

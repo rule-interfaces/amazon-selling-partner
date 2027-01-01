@@ -1,6 +1,10 @@
 public import Amazon_Selling_Partner_Services_Types
+public import Coder
+public import Form
+import Form_IETF_RFC_3339
 public import HTTP
 public import HTTP_Router_Reply
+public import IETF_RFC_3339
 
 extension Amazon.SellingPartner.Services.Path.ServiceResource.Capacity {
     public struct Range: Sendable {
@@ -15,18 +19,32 @@ extension Amazon.SellingPartner.Services.Path.ServiceResource.Capacity {
 
 extension Amazon.SellingPartner.Services.Path.ServiceResource.Capacity.Range {
     public func get(
-        _ query: AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.GetQuery,
-        _ request: AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.Get
+        marketplaceIds: Amazon.SellingPartner.Services.Joined<String>,
+        startDateTime: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+        endDateTime: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+        nextPageToken: String? = nil,
+        capacityTypes: [AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.Get.CapacityTypes]? = nil
     ) async throws(Amazon.SellingPartner.Services.Failure) -> Amazon.SellingPartner.Services.RangeSlotCapacity {
-        try await self.contract.serviceResources.capacity.range.get(resourceId: self.resourceId, query, request).body
+        try await self.contract.serviceResources.capacity.range.get(
+            resourceId: self.resourceId,
+            AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.GetQuery(marketplaceIds: marketplaceIds, nextPageToken: nextPageToken),
+            AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.Get(startDateTime: startDateTime, endDateTime: endDateTime, capacityTypes: capacityTypes)
+        ).body
     }
 
     public func getReply(
-        _ query: AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.GetQuery,
-        _ request: AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.Get
+        marketplaceIds: Amazon.SellingPartner.Services.Joined<String>,
+        startDateTime: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+        endDateTime: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+        nextPageToken: String? = nil,
+        capacityTypes: [AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.Get.CapacityTypes]? = nil
     ) async throws(Amazon.SellingPartner.Services.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Reply.GetHeaders, Amazon.SellingPartner.Services.RangeSlotCapacity>
     {
-        try await self.contract.serviceResources.capacity.range.get(resourceId: self.resourceId, query, request)
+        try await self.contract.serviceResources.capacity.range.get(
+            resourceId: self.resourceId,
+            AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.GetQuery(marketplaceIds: marketplaceIds, nextPageToken: nextPageToken),
+            AmazonSellingPartnerServicesContracts.API.ServiceResources.Capacity.Range.Request.Get(startDateTime: startDateTime, endDateTime: endDateTime, capacityTypes: capacityTypes)
+        )
     }
 }

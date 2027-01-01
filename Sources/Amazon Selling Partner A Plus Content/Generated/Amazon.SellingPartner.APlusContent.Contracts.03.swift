@@ -99,7 +99,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Reply {
-    public struct ValidateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ValidateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

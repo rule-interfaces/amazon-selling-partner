@@ -44,10 +44,16 @@ extension Amazon.SellingPartner.ActionPlans.Path.Plans {
     }
 
     public func create(
-        _ query: AmazonSellingPartnerActionPlansContracts.API.Plans.Request.CreateQuery,
-        _ request: AmazonSellingPartnerActionPlansContracts.API.Plans.Request.Create
+        planTemplateId: String,
+        mode: String? = nil,
+        locale: String? = nil,
+        actionItem: Amazon.SellingPartner.ActionPlans.ActionItemResolutionReference? = nil,
+        inputs: [String: Amazon.SellingPartner.ActionPlans.InputValue]? = nil
     ) async throws(Amazon.SellingPartner.ActionPlans.Failure) -> Amazon.SellingPartner.ActionPlans.GetActionPlanResponse {
-        try await self.contract.plans.create(query, request).body
+        try await self.contract.plans.create(
+            AmazonSellingPartnerActionPlansContracts.API.Plans.Request.CreateQuery(mode: mode, locale: locale),
+            AmazonSellingPartnerActionPlansContracts.API.Plans.Request.Create(planTemplateId: planTemplateId, actionItem: actionItem, inputs: inputs)
+        ).body
     }
 
     public func listReply(
@@ -79,11 +85,17 @@ extension Amazon.SellingPartner.ActionPlans.Path.Plans {
     }
 
     public func createReply(
-        _ query: AmazonSellingPartnerActionPlansContracts.API.Plans.Request.CreateQuery,
-        _ request: AmazonSellingPartnerActionPlansContracts.API.Plans.Request.Create
+        planTemplateId: String,
+        mode: String? = nil,
+        locale: String? = nil,
+        actionItem: Amazon.SellingPartner.ActionPlans.ActionItemResolutionReference? = nil,
+        inputs: [String: Amazon.SellingPartner.ActionPlans.InputValue]? = nil
     ) async throws(Amazon.SellingPartner.ActionPlans.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerActionPlansContracts.API.Plans.Reply.CreateHeaders, Amazon.SellingPartner.ActionPlans.GetActionPlanResponse>
     {
-        try await self.contract.plans.create(query, request)
+        try await self.contract.plans.create(
+            AmazonSellingPartnerActionPlansContracts.API.Plans.Request.CreateQuery(mode: mode, locale: locale),
+            AmazonSellingPartnerActionPlansContracts.API.Plans.Request.Create(planTemplateId: planTemplateId, actionItem: actionItem, inputs: inputs)
+        )
     }
 }

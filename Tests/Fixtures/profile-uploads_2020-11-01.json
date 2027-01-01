@@ -1,0 +1,31 @@
+{
+  "description": "Tests/Fixtures/models/uploads-api-model/uploads_2020-11-01.json",
+  "namespace": "Amazon.SellingPartner.Uploads",
+  "module": "Amazon Selling Partner Uploads",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Uploads Types",
+  "root": "/uploads/2020-11-01",
+  "steps": {
+    "/uploads/2020-11-01/uploadDestinations/{resource}": "uploadDestination"
+  },
+  "operations": {
+    "POST /uploads/2020-11-01/uploadDestinations/{resource}": "create"
+  },
+  "corrections": {
+    "paths": {
+      "/uploads/2020-11-01/uploadDestinations/{resource}": {
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

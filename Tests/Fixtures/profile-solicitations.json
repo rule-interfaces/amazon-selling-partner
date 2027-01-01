@@ -1,0 +1,56 @@
+{
+  "description": "Tests/Fixtures/models/solicitations-api-model/solicitations.json",
+  "namespace": "Amazon.SellingPartner.Solicitations",
+  "module": "Amazon Selling Partner Solicitations",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Solicitations Types",
+  "root": "/solicitations/v1",
+  "steps": {
+    "/solicitations/v1/orders/{amazonOrderId}": "order"
+  },
+  "operations": {
+    "GET /solicitations/v1/orders/{amazonOrderId}": "get",
+    "POST /solicitations/v1/orders/{amazonOrderId}/solicitations/productReviewAndSellerFeedback": "callAsFunction"
+  },
+  "corrections": {
+    "paths": {
+      "/solicitations/v1/orders/{amazonOrderId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/solicitations/v1/orders/{amazonOrderId}/solicitations/productReviewAndSellerFeedback": {
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "GetSolicitationActionResponse": {
+        "properties": {
+          "_links": {
+            "required": [
+              "schema"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

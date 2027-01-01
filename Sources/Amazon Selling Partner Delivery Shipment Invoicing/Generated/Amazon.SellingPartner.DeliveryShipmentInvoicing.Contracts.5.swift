@@ -1,6 +1,7 @@
 public import Amazon_Selling_Partner_Delivery_Shipment_Invoicing_Types
 public import HTTP
 public import HTTP_Router_Reply
+public import IETF_RFC_4648
 
 extension Amazon.SellingPartner.DeliveryShipmentInvoicing.Path {
     public struct Invoice: Sendable {
@@ -14,18 +15,42 @@ extension Amazon.SellingPartner.DeliveryShipmentInvoicing.Path {
 
 extension Amazon.SellingPartner.DeliveryShipmentInvoicing.Path.Invoice {
     public func submit(
-        _ query: AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.SubmitQuery,
-        _ request: AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.Submit
+        invoiceContent: IETF.RFC.`4648`.Base64.Bytes,
+        marketplaceId: String,
+        contentMd5Value: String,
+        programType: AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.Submit.ProgramType,
+        orderId: String? = nil,
+        shipmentId: String? = nil
     ) async throws(Amazon.SellingPartner.DeliveryShipmentInvoicing.Failure) -> Amazon.SellingPartner.DeliveryShipmentInvoicing.SubmitInvoiceResponse {
-        try await self.contract.invoice.submit(query, request).body
+        try await self.contract.invoice.submit(
+            AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.SubmitQuery(orderId: orderId, shipmentId: shipmentId),
+            AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.Submit(
+                invoiceContent: invoiceContent,
+                marketplaceId: marketplaceId,
+                contentMd5Value: contentMd5Value,
+                programType: programType
+            )
+        ).body
     }
 
     public func submitReply(
-        _ query: AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.SubmitQuery,
-        _ request: AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.Submit
+        invoiceContent: IETF.RFC.`4648`.Base64.Bytes,
+        marketplaceId: String,
+        contentMd5Value: String,
+        programType: AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.Submit.ProgramType,
+        orderId: String? = nil,
+        shipmentId: String? = nil
     ) async throws(Amazon.SellingPartner.DeliveryShipmentInvoicing.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Reply.SubmitHeaders, Amazon.SellingPartner.DeliveryShipmentInvoicing.SubmitInvoiceResponse>
     {
-        try await self.contract.invoice.submit(query, request)
+        try await self.contract.invoice.submit(
+            AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.SubmitQuery(orderId: orderId, shipmentId: shipmentId),
+            AmazonSellingPartnerDeliveryShipmentInvoicingContracts.API.Invoice.Request.Submit(
+                invoiceContent: invoiceContent,
+                marketplaceId: marketplaceId,
+                contentMd5Value: contentMd5Value,
+                programType: programType
+            )
+        )
     }
 }

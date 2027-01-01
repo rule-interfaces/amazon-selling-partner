@@ -18,10 +18,13 @@ extension Amazon.SellingPartner.APlusContent.Path.ContentDocuments {
     }
 
     public func create(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.CreateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Create
+        marketplaceId: String,
+        contentDocument: Amazon.SellingPartner.APlusContent.ContentDocument
     ) async throws(Amazon.SellingPartner.APlusContent.Failure) -> Amazon.SellingPartner.APlusContent.PostContentDocumentResponse {
-        try await self.contract.contentDocuments.create(query, request).body
+        try await self.contract.contentDocuments.create(
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.CreateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Create(contentDocument: contentDocument)
+        ).body
     }
 
     public func listReply(
@@ -34,11 +37,14 @@ extension Amazon.SellingPartner.APlusContent.Path.ContentDocuments {
     }
 
     public func createReply(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.CreateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Create
+        marketplaceId: String,
+        contentDocument: Amazon.SellingPartner.APlusContent.ContentDocument
     ) async throws(Amazon.SellingPartner.APlusContent.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply.CreateHeaders, Amazon.SellingPartner.APlusContent.PostContentDocumentResponse>
     {
-        try await self.contract.contentDocuments.create(query, request)
+        try await self.contract.contentDocuments.create(
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.CreateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Create(contentDocument: contentDocument)
+        )
     }
 }

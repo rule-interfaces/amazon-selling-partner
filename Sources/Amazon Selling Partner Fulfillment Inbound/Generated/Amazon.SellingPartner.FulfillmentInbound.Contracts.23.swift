@@ -85,7 +85,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Trans
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.TransportationOptions.Confirmation.Reply {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

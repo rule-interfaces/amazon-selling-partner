@@ -64,7 +64,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Packages {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Packages.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -94,7 +94,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Packages {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Packages.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?
 

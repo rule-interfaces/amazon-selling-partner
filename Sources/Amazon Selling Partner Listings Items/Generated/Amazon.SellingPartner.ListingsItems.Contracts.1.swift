@@ -411,7 +411,7 @@ extension AmazonSellingPartnerListingsItemsContracts.API.Items {
 }
 
 extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -423,7 +423,7 @@ extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
-    public struct ReplaceHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReplaceHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -435,7 +435,7 @@ extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -447,7 +447,7 @@ extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -459,7 +459,7 @@ extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerListingsItemsContracts.API.Items.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

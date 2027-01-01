@@ -61,7 +61,7 @@ extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory {
 }
 
 extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var xAmznIdempotencyToken: String
 
         public init(xAmznIdempotencyToken: String) {
@@ -87,7 +87,7 @@ extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory {
 }
 
 extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
 
         public init(xAmznRequestId: String? = nil) {

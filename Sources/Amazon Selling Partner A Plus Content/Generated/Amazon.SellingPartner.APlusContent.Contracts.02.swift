@@ -348,7 +348,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -360,7 +360,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -372,7 +372,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -384,7 +384,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -396,7 +396,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
-    public struct SubmitHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SubmitHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -408,7 +408,7 @@ extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
 }
 
 extension AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply {
-    public struct SuspendHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SuspendHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

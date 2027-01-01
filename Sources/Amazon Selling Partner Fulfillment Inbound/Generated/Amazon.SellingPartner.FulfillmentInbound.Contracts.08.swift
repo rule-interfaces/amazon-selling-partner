@@ -160,7 +160,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Packi
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.PackingOptions.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -172,7 +172,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Packi
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.PackingOptions.Reply {
-    public struct GenerateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GenerateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -184,7 +184,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Packi
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.PackingOptions.Reply {
-    public struct ConfirmHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ConfirmHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

@@ -84,7 +84,7 @@ extension AmazonSellingPartnerVendorDirectFulfillmentInventoryContracts.API.Ware
 }
 
 extension AmazonSellingPartnerVendorDirectFulfillmentInventoryContracts.API.Warehouses.Reply {
-    public struct SubmitItemsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SubmitItemsHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

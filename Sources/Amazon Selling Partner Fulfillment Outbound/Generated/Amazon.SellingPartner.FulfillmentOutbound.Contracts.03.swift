@@ -59,7 +59,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Cancel {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Cancel.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -73,7 +73,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Cancel {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Cancel.Reply {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?

@@ -86,7 +86,7 @@ extension AmazonSellingPartnerReplenishmentContracts.API.Offers.Metrics.Search {
 }
 
 extension AmazonSellingPartnerReplenishmentContracts.API.Offers.Metrics.Search.Reply {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

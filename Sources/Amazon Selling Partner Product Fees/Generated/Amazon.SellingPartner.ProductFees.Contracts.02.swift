@@ -82,7 +82,7 @@ extension AmazonSellingPartnerProductFeesContracts.API.Items {
 }
 
 extension AmazonSellingPartnerProductFeesContracts.API.Items.Reply {
-    public struct FeesEstimateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct FeesEstimateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

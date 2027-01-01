@@ -92,7 +92,7 @@ extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Ful
 }
 
 extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Fulfillment.Reply {
-    public struct SetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

@@ -1,0 +1,314 @@
+{
+  "description": "Tests/Fixtures/models/amazon-warehousing-and-distribution-model/awd_2024-05-09.json",
+  "namespace": "Amazon.SellingPartner.WarehousingAndDistribution",
+  "module": "Amazon Selling Partner Warehousing and Distribution",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Warehousing and Distribution Types",
+  "root": "/awd/2024-05-09",
+  "steps": {
+    "/awd/2024-05-09/inboundOrders/{orderId}": "inboundOrder",
+    "/awd/2024-05-09/inboundShipments/{shipmentId}": "inboundShipment",
+    "/awd/2024-05-09/outboundOrders/{orderId}": "outboundOrder",
+    "/awd/2024-05-09/replenishmentOrders/{orderId}": "replenishmentOrder"
+  },
+  "operations": {
+    "POST /awd/2024-05-09/inboundOrders": "create",
+    "GET /awd/2024-05-09/inboundOrders/{orderId}": "get",
+    "PUT /awd/2024-05-09/inboundOrders/{orderId}": "update",
+    "POST /awd/2024-05-09/inboundOrders/{orderId}/cancellation": "cancel",
+    "POST /awd/2024-05-09/inboundOrders/{orderId}/confirmation": "confirm",
+    "GET /awd/2024-05-09/inboundShipments/{shipmentId}": "get",
+    "GET /awd/2024-05-09/inboundShipments/{shipmentId}/labels": "get",
+    "GET /awd/2024-05-09/inboundShipments/{shipmentId}/labelPageTypes": "list",
+    "PUT /awd/2024-05-09/inboundShipments/{shipmentId}/transport": "update",
+    "POST /awd/2024-05-09/inboundEligibility": "check",
+    "GET /awd/2024-05-09/inboundShipments": "list",
+    "GET /awd/2024-05-09/inventory": "list",
+    "GET /awd/2024-05-09/outboundOrders": "list",
+    "POST /awd/2024-05-09/outboundOrders": "create",
+    "GET /awd/2024-05-09/outboundOrders/{orderId}": "get",
+    "PUT /awd/2024-05-09/outboundOrders/{orderId}": "update",
+    "POST /awd/2024-05-09/outboundOrders/{orderId}/confirmation": "confirm",
+    "GET /awd/2024-05-09/replenishmentOrders": "list",
+    "POST /awd/2024-05-09/replenishmentOrders": "create",
+    "GET /awd/2024-05-09/replenishmentOrders/{orderId}": "get",
+    "POST /awd/2024-05-09/replenishmentOrders/{orderId}/confirmation": "confirm"
+  },
+  "corrections": {
+    "paths": {
+      "/awd/2024-05-09/inboundOrders": {
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundOrders/{orderId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundOrders/{orderId}/cancellation": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundOrders/{orderId}/confirmation": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundShipments/{shipmentId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundShipments/{shipmentId}/labels": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundShipments/{shipmentId}/labelPageTypes": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundShipments/{shipmentId}/transport": {
+        "put": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundEligibility": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inboundShipments": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/inventory": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/outboundOrders": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/outboundOrders/{orderId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/outboundOrders/{orderId}/confirmation": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/replenishmentOrders": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/replenishmentOrders/{orderId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/awd/2024-05-09/replenishmentOrders/{orderId}/confirmation": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "OrderPreference": {
+        "enum": null
+      }
+    }
+  },
+  "integers": [
+    "/definitions/InventoryQuantity/properties/quantity"
+  ]
+}

@@ -204,7 +204,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Shipm
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Shipments.SelfShipAppointmentSlots.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -216,7 +216,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Shipm
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Shipments.SelfShipAppointmentSlots.Reply {
-    public struct GenerateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GenerateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -228,7 +228,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Shipm
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Shipments.SelfShipAppointmentSlots.Reply {
-    public struct ScheduleHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ScheduleHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

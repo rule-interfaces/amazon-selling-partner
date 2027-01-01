@@ -24,19 +24,67 @@ extension Amazon.SellingPartner.SellerWallet.Path.TransferSchedules {
     }
 
     public func create(
-        _ query: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateQuery,
-        _ headers: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateHeaders,
-        _ request: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create
+        marketplaceId: String,
+        sourceAccountId: String,
+        sourceCurrencyCode: String,
+        destinationAccountId: String,
+        destinationTransactionInstrument: Amazon.SellingPartner.SellerWallet.TransactionInstrumentDetails,
+        transactionType: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create.TransactionType,
+        transferScheduleInformation: Amazon.SellingPartner.SellerWallet.TransferScheduleInformation,
+        paymentPreference: Amazon.SellingPartner.SellerWallet.PaymentPreference,
+        destAccountDigitalSignature: String,
+        amountDigitalSignature: String,
+        transferScheduleStatus: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create.TransferScheduleStatus? = nil
     ) async throws(Amazon.SellingPartner.SellerWallet.Failure) -> Amazon.SellingPartner.SellerWallet.TransferSchedule {
-        try await self.contract.transferSchedules.create(query, headers, request).body
+        try await self.contract.transferSchedules.create(
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateHeaders(
+                destAccountDigitalSignature: destAccountDigitalSignature,
+                amountDigitalSignature: amountDigitalSignature
+            ),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create(
+                sourceAccountId: sourceAccountId,
+                sourceCurrencyCode: sourceCurrencyCode,
+                destinationAccountId: destinationAccountId,
+                destinationTransactionInstrument: destinationTransactionInstrument,
+                transactionType: transactionType,
+                transferScheduleInformation: transferScheduleInformation,
+                paymentPreference: paymentPreference,
+                transferScheduleStatus: transferScheduleStatus
+            )
+        ).body
     }
 
     public func update(
-        _ query: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateQuery,
-        _ headers: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateHeaders,
-        _ request: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update
+        marketplaceId: String,
+        transferScheduleId: String,
+        transactionType: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update.TransactionType,
+        transactionDestinationAccount: Amazon.SellingPartner.SellerWallet.TransactionAccount,
+        transferScheduleStatus: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update.TransferScheduleStatus,
+        transferScheduleInformation: Amazon.SellingPartner.SellerWallet.TransferScheduleInformation,
+        transferScheduleFailures: [Amazon.SellingPartner.SellerWallet.TransferScheduleFailures],
+        destAccountDigitalSignature: String,
+        amountDigitalSignature: String,
+        transactionSourceAccount: Amazon.SellingPartner.SellerWallet.TransactionAccount? = nil,
+        paymentPreference: Amazon.SellingPartner.SellerWallet.PaymentPreference? = nil
     ) async throws(Amazon.SellingPartner.SellerWallet.Failure) -> Amazon.SellingPartner.SellerWallet.TransferSchedule {
-        try await self.contract.transferSchedules.update(query, headers, request).body
+        try await self.contract.transferSchedules.update(
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateHeaders(
+                destAccountDigitalSignature: destAccountDigitalSignature,
+                amountDigitalSignature: amountDigitalSignature
+            ),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update(
+                transferScheduleId: transferScheduleId,
+                transactionType: transactionType,
+                transactionDestinationAccount: transactionDestinationAccount,
+                transferScheduleStatus: transferScheduleStatus,
+                transferScheduleInformation: transferScheduleInformation,
+                transferScheduleFailures: transferScheduleFailures,
+                transactionSourceAccount: transactionSourceAccount,
+                paymentPreference: paymentPreference
+            )
+        ).body
     }
 
     public func listReply(
@@ -52,22 +100,70 @@ extension Amazon.SellingPartner.SellerWallet.Path.TransferSchedules {
     }
 
     public func createReply(
-        _ query: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateQuery,
-        _ headers: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateHeaders,
-        _ request: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create
+        marketplaceId: String,
+        sourceAccountId: String,
+        sourceCurrencyCode: String,
+        destinationAccountId: String,
+        destinationTransactionInstrument: Amazon.SellingPartner.SellerWallet.TransactionInstrumentDetails,
+        transactionType: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create.TransactionType,
+        transferScheduleInformation: Amazon.SellingPartner.SellerWallet.TransferScheduleInformation,
+        paymentPreference: Amazon.SellingPartner.SellerWallet.PaymentPreference,
+        destAccountDigitalSignature: String,
+        amountDigitalSignature: String,
+        transferScheduleStatus: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create.TransferScheduleStatus? = nil
     ) async throws(Amazon.SellingPartner.SellerWallet.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Reply.CreateHeaders, Amazon.SellingPartner.SellerWallet.TransferSchedule>
     {
-        try await self.contract.transferSchedules.create(query, headers, request)
+        try await self.contract.transferSchedules.create(
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.CreateHeaders(
+                destAccountDigitalSignature: destAccountDigitalSignature,
+                amountDigitalSignature: amountDigitalSignature
+            ),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Create(
+                sourceAccountId: sourceAccountId,
+                sourceCurrencyCode: sourceCurrencyCode,
+                destinationAccountId: destinationAccountId,
+                destinationTransactionInstrument: destinationTransactionInstrument,
+                transactionType: transactionType,
+                transferScheduleInformation: transferScheduleInformation,
+                paymentPreference: paymentPreference,
+                transferScheduleStatus: transferScheduleStatus
+            )
+        )
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateQuery,
-        _ headers: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateHeaders,
-        _ request: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update
+        marketplaceId: String,
+        transferScheduleId: String,
+        transactionType: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update.TransactionType,
+        transactionDestinationAccount: Amazon.SellingPartner.SellerWallet.TransactionAccount,
+        transferScheduleStatus: AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update.TransferScheduleStatus,
+        transferScheduleInformation: Amazon.SellingPartner.SellerWallet.TransferScheduleInformation,
+        transferScheduleFailures: [Amazon.SellingPartner.SellerWallet.TransferScheduleFailures],
+        destAccountDigitalSignature: String,
+        amountDigitalSignature: String,
+        transactionSourceAccount: Amazon.SellingPartner.SellerWallet.TransactionAccount? = nil,
+        paymentPreference: Amazon.SellingPartner.SellerWallet.PaymentPreference? = nil
     ) async throws(Amazon.SellingPartner.SellerWallet.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Reply.UpdateHeaders, Amazon.SellingPartner.SellerWallet.TransferSchedule>
     {
-        try await self.contract.transferSchedules.update(query, headers, request)
+        try await self.contract.transferSchedules.update(
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.UpdateHeaders(
+                destAccountDigitalSignature: destAccountDigitalSignature,
+                amountDigitalSignature: amountDigitalSignature
+            ),
+            AmazonSellingPartnerSellerWalletContracts.API.TransferSchedules.Request.Update(
+                transferScheduleId: transferScheduleId,
+                transactionType: transactionType,
+                transactionDestinationAccount: transactionDestinationAccount,
+                transferScheduleStatus: transferScheduleStatus,
+                transferScheduleInformation: transferScheduleInformation,
+                transferScheduleFailures: transferScheduleFailures,
+                transactionSourceAccount: transactionSourceAccount,
+                paymentPreference: paymentPreference
+            )
+        )
     }
 }

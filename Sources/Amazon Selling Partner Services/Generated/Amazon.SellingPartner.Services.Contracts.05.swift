@@ -135,7 +135,7 @@ extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments {
 }
 
 extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -147,7 +147,7 @@ extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Rep
 }
 
 extension AmazonSellingPartnerServicesContracts.API.ServiceJobs.Appointments.Reply {
-    public struct RescheduleHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RescheduleHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

@@ -100,7 +100,7 @@ extension AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.DigitalAc
 }
 
 extension AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.DigitalAccessKey.Reply {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

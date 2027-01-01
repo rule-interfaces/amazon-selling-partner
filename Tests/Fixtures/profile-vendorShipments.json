@@ -1,0 +1,78 @@
+{
+  "description": "Tests/Fixtures/models/vendor-shipments-api-model/vendorShipments.json",
+  "namespace": "Amazon.SellingPartner.VendorShipments",
+  "module": "Amazon Selling Partner Vendor Shipments",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Vendor Shipments Types",
+  "root": "/vendor/shipping/v1",
+  "operations": {
+    "POST /vendor/shipping/v1/shipmentConfirmations": "submit",
+    "POST /vendor/shipping/v1/shipments": "submit",
+    "GET /vendor/shipping/v1/shipments": "list",
+    "GET /vendor/shipping/v1/transportLabels": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/vendor/shipping/v1/shipmentConfirmations": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/shipping/v1/shipments": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/shipping/v1/transportLabels": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "Shipment": {
+        "required": [
+          "sellingParty",
+          "shipFromParty",
+          "shipToParty",
+          "vendorShipmentIdentifier"
+        ]
+      }
+    }
+  }
+}

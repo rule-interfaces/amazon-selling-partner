@@ -1,0 +1,57 @@
+{
+  "description": "Tests/Fixtures/models/action-plans-api-model/actionPlans_2026-06-01.json",
+  "namespace": "Amazon.SellingPartner.ActionPlans",
+  "module": "Amazon Selling Partner Action Plans",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Action Plans Types",
+  "root": "/actionPlans/2026-06-01",
+  "steps": {
+    "/actionPlans/2026-06-01/plans/{actionPlanId}": "plan"
+  },
+  "operations": {
+    "GET /actionPlans/2026-06-01/plans/{actionPlanId}": "get",
+    "POST /actionPlans/2026-06-01/plans": "create",
+    "GET /actionPlans/2026-06-01/plans": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/actionPlans/2026-06-01/plans/{actionPlanId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/actionPlans/2026-06-01/plans": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

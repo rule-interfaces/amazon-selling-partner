@@ -1,0 +1,82 @@
+{
+  "description": "Tests/Fixtures/models/listings-items-api-model/listingsItems_2021-08-01.json",
+  "namespace": "Amazon.SellingPartner.ListingsItems",
+  "module": "Amazon Selling Partner Listings Items",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Listings Items Types",
+  "root": "/listings/2021-08-01",
+  "steps": {
+    "/listings/2021-08-01/items/{sellerId}": "seller",
+    "/listings/2021-08-01/items/{sellerId}/{sku}": "item"
+  },
+  "operations": {
+    "DELETE /listings/2021-08-01/items/{sellerId}/{sku}": "delete",
+    "GET /listings/2021-08-01/items/{sellerId}/{sku}": "get",
+    "PATCH /listings/2021-08-01/items/{sellerId}/{sku}": "update",
+    "PUT /listings/2021-08-01/items/{sellerId}/{sku}": "replace",
+    "GET /listings/2021-08-01/items/{sellerId}": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/listings/2021-08-01/items/{sellerId}/{sku}": {
+        "delete": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "patch": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/listings/2021-08-01/items/{sellerId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

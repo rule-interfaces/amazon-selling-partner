@@ -14,18 +14,56 @@ extension Amazon.SellingPartner.Tracking.Path.Shipments {
 
 extension Amazon.SellingPartner.Tracking.Path.Shipments.Track {
     public func get(
-        _ query: AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetQuery,
-        _ headers: AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetHeaders
+        id: String? = nil,
+        acsin: String? = nil,
+        aftn: String? = nil,
+        containerNumber: String? = nil,
+        houseBillOfLadingNumber: String? = nil,
+        proNumber: String? = nil,
+        carrierTrackingTrackingNumber: String? = nil,
+        carrierTrackingCarrierCode: String? = nil,
+        acceptLanguage: String? = nil
     ) async throws(Amazon.SellingPartner.Tracking.Failure) -> Amazon.SellingPartner.Tracking.GetShipmentTrackingResponse {
-        try await self.contract.shipments.track.get(query, headers).body
+        try await self.contract.shipments.track.get(
+            AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetQuery(
+                id: id,
+                acsin: acsin,
+                aftn: aftn,
+                containerNumber: containerNumber,
+                houseBillOfLadingNumber: houseBillOfLadingNumber,
+                proNumber: proNumber,
+                carrierTrackingTrackingNumber: carrierTrackingTrackingNumber,
+                carrierTrackingCarrierCode: carrierTrackingCarrierCode
+            ),
+            AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetHeaders(acceptLanguage: acceptLanguage)
+        ).body
     }
 
     public func getReply(
-        _ query: AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetQuery,
-        _ headers: AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetHeaders
+        id: String? = nil,
+        acsin: String? = nil,
+        aftn: String? = nil,
+        containerNumber: String? = nil,
+        houseBillOfLadingNumber: String? = nil,
+        proNumber: String? = nil,
+        carrierTrackingTrackingNumber: String? = nil,
+        carrierTrackingCarrierCode: String? = nil,
+        acceptLanguage: String? = nil
     ) async throws(Amazon.SellingPartner.Tracking.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Reply.GetHeaders, Amazon.SellingPartner.Tracking.GetShipmentTrackingResponse>
     {
-        try await self.contract.shipments.track.get(query, headers)
+        try await self.contract.shipments.track.get(
+            AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetQuery(
+                id: id,
+                acsin: acsin,
+                aftn: aftn,
+                containerNumber: containerNumber,
+                houseBillOfLadingNumber: houseBillOfLadingNumber,
+                proNumber: proNumber,
+                carrierTrackingTrackingNumber: carrierTrackingTrackingNumber,
+                carrierTrackingCarrierCode: carrierTrackingCarrierCode
+            ),
+            AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request.GetHeaders(acceptLanguage: acceptLanguage)
+        )
     }
 }

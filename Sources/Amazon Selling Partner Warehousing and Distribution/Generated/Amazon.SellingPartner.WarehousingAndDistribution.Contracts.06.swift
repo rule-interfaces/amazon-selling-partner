@@ -82,7 +82,7 @@ extension AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundEli
 }
 
 extension AmazonSellingPartnerWarehousingAndDistributionContracts.API.InboundEligibility.Reply {
-    public struct CheckHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CheckHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

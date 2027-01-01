@@ -1,0 +1,28 @@
+{
+  "description": "Tests/Fixtures/models/fba-inbound-eligibility-api-model/fbaInbound.json",
+  "namespace": "Amazon.SellingPartner.FBAInboundEligibility",
+  "module": "Amazon Selling Partner FBA Inbound Eligibility",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner FBA Inbound Eligibility Types",
+  "root": "/fba/inbound/v1",
+  "operations": {
+    "GET /fba/inbound/v1/eligibility/itemPreview": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/fba/inbound/v1/eligibility/itemPreview": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

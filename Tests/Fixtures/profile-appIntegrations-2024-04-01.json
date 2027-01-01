@@ -1,0 +1,59 @@
+{
+  "description": "Tests/Fixtures/models/application-integrations-api-model/appIntegrations-2024-04-01.json",
+  "namespace": "Amazon.SellingPartner.ApplicationIntegrations",
+  "module": "Amazon Selling Partner Application Integrations",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Application Integrations Types",
+  "root": "/appIntegrations/2024-04-01",
+  "steps": {
+    "/appIntegrations/2024-04-01/notifications/{notificationId}": "notification"
+  },
+  "operations": {
+    "POST /appIntegrations/2024-04-01/notifications": "create",
+    "POST /appIntegrations/2024-04-01/notifications/deletion": "callAsFunction",
+    "POST /appIntegrations/2024-04-01/notifications/{notificationId}/feedback": "recordFeedback"
+  },
+  "corrections": {
+    "paths": {
+      "/appIntegrations/2024-04-01/notifications": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/appIntegrations/2024-04-01/notifications/deletion": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/appIntegrations/2024-04-01/notifications/{notificationId}/feedback": {
+        "post": {
+          "responses": {
+            "204": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "description": "Tests/Fixtures/models/product-pricing-api-model/productPricing_2022-05-01.json",
+  "namespace": "Amazon.SellingPartner.ProductPricing",
+  "module": "Amazon Selling Partner Product Pricing",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Product Pricing Types",
+  "root": "/batches/products/pricing/2022-05-01",
+  "operations": {
+    "POST /batches/products/pricing/2022-05-01/offer/featuredOfferExpectedPrice": "get",
+    "POST /batches/products/pricing/2022-05-01/items/competitiveSummary": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/batches/products/pricing/2022-05-01/offer/featuredOfferExpectedPrice": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/batches/products/pricing/2022-05-01/items/competitiveSummary": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "Offer": {
+        "required": [
+          "sellerId",
+          "fulfillmentType",
+          "listingPrice"
+        ]
+      },
+      "ShippingOption": {
+        "properties": {
+          "shippingOptionType": {
+            "enum": null
+          }
+        }
+      },
+      "FeaturedBuyingOption": {
+        "properties": {
+          "buyingOptionType": {
+            "enum": null
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/MoneyType/properties/amount"
+  ]
+}

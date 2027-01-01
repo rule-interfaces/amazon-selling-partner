@@ -33,10 +33,14 @@ extension Amazon.SellingPartner.APlusContent.Path.ContentDocument.Asins {
     }
 
     public func replace(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.ReplaceQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.Replace
+        marketplaceId: String,
+        asinSet: [String]
     ) async throws(Amazon.SellingPartner.APlusContent.Failure) -> Amazon.SellingPartner.APlusContent.PostContentDocumentAsinRelationsResponse {
-        try await self.contract.contentDocuments.asins.replace(contentReferenceKey: self.contentReferenceKey, query, request).body
+        try await self.contract.contentDocuments.asins.replace(
+            contentReferenceKey: self.contentReferenceKey,
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.ReplaceQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.Replace(asinSet: asinSet)
+        ).body
     }
 
     public func listReply(
@@ -59,11 +63,15 @@ extension Amazon.SellingPartner.APlusContent.Path.ContentDocument.Asins {
     }
 
     public func replaceReply(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.ReplaceQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.Replace
+        marketplaceId: String,
+        asinSet: [String]
     ) async throws(Amazon.SellingPartner.APlusContent.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Reply.ReplaceHeaders, Amazon.SellingPartner.APlusContent.PostContentDocumentAsinRelationsResponse>
     {
-        try await self.contract.contentDocuments.asins.replace(contentReferenceKey: self.contentReferenceKey, query, request)
+        try await self.contract.contentDocuments.asins.replace(
+            contentReferenceKey: self.contentReferenceKey,
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.ReplaceQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Asins.Request.Replace(asinSet: asinSet)
+        )
     }
 }

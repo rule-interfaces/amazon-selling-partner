@@ -14,18 +14,52 @@ extension Amazon.SellingPartner.FulfillmentOutbound.Path {
 
 extension Amazon.SellingPartner.FulfillmentOutbound.Path.Previews {
     public func get(
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.GetHeaders,
-        _ request: AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.Get
+        destination: Amazon.SellingPartner.FulfillmentOutbound.PreviewDestination,
+        lineItems: [Amazon.SellingPartner.FulfillmentOutbound.PreviewLineItem],
+        channel: String? = nil,
+        fulfillmentConfiguration: Amazon.SellingPartner.FulfillmentOutbound.PreviewFulfillmentConfiguration? = nil,
+        origin: Amazon.SellingPartner.FulfillmentOutbound.OrderOrigin? = nil,
+        excludeEstimatedFees: Bool? = nil,
+        includePaymentOnDelivery: Bool? = nil,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure) -> Amazon.SellingPartner.FulfillmentOutbound.GetOrderPreviewResponse {
-        try await self.contract.previews.get(headers, request).body
+        try await self.contract.previews.get(
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.GetHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.Get(
+                destination: destination,
+                lineItems: lineItems,
+                channel: channel,
+                fulfillmentConfiguration: fulfillmentConfiguration,
+                origin: origin,
+                excludeEstimatedFees: excludeEstimatedFees,
+                includePaymentOnDelivery: includePaymentOnDelivery
+            )
+        ).body
     }
 
     public func getReply(
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.GetHeaders,
-        _ request: AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.Get
+        destination: Amazon.SellingPartner.FulfillmentOutbound.PreviewDestination,
+        lineItems: [Amazon.SellingPartner.FulfillmentOutbound.PreviewLineItem],
+        channel: String? = nil,
+        fulfillmentConfiguration: Amazon.SellingPartner.FulfillmentOutbound.PreviewFulfillmentConfiguration? = nil,
+        origin: Amazon.SellingPartner.FulfillmentOutbound.OrderOrigin? = nil,
+        excludeEstimatedFees: Bool? = nil,
+        includePaymentOnDelivery: Bool? = nil,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Reply.GetHeaders, Amazon.SellingPartner.FulfillmentOutbound.GetOrderPreviewResponse>
     {
-        try await self.contract.previews.get(headers, request)
+        try await self.contract.previews.get(
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.GetHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Previews.Request.Get(
+                destination: destination,
+                lineItems: lineItems,
+                channel: channel,
+                fulfillmentConfiguration: fulfillmentConfiguration,
+                origin: origin,
+                excludeEstimatedFees: excludeEstimatedFees,
+                includePaymentOnDelivery: includePaymentOnDelivery
+            )
+        )
     }
 }

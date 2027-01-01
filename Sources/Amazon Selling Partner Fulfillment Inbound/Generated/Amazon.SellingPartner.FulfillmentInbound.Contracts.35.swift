@@ -21,10 +21,14 @@ extension Amazon.SellingPartner.FulfillmentInbound.Path.Items.Compliance {
     }
 
     public func update(
-        _ query: AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.Update
+        marketplaceId: String,
+        msku: String,
+        taxDetails: Amazon.SellingPartner.FulfillmentInbound.TaxDetails
     ) async throws(Amazon.SellingPartner.FulfillmentInbound.Failure) -> Amazon.SellingPartner.FulfillmentInbound.UpdateItemComplianceDetailsResponse {
-        try await self.contract.items.compliance.update(query, request).body
+        try await self.contract.items.compliance.update(
+            AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.UpdateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.Update(msku: msku, taxDetails: taxDetails)
+        ).body
     }
 
     public func listReply(
@@ -37,11 +41,15 @@ extension Amazon.SellingPartner.FulfillmentInbound.Path.Items.Compliance {
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.Update
+        marketplaceId: String,
+        msku: String,
+        taxDetails: Amazon.SellingPartner.FulfillmentInbound.TaxDetails
     ) async throws(Amazon.SellingPartner.FulfillmentInbound.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Reply.UpdateHeaders, Amazon.SellingPartner.FulfillmentInbound.UpdateItemComplianceDetailsResponse>
     {
-        try await self.contract.items.compliance.update(query, request)
+        try await self.contract.items.compliance.update(
+            AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.UpdateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerFulfillmentInboundContracts.API.Items.Compliance.Request.Update(msku: msku, taxDetails: taxDetails)
+        )
     }
 }

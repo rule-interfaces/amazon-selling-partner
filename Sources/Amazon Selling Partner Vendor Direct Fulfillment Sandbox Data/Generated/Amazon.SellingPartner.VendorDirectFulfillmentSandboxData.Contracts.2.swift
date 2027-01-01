@@ -61,7 +61,7 @@ extension AmazonSellingPartnerVendorDirectFulfillmentSandboxDataContracts.API.Tr
 }
 
 extension AmazonSellingPartnerVendorDirectFulfillmentSandboxDataContracts.API.Transactions.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
 
         public init(xAmznRequestId: String? = nil) {

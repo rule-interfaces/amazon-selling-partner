@@ -1,0 +1,55 @@
+{
+  "description": "Tests/Fixtures/models/listings-items-api-model/listingsItems_2020-09-01.json",
+  "namespace": "Amazon.SellingPartner.ListingsItemsV2020",
+  "module": "Amazon Selling Partner Listings Items V2020",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Listings Items V2020 Types",
+  "root": "/listings/2020-09-01",
+  "steps": {
+    "/listings/2020-09-01/items/{sellerId}/{sku}": "item"
+  },
+  "operations": {
+    "DELETE /listings/2020-09-01/items/{sellerId}/{sku}": "delete",
+    "PATCH /listings/2020-09-01/items/{sellerId}/{sku}": "update",
+    "PUT /listings/2020-09-01/items/{sellerId}/{sku}": "replace"
+  },
+  "corrections": {
+    "paths": {
+      "/listings/2020-09-01/items/{sellerId}/{sku}": {
+        "delete": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "patch": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

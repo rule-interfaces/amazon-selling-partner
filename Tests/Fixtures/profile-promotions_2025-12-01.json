@@ -1,0 +1,74 @@
+{
+  "description": "Tests/Fixtures/models/promotions-api-model/promotions_2025-12-01.json",
+  "namespace": "Amazon.SellingPartner.Promotions",
+  "module": "Amazon Selling Partner Promotions",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Promotions Types",
+  "root": "/promotions/2025-12-01",
+  "steps": {
+    "/promotions/2025-12-01/promotions/{promotionId}": "promotion",
+    "/promotions/2025-12-01/promotions/{promotionId}/selections/{selectionId}": "selection"
+  },
+  "operations": {
+    "GET /promotions/2025-12-01/promotions": "list",
+    "GET /promotions/2025-12-01/promotions/{promotionId}": "get",
+    "GET /promotions/2025-12-01/promotions/{promotionId}/selections/{selectionId}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/promotions/2025-12-01/promotions": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/promotions/2025-12-01/promotions/{promotionId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/promotions/2025-12-01/promotions/{promotionId}/selections/{selectionId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "AmountThreshold": {
+        "properties": {
+          "type": {
+            "enum": null
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/Currency/properties/amount",
+    "/definitions/Budget/properties/value",
+    "/definitions/Discount/properties/amountOff"
+  ]
+}

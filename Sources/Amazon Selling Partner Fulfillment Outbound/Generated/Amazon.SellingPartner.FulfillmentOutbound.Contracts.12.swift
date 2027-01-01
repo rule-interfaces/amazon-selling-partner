@@ -16,32 +16,48 @@ extension Amazon.SellingPartner.FulfillmentOutbound.Path {
 
 extension Amazon.SellingPartner.FulfillmentOutbound.Path.Order {
     public func get(
-        _ query: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetQuery,
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetHeaders
+        shipments: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetQuery.Shipments? = nil,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure) -> Amazon.SellingPartner.FulfillmentOutbound.GetOrderResponse {
-        try await self.contract.orders.get(orderId: self.orderId, query, headers).body
+        try await self.contract.orders.get(
+            orderId: self.orderId,
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetQuery(shipments: shipments),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId)
+        ).body
     }
 
     public func update(
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.UpdateHeaders,
-        _ request: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.Update
+        fulfillmentConfiguration: Amazon.SellingPartner.FulfillmentOutbound.UpdateOrderFulfillmentConfiguration? = nil,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure) -> JSON {
-        try await self.contract.orders.update(orderId: self.orderId, headers, request).body
+        try await self.contract.orders.update(
+            orderId: self.orderId,
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.UpdateHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.Update(fulfillmentConfiguration: fulfillmentConfiguration)
+        ).body
     }
 
     public func getReply(
-        _ query: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetQuery,
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetHeaders
+        shipments: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetQuery.Shipments? = nil,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply.GetHeaders, Amazon.SellingPartner.FulfillmentOutbound.GetOrderResponse>
     {
-        try await self.contract.orders.get(orderId: self.orderId, query, headers)
+        try await self.contract.orders.get(
+            orderId: self.orderId,
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetQuery(shipments: shipments),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.GetHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId)
+        )
     }
 
     public func updateReply(
-        _ headers: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.UpdateHeaders,
-        _ request: AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.Update
+        fulfillmentConfiguration: Amazon.SellingPartner.FulfillmentOutbound.UpdateOrderFulfillmentConfiguration? = nil,
+        xAmznFulfillmentServiceId: String? = nil
     ) async throws(Amazon.SellingPartner.FulfillmentOutbound.Failure) -> HTTP.Reply.Message<AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply.UpdateHeaders, JSON> {
-        try await self.contract.orders.update(orderId: self.orderId, headers, request)
+        try await self.contract.orders.update(
+            orderId: self.orderId,
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.UpdateHeaders(xAmznFulfillmentServiceId: xAmznFulfillmentServiceId),
+            AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request.Update(fulfillmentConfiguration: fulfillmentConfiguration)
+        )
     }
 }

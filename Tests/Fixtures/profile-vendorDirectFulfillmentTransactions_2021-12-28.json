@@ -1,0 +1,31 @@
+{
+  "description": "Tests/Fixtures/models/vendor-direct-fulfillment-transactions-api-model/vendorDirectFulfillmentTransactions_2021-12-28.json",
+  "namespace": "Amazon.SellingPartner.VendorDirectFulfillmentTransactions",
+  "module": "Amazon Selling Partner Vendor Direct Fulfillment Transactions",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Vendor Direct Fulfillment Transactions Types",
+  "root": "/vendor/directFulfillment/transactions/2021-12-28",
+  "steps": {
+    "/vendor/directFulfillment/transactions/2021-12-28/transactions/{transactionId}": "transaction"
+  },
+  "operations": {
+    "GET /vendor/directFulfillment/transactions/2021-12-28/transactions/{transactionId}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/vendor/directFulfillment/transactions/2021-12-28/transactions/{transactionId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

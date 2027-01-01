@@ -25,10 +25,14 @@ extension Amazon.SellingPartner.APlusContent.Path.ContentDocument {
     }
 
     public func update(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Update
+        marketplaceId: String,
+        contentDocument: Amazon.SellingPartner.APlusContent.ContentDocument
     ) async throws(Amazon.SellingPartner.APlusContent.Failure) -> Amazon.SellingPartner.APlusContent.PostContentDocumentResponse {
-        try await self.contract.contentDocuments.update(contentReferenceKey: self.contentReferenceKey, query, request).body
+        try await self.contract.contentDocuments.update(
+            contentReferenceKey: self.contentReferenceKey,
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.UpdateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Update(contentDocument: contentDocument)
+        ).body
     }
 
     public func submit(marketplaceId: String) async throws(Amazon.SellingPartner.APlusContent.Failure) -> Amazon.SellingPartner.APlusContent.PostContentDocumentApprovalSubmissionResponse {
@@ -58,12 +62,16 @@ extension Amazon.SellingPartner.APlusContent.Path.ContentDocument {
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Update
+        marketplaceId: String,
+        contentDocument: Amazon.SellingPartner.APlusContent.ContentDocument
     ) async throws(Amazon.SellingPartner.APlusContent.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Reply.UpdateHeaders, Amazon.SellingPartner.APlusContent.PostContentDocumentResponse>
     {
-        try await self.contract.contentDocuments.update(contentReferenceKey: self.contentReferenceKey, query, request)
+        try await self.contract.contentDocuments.update(
+            contentReferenceKey: self.contentReferenceKey,
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.UpdateQuery(marketplaceId: marketplaceId),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentDocuments.Request.Update(contentDocument: contentDocument)
+        )
     }
 
     public func submitReply(

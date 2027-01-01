@@ -217,7 +217,7 @@ extension AmazonSellingPartnerActionItemsContracts.API.Items {
 }
 
 extension AmazonSellingPartnerActionItemsContracts.API.Items.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -229,7 +229,7 @@ extension AmazonSellingPartnerActionItemsContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerActionItemsContracts.API.Items.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 
@@ -241,7 +241,7 @@ extension AmazonSellingPartnerActionItemsContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerActionItemsContracts.API.Items.Reply {
-    public struct DismissHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DismissHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

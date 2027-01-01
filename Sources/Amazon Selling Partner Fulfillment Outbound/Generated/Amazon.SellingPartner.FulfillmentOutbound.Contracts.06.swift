@@ -178,7 +178,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -188,7 +188,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -231,7 +231,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -241,7 +241,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznFulfillmentServiceId: String?
 
         public init(xAmznFulfillmentServiceId: String? = nil) {
@@ -290,7 +290,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?
@@ -304,7 +304,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?
@@ -318,7 +318,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?
@@ -332,7 +332,7 @@ extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundContracts.API.Orders.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
         public var xAmznFulfillmentServiceId: String?

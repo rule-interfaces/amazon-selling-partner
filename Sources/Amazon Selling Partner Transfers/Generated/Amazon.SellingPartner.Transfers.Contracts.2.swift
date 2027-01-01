@@ -148,7 +148,7 @@ extension AmazonSellingPartnerTransfersContracts.API.Payouts {
 }
 
 extension AmazonSellingPartnerTransfersContracts.API.Payouts.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -160,7 +160,7 @@ extension AmazonSellingPartnerTransfersContracts.API.Payouts.Reply {
 }
 
 extension AmazonSellingPartnerTransfersContracts.API.Payouts.Reply {
-    public struct InitiateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct InitiateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

@@ -87,7 +87,7 @@ extension AmazonSellingPartnerSupportContracts.API.CasesValue.Contacts {
 }
 
 extension AmazonSellingPartnerSupportContracts.API.CasesValue.Contacts.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

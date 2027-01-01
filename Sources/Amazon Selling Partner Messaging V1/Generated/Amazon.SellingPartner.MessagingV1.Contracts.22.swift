@@ -1,4 +1,5 @@
 public import Amazon_Selling_Partner_Messaging_V1_Types
+public import Form
 public import HTTP
 public import HTTP_Router_Reply
 
@@ -15,21 +16,29 @@ extension Amazon.SellingPartner.MessagingV1.Path.Order.Messages {
 
 extension Amazon.SellingPartner.MessagingV1.Path.Order.Messages.ConfirmServiceDetails {
     public func callAsFunction(
-        _ query: AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunctionQuery,
-        _ request: AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunction
+        marketplaceIds: Amazon.SellingPartner.MessagingV1.Joined<String>,
+        text: String? = nil
     ) async throws(Amazon.SellingPartner.MessagingV1.Failure) -> Amazon.SellingPartner.MessagingV1.CreateConfirmServiceDetailsResponse {
-        try await self.contract.orders.messages.confirmServiceDetails(amazonOrderId: self.amazonOrderId, query, request).body
+        try await self.contract.orders.messages.confirmServiceDetails(
+            amazonOrderId: self.amazonOrderId,
+            AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunctionQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunction(text: text)
+        ).body
     }
 
     public func reply(
-        _ query: AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunctionQuery,
-        _ request: AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunction
+        marketplaceIds: Amazon.SellingPartner.MessagingV1.Joined<String>,
+        text: String? = nil
     ) async throws(Amazon.SellingPartner.MessagingV1.Failure)
         -> HTTP.Reply.Message<
             AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.Reply.CallAsFunctionHeaders,
             Amazon.SellingPartner.MessagingV1.CreateConfirmServiceDetailsResponse
         >
     {
-        try await self.contract.orders.messages.confirmServiceDetails(amazonOrderId: self.amazonOrderId, query, request)
+        try await self.contract.orders.messages.confirmServiceDetails(
+            amazonOrderId: self.amazonOrderId,
+            AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunctionQuery(marketplaceIds: marketplaceIds),
+            AmazonSellingPartnerMessagingV1Contracts.API.Orders.Messages.ConfirmServiceDetails.RequestValues.CallAsFunction(text: text)
+        )
     }
 }

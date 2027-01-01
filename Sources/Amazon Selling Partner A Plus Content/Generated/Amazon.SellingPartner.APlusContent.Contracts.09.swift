@@ -1,4 +1,5 @@
 public import Amazon_Selling_Partner_A_Plus_Content_Types
+public import Form
 public import HTTP
 public import HTTP_Router_Reply
 
@@ -14,21 +15,29 @@ extension Amazon.SellingPartner.APlusContent.Path {
 
 extension Amazon.SellingPartner.APlusContent.Path.ContentAsinValidations {
     public func validate(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.ValidateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.Validate
+        marketplaceId: String,
+        contentDocument: Amazon.SellingPartner.APlusContent.ContentDocument,
+        asinSet: Amazon.SellingPartner.APlusContent.Joined<String>? = nil
     ) async throws(Amazon.SellingPartner.APlusContent.Failure) -> Amazon.SellingPartner.APlusContent.ValidateContentDocumentAsinRelationsResponse {
-        try await self.contract.contentAsinValidations.validate(query, request).body
+        try await self.contract.contentAsinValidations.validate(
+            AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.ValidateQuery(marketplaceId: marketplaceId, asinSet: asinSet),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.Validate(contentDocument: contentDocument)
+        ).body
     }
 
     public func validateReply(
-        _ query: AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.ValidateQuery,
-        _ request: AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.Validate
+        marketplaceId: String,
+        contentDocument: Amazon.SellingPartner.APlusContent.ContentDocument,
+        asinSet: Amazon.SellingPartner.APlusContent.Joined<String>? = nil
     ) async throws(Amazon.SellingPartner.APlusContent.Failure)
         -> HTTP.Reply.Message<
             AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Reply.ValidateHeaders,
             Amazon.SellingPartner.APlusContent.ValidateContentDocumentAsinRelationsResponse
         >
     {
-        try await self.contract.contentAsinValidations.validate(query, request)
+        try await self.contract.contentAsinValidations.validate(
+            AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.ValidateQuery(marketplaceId: marketplaceId, asinSet: asinSet),
+            AmazonSellingPartnerAPlusContentContracts.API.ContentAsinValidations.Request.Validate(contentDocument: contentDocument)
+        )
     }
 }

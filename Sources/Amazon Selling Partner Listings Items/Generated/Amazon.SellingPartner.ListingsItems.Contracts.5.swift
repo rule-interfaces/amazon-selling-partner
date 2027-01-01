@@ -2,6 +2,7 @@ public import Amazon_Selling_Partner_Listings_Items_Types
 public import Form
 public import HTTP
 public import HTTP_Router_Reply
+public import JSON
 
 extension Amazon.SellingPartner.ListingsItems.Path {
     public struct Item: Sendable {
@@ -29,17 +30,36 @@ extension Amazon.SellingPartner.ListingsItems.Path.Item {
     }
 
     public func replace(
-        _ query: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.ReplaceQuery,
-        _ request: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Replace
+        marketplaceIds: Amazon.SellingPartner.ListingsItems.Joined<String>,
+        productType: String,
+        attributes: JSON,
+        includedData: Amazon.SellingPartner.ListingsItems.Joined<AmazonSellingPartnerListingsItemsContracts.API.Items.Request.ReplaceQuery.IncludedData>? = nil,
+        mode: String? = nil,
+        issueLocale: String? = nil,
+        requirements: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Replace.Requirements? = nil
     ) async throws(Amazon.SellingPartner.ListingsItems.Failure) -> Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse {
-        try await self.contract.items.replace(sellerId: self.sellerId, sku: self.sku, query, request).body
+        try await self.contract.items.replace(
+            sellerId: self.sellerId,
+            sku: self.sku,
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.ReplaceQuery(marketplaceIds: marketplaceIds, includedData: includedData, mode: mode, issueLocale: issueLocale),
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Replace(productType: productType, attributes: attributes, requirements: requirements)
+        ).body
     }
 
     public func update(
-        _ query: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Update
+        marketplaceIds: Amazon.SellingPartner.ListingsItems.Joined<String>,
+        productType: String,
+        patches: [Amazon.SellingPartner.ListingsItems.PatchOperation],
+        includedData: Amazon.SellingPartner.ListingsItems.Joined<AmazonSellingPartnerListingsItemsContracts.API.Items.Request.UpdateQuery.IncludedData>? = nil,
+        mode: String? = nil,
+        issueLocale: String? = nil
     ) async throws(Amazon.SellingPartner.ListingsItems.Failure) -> Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse {
-        try await self.contract.items.update(sellerId: self.sellerId, sku: self.sku, query, request).body
+        try await self.contract.items.update(
+            sellerId: self.sellerId,
+            sku: self.sku,
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.UpdateQuery(marketplaceIds: marketplaceIds, includedData: includedData, mode: mode, issueLocale: issueLocale),
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Update(productType: productType, patches: patches)
+        ).body
     }
 
     public func delete(
@@ -66,21 +86,40 @@ extension Amazon.SellingPartner.ListingsItems.Path.Item {
     }
 
     public func replaceReply(
-        _ query: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.ReplaceQuery,
-        _ request: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Replace
+        marketplaceIds: Amazon.SellingPartner.ListingsItems.Joined<String>,
+        productType: String,
+        attributes: JSON,
+        includedData: Amazon.SellingPartner.ListingsItems.Joined<AmazonSellingPartnerListingsItemsContracts.API.Items.Request.ReplaceQuery.IncludedData>? = nil,
+        mode: String? = nil,
+        issueLocale: String? = nil,
+        requirements: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Replace.Requirements? = nil
     ) async throws(Amazon.SellingPartner.ListingsItems.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerListingsItemsContracts.API.Items.Reply.ReplaceHeaders, Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse>
     {
-        try await self.contract.items.replace(sellerId: self.sellerId, sku: self.sku, query, request)
+        try await self.contract.items.replace(
+            sellerId: self.sellerId,
+            sku: self.sku,
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.ReplaceQuery(marketplaceIds: marketplaceIds, includedData: includedData, mode: mode, issueLocale: issueLocale),
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Replace(productType: productType, attributes: attributes, requirements: requirements)
+        )
     }
 
     public func updateReply(
-        _ query: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.UpdateQuery,
-        _ request: AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Update
+        marketplaceIds: Amazon.SellingPartner.ListingsItems.Joined<String>,
+        productType: String,
+        patches: [Amazon.SellingPartner.ListingsItems.PatchOperation],
+        includedData: Amazon.SellingPartner.ListingsItems.Joined<AmazonSellingPartnerListingsItemsContracts.API.Items.Request.UpdateQuery.IncludedData>? = nil,
+        mode: String? = nil,
+        issueLocale: String? = nil
     ) async throws(Amazon.SellingPartner.ListingsItems.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerListingsItemsContracts.API.Items.Reply.UpdateHeaders, Amazon.SellingPartner.ListingsItems.ListingsItemSubmissionResponse>
     {
-        try await self.contract.items.update(sellerId: self.sellerId, sku: self.sku, query, request)
+        try await self.contract.items.update(
+            sellerId: self.sellerId,
+            sku: self.sku,
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.UpdateQuery(marketplaceIds: marketplaceIds, includedData: includedData, mode: mode, issueLocale: issueLocale),
+            AmazonSellingPartnerListingsItemsContracts.API.Items.Request.Update(productType: productType, patches: patches)
+        )
     }
 
     public func deleteReply(

@@ -1,0 +1,98 @@
+{
+  "description": "Tests/Fixtures/models/feeds-api-model/feeds_2021-06-30.json",
+  "namespace": "Amazon.SellingPartner.Feeds",
+  "module": "Amazon Selling Partner Feeds",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Feeds Types",
+  "root": "/feeds/2021-06-30",
+  "steps": {
+    "/feeds/2021-06-30/feeds/{feedId}": "feed",
+    "/feeds/2021-06-30/documents/{feedDocumentId}": "document"
+  },
+  "operations": {
+    "GET /feeds/2021-06-30/feeds": "list",
+    "POST /feeds/2021-06-30/feeds": "create",
+    "DELETE /feeds/2021-06-30/feeds/{feedId}": "cancel",
+    "GET /feeds/2021-06-30/feeds/{feedId}": "get",
+    "POST /feeds/2021-06-30/documents": "create",
+    "GET /feeds/2021-06-30/documents/{feedDocumentId}": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/feeds/2021-06-30/feeds": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/feeds/2021-06-30/feeds/{feedId}": {
+        "delete": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/feeds/2021-06-30/documents": {
+        "post": {
+          "responses": {
+            "201": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/feeds/2021-06-30/documents/{feedDocumentId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

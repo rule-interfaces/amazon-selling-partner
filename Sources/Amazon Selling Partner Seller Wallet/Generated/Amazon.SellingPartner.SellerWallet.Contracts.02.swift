@@ -121,7 +121,7 @@ extension AmazonSellingPartnerSellerWalletContracts.API.Accounts {
 }
 
 extension AmazonSellingPartnerSellerWalletContracts.API.Accounts.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -133,7 +133,7 @@ extension AmazonSellingPartnerSellerWalletContracts.API.Accounts.Reply {
 }
 
 extension AmazonSellingPartnerSellerWalletContracts.API.Accounts.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

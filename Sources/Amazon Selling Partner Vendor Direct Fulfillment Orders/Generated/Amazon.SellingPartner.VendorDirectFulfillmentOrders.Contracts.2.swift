@@ -82,7 +82,7 @@ extension AmazonSellingPartnerVendorDirectFulfillmentOrdersContracts.API.Acknowl
 }
 
 extension AmazonSellingPartnerVendorDirectFulfillmentOrdersContracts.API.Acknowledgements.Reply {
-    public struct SubmitHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SubmitHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

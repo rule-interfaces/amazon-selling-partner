@@ -75,7 +75,7 @@ extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Name 
 }
 
 extension AmazonSellingPartnerFulfillmentInboundContracts.API.InboundPlans.Name.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
 

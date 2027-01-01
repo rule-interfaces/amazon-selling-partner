@@ -127,7 +127,7 @@ extension AmazonSellingPartnerFBAInventoryContracts.API.Items {
 }
 
 extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
 
         public init(xAmznRequestId: String? = nil) {
@@ -137,7 +137,7 @@ extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Reply {
 }
 
 extension AmazonSellingPartnerFBAInventoryContracts.API.Items.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
 
         public init(xAmznRequestId: String? = nil) {

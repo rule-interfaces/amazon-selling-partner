@@ -103,7 +103,7 @@ extension AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request {
 }
 
 extension AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var acceptLanguage: String?
 
         public init(acceptLanguage: String? = nil) {
@@ -117,7 +117,7 @@ extension AmazonSellingPartnerTrackingContracts.API.Shipments.Track {
 }
 
 extension AmazonSellingPartnerTrackingContracts.API.Shipments.Track.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

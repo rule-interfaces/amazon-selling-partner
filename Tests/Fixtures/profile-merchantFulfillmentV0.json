@@ -1,0 +1,93 @@
+{
+  "description": "Tests/Fixtures/models/merchant-fulfillment-api-model/merchantFulfillmentV0.json",
+  "namespace": "Amazon.SellingPartner.MerchantFulfillment",
+  "module": "Amazon Selling Partner Merchant Fulfillment",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Merchant Fulfillment Types",
+  "root": "/mfn/v0",
+  "steps": {
+    "/mfn/v0/shipments/{shipmentId}": "shipment"
+  },
+  "operations": {
+    "POST /mfn/v0/eligibleShippingServices": "get",
+    "GET /mfn/v0/shipments/{shipmentId}": "get",
+    "DELETE /mfn/v0/shipments/{shipmentId}": "cancel",
+    "POST /mfn/v0/shipments": "create",
+    "POST /mfn/v0/additionalSellerInputs": "get"
+  },
+  "corrections": {
+    "paths": {
+      "/mfn/v0/eligibleShippingServices": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/mfn/v0/shipments/{shipmentId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "delete": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/mfn/v0/shipments": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/mfn/v0/additionalSellerInputs": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "RateItemID": {
+        "enum": null
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/CurrencyAmount/properties/Amount"
+  ]
+}

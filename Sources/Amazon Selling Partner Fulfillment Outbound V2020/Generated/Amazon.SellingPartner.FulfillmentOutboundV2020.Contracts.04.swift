@@ -81,7 +81,7 @@ extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.FulfillmentO
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.FulfillmentOrders.Status.Reply {
-    public struct SubmitHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SubmitHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRequestId: String?
 
         public init(xAmznRequestId: String? = nil) {

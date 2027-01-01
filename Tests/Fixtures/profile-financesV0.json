@@ -1,0 +1,80 @@
+{
+  "description": "Tests/Fixtures/models/finances-api-model/financesV0.json",
+  "namespace": "Amazon.SellingPartner.FinancesV0",
+  "module": "Amazon Selling Partner Finances V0",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Finances V0 Types",
+  "root": "/finances/v0",
+  "steps": {
+    "/finances/v0/financialEventGroups/{eventGroupId}": "financialEventGroup",
+    "/finances/v0/orders/{orderId}": "order"
+  },
+  "operations": {
+    "GET /finances/v0/financialEventGroups": "list",
+    "GET /finances/v0/financialEventGroups/{eventGroupId}/financialEvents": "list",
+    "GET /finances/v0/orders/{orderId}/financialEvents": "list",
+    "GET /finances/v0/financialEvents": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/finances/v0/financialEventGroups/{eventGroupId}/financialEvents": {
+        "get": {
+          "x-deprecated": "Amazon removes it on 27 August 2027. Use Finances.",
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/v0/orders/{orderId}/financialEvents": {
+        "get": {
+          "x-deprecated": "Amazon removes it on 27 August 2027. Use Finances.",
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/v0/financialEvents": {
+        "get": {
+          "x-deprecated": "Amazon removes it on 27 August 2027. Use Finances.",
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/finances/v0/financialEventGroups": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/definitions/BigDecimal"
+  ]
+}

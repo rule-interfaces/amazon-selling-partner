@@ -162,7 +162,7 @@ extension AmazonSellingPartnerEasyShipContracts.API.Package {
 }
 
 extension AmazonSellingPartnerEasyShipContracts.API.Package.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -174,7 +174,7 @@ extension AmazonSellingPartnerEasyShipContracts.API.Package.Reply {
 }
 
 extension AmazonSellingPartnerEasyShipContracts.API.Package.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -186,7 +186,7 @@ extension AmazonSellingPartnerEasyShipContracts.API.Package.Reply {
 }
 
 extension AmazonSellingPartnerEasyShipContracts.API.Package.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

@@ -1,0 +1,80 @@
+{
+  "description": "Tests/Fixtures/models/easy-ship-model/easyShip_2022-03-23.json",
+  "namespace": "Amazon.SellingPartner.EasyShip",
+  "module": "Amazon Selling Partner Easy Ship",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Easy Ship Types",
+  "root": "/easyShip/2022-03-23",
+  "operations": {
+    "POST /easyShip/2022-03-23/timeSlot": "list",
+    "GET /easyShip/2022-03-23/package": "get",
+    "POST /easyShip/2022-03-23/package": "create",
+    "PATCH /easyShip/2022-03-23/package": "update",
+    "POST /easyShip/2022-03-23/packages/bulk": "create"
+  },
+  "corrections": {
+    "paths": {
+      "/easyShip/2022-03-23/timeSlot": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/easyShip/2022-03-23/package": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "patch": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/easyShip/2022-03-23/packages/bulk": {
+        "post": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

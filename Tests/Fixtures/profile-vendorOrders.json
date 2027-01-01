@@ -1,0 +1,85 @@
+{
+  "description": "Tests/Fixtures/models/vendor-orders-api-model/vendorOrders.json",
+  "namespace": "Amazon.SellingPartner.VendorOrders",
+  "module": "Amazon Selling Partner Vendor Orders",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Vendor Orders Types",
+  "root": "/vendor/orders/v1",
+  "steps": {
+    "/vendor/orders/v1/purchaseOrders/{purchaseOrderNumber}": "purchaseOrder"
+  },
+  "operations": {
+    "GET /vendor/orders/v1/purchaseOrders": "list",
+    "GET /vendor/orders/v1/purchaseOrders/{purchaseOrderNumber}": "get",
+    "POST /vendor/orders/v1/acknowledgements": "submit",
+    "GET /vendor/orders/v1/purchaseOrdersStatus": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/vendor/orders/v1/purchaseOrders": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/orders/v1/purchaseOrders/{purchaseOrderNumber}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/orders/v1/acknowledgements": {
+        "post": {
+          "responses": {
+            "202": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/vendor/orders/v1/purchaseOrdersStatus": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "x-amzn-RateLimit-Limit": {
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definitions": {
+      "OrderDetails": {
+        "required": [
+          "purchaseOrderDate"
+        ]
+      },
+      "Order": {
+        "required": [
+          "purchaseOrderNumber"
+        ]
+      }
+    }
+  }
+}

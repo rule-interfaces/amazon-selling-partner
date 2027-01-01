@@ -50,7 +50,7 @@ extension AmazonSellingPartnerApplicationManagementContracts.API.ClientSecret {
 }
 
 extension AmazonSellingPartnerApplicationManagementContracts.API.ClientSecret.Reply {
-    public struct RotateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RotateHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

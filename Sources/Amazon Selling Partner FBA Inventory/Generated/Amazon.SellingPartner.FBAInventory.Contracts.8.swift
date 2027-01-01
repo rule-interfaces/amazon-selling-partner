@@ -14,18 +14,24 @@ extension Amazon.SellingPartner.FBAInventory.Path.Items {
 
 extension Amazon.SellingPartner.FBAInventory.Path.Items.Inventory {
     public func add(
-        _ headers: AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.AddHeaders,
-        _ request: AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.Add
+        xAmznIdempotencyToken: String,
+        inventoryItems: [Amazon.SellingPartner.FBAInventory.InventoryItem]? = nil
     ) async throws(Amazon.SellingPartner.FBAInventory.Failure) -> Amazon.SellingPartner.FBAInventory.AddInventoryResponse {
-        try await self.contract.items.inventory.add(headers, request).body
+        try await self.contract.items.inventory.add(
+            AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.AddHeaders(xAmznIdempotencyToken: xAmznIdempotencyToken),
+            AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.Add(inventoryItems: inventoryItems)
+        ).body
     }
 
     public func addReply(
-        _ headers: AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.AddHeaders,
-        _ request: AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.Add
+        xAmznIdempotencyToken: String,
+        inventoryItems: [Amazon.SellingPartner.FBAInventory.InventoryItem]? = nil
     ) async throws(Amazon.SellingPartner.FBAInventory.Failure)
         -> HTTP.Reply.Message<AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Reply.AddHeaders, Amazon.SellingPartner.FBAInventory.AddInventoryResponse>
     {
-        try await self.contract.items.inventory.add(headers, request)
+        try await self.contract.items.inventory.add(
+            AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.AddHeaders(xAmznIdempotencyToken: xAmznIdempotencyToken),
+            AmazonSellingPartnerFBAInventoryContracts.API.Items.Inventory.Request.Add(inventoryItems: inventoryItems)
+        )
     }
 }

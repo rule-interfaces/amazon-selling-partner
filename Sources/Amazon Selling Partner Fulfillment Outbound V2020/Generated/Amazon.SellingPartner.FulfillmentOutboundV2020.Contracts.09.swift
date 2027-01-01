@@ -142,7 +142,7 @@ extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Inv
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Inventory.Reply {
-    public struct GetFeatureNameQueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetFeatureNameQueryHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
@@ -154,7 +154,7 @@ extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Inv
 }
 
 extension AmazonSellingPartnerFulfillmentOutboundV2020Contracts.API.Features.Inventory.Reply {
-    public struct GetFeatureNameSellerSkuHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetFeatureNameSellerSkuHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 

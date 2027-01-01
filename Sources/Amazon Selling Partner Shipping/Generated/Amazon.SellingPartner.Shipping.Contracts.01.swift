@@ -85,7 +85,7 @@ extension AmazonSellingPartnerShippingContracts.API.Shipments.Containers {
 }
 
 extension AmazonSellingPartnerShippingContracts.API.Shipments.Containers.Reply {
-    public struct LabelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct LabelHeaders: Hashable, HTTP.Header.Record {
         public var xAmznRateLimitLimit: Coder::Coder.Text<Decimal::Decimal.Format128>?
         public var xAmznRequestId: String?
 
