@@ -22,6 +22,10 @@ let package = Package(
         .library(name: "Amazon Selling Partner Catalog Items", targets: ["Amazon Selling Partner Catalog Items"]),
         .library(name: "Amazon Selling Partner Customer Feedback", targets: ["Amazon Selling Partner Customer Feedback"]),
         .library(name: "Amazon Selling Partner Data Kiosk", targets: ["Amazon Selling Partner Data Kiosk"]),
+        .library(name: "Amazon Selling Partner Data Kiosk Sales and Traffic", targets: ["Amazon Selling Partner Data Kiosk Sales and Traffic"]),
+        .library(name: "Amazon Selling Partner Data Kiosk Economics", targets: ["Amazon Selling Partner Data Kiosk Economics"]),
+        .library(name: "Amazon Selling Partner Data Kiosk Seller Analytics", targets: ["Amazon Selling Partner Data Kiosk Seller Analytics"]),
+        .library(name: "Amazon Selling Partner Data Kiosk Vendor Analytics", targets: ["Amazon Selling Partner Data Kiosk Vendor Analytics"]),
         .library(name: "Amazon Selling Partner Delivery Shipment Invoicing", targets: ["Amazon Selling Partner Delivery Shipment Invoicing"]),
         .library(name: "Amazon Selling Partner Easy Ship", targets: ["Amazon Selling Partner Easy Ship"]),
         .library(name: "Amazon Selling Partner FBA Inbound Eligibility", targets: ["Amazon Selling Partner FBA Inbound Eligibility"]),
@@ -99,6 +103,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/decimal", branch: "main"),
         .package(url: "https://github.com/rule-codes/file-system", branch: "main"),
         .package(url: "https://github.com/rule-codes/form", branch: "main", traits: ["Decimal", "IETF_RFC_3339", "IETF_RFC_4648", "Macros"]),
+        .package(url: "https://github.com/rule-codes/graphql", branch: "main", traits: ["Interface"]),
         .package(url: "https://github.com/rule-codes/gs1-general-specifications-standard", branch: "main"),
         .package(url: "https://github.com/rule-codes/http", branch: "main"),
         .package(
@@ -487,8 +492,10 @@ let package = Package(
             name: "Amazon Selling Partner Data Kiosk Types",
             dependencies: [
                 .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
+                .product(name: "Byte", package: "byte"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
+                .product(name: "GraphQL Interface", package: "graphql"),
                 .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON IETF RFC 3339", package: "json"),
@@ -519,6 +526,83 @@ let package = Package(
                 .product(name: "JSON Decimal", package: "json"),
                 .product(name: "JSON IETF RFC 3339", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Sales and Traffic Types",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Types"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "Coder Macros", package: "coder"),
+                .product(name: "GraphQL Interface", package: "graphql"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
+                .product(name: "JSON IETF RFC 3339", package: "json"),
+                .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Sales and Traffic",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Sales and Traffic Types")
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Economics Types",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Types"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "Coder Macros", package: "coder"),
+                .product(name: "GraphQL Interface", package: "graphql"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
+                .product(name: "JSON IETF RFC 3339", package: "json"),
+                .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Economics",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Economics Types")
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Seller Analytics Types",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Types"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "GraphQL Interface", package: "graphql"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
+                .product(name: "JSON IETF RFC 3339", package: "json"),
+                .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Seller Analytics",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Seller Analytics Types")
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Vendor Analytics Types",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Types"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "GraphQL Interface", package: "graphql"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
+                .product(name: "JSON IETF RFC 3339", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Data Kiosk Vendor Analytics",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Data Kiosk Vendor Analytics Types")
             ]
         ),
         .target(
@@ -2721,6 +2805,10 @@ let package = Package(
                 .target(name: "Amazon Selling Partner Catalog Items V2020"),
                 .target(name: "Amazon Selling Partner Customer Feedback"),
                 .target(name: "Amazon Selling Partner Data Kiosk"),
+                .target(name: "Amazon Selling Partner Data Kiosk Economics"),
+                .target(name: "Amazon Selling Partner Data Kiosk Sales and Traffic"),
+                .target(name: "Amazon Selling Partner Data Kiosk Seller Analytics"),
+                .target(name: "Amazon Selling Partner Data Kiosk Vendor Analytics"),
                 .target(name: "Amazon Selling Partner Delivery Shipment Invoicing"),
                 .target(name: "Amazon Selling Partner Easy Ship"),
                 .target(name: "Amazon Selling Partner FBA Inbound Eligibility"),

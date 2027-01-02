@@ -1,0 +1,259 @@
+{
+  "calls": {},
+  "cases": {
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.AccountHealth": {
+      "accountHealthAtozClaimOrderCount": "accountHealthAtozClaimOrderCount",
+      "accountHealthAtozGuaranteeClaimRate": "accountHealthAtozGuaranteeClaimRate",
+      "accountHealthChargebackClaimOrderCount": "accountHealthChargebackClaimOrderCount",
+      "accountHealthChargebackClaimRate": "accountHealthChargebackClaimRate",
+      "accountHealthLateShipmentOrderCount": "accountHealthLateShipmentOrderCount",
+      "accountHealthLateShipmentRate": "accountHealthLateShipmentRate",
+      "accountHealthNegativeFeedbackOrderCount": "accountHealthNegativeFeedbackOrderCount",
+      "accountHealthNegativeFeedbackRate": "accountHealthNegativeFeedbackRate",
+      "accountHealthOnTimeDeliveryDefectPackageCount": "accountHealthOnTimeDeliveryDefectPackageCount",
+      "accountHealthOnTimeDeliveryDefectPackageUnits": "accountHealthOnTimeDeliveryDefectPackageUnits",
+      "accountHealthOnTimeDeliveryRate": "accountHealthOnTimeDeliveryRate",
+      "accountHealthOrderCount": "accountHealthOrderCount",
+      "accountHealthOrderDefectRate": "accountHealthOrderDefectRate",
+      "accountHealthPackageCount": "accountHealthPackageCount",
+      "accountHealthPackageUnits": "accountHealthPackageUnits",
+      "accountHealthPreFulfillmentCancelOrderCount": "accountHealthPreFulfillmentCancelOrderCount",
+      "accountHealthPreFulfillmentCancelRate": "accountHealthPreFulfillmentCancelRate",
+      "accountHealthRatingScore": "accountHealthRatingScore",
+      "accountHealthTotalOrderDefects": "accountHealthTotalOrderDefects",
+      "accountHealthValidTrackingDefectPackageCount": "accountHealthValidTrackingDefectPackageCount",
+      "accountHealthValidTrackingRate": "accountHealthValidTrackingRate",
+      "regionDistinctCountDefectTypeT120Days": "regionDistinctCountDefectTypeT120Days",
+      "regionInaccurateProductDefectRateT120Days": "regionInaccurateProductDefectRateT120Days",
+      "regionIncorrectLabelDefectRateT120Days": "regionIncorrectLabelDefectRateT120Days",
+      "regionLabelMissingDefectRateT120Days": "regionLabelMissingDefectRateT120Days",
+      "regionOtherDefectsProductRelatedDefectRateT120Days": "regionOtherDefectsProductRelatedDefectRateT120Days",
+      "regionResolvedDefectsUnitT120Days": "regionResolvedDefectsUnitT120Days",
+      "regionUnexpectedProductDefectRateT120Days": "regionUnexpectedProductDefectRateT120Days"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.AmazonAccountTypes": {
+      "MERCHANT": "merchant",
+      "PARTNER_ACCOUNT": "partnerAccount",
+      "VENDOR_GROUP": "vendorGroup"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Amount": {
+      "amount": "amount",
+      "currencyCode": "currencyCode"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.AmountWithBenchmarking": {
+      "amount": "amount",
+      "timeRangeBenchmarking": "timeRangeBenchmarking"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Analytics": {
+      "sellerAnalyticsView": "sellerAnalyticsView"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.CountMetrics": {
+      "shippingCartAdd": "shippingCartAdd",
+      "shippingClick": "shippingClick",
+      "shippingImpression": "shippingImpression",
+      "shippingPurchase": "shippingPurchase"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.DateGranularity": {
+      "DAY": "day",
+      "MONTH": "month",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Defects": {
+      "topics": "topics",
+      "totalDefectFrequency": "totalDefectFrequency"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.FloatWithBenchmarking": {
+      "timeRangeBenchmarking": "timeRangeBenchmarking",
+      "value": "value"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.GroupByAttributes": {
+      "asin": "asin",
+      "brand": "brand",
+      "brandCode": "brandCode",
+      "encryptedMerchantCustomerId": "encryptedMerchantCustomerId",
+      "fulfilmentChannel": "fulfilmentChannel",
+      "marketplaceId": "marketplaceId",
+      "msku": "msku",
+      "parentAsin": "parentAsin",
+      "productGroup": "productGroup",
+      "productTitle": "productTitle"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.IntWithBenchmarking": {
+      "timeRangeBenchmarking": "timeRangeBenchmarking",
+      "value": "value"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Lending": {
+      "disbursements": "disbursements",
+      "feedbackOrderCount": "feedbackOrderCount",
+      "primaryProductCategory": "primaryProductCategory",
+      "primaryProductCategoryNetGMS": "primaryProductCategoryNetGms",
+      "refundsOrderCount": "refundsOrderCount",
+      "totalBalanceByStandardOrders": "totalBalanceByStandardOrders",
+      "totalFbaInventoryValue": "totalFbaInventoryValue"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.PriceAndCountMetrics": {
+      "cartAddsWithPrice": "cartAddsWithPrice",
+      "clicksWithPrice": "clicksWithPrice",
+      "impressionsWithPrice": "impressionsWithPrice",
+      "oneDayMetrics": "oneDayMetrics",
+      "purchasesWithPrice": "purchasesWithPrice",
+      "sameDayMetrics": "sameDayMetrics",
+      "twoDayMetrics": "twoDayMetrics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Promotion": {
+      "dealId": "dealId",
+      "dealOurPrice": "dealOurPrice",
+      "dealTitle": "dealTitle",
+      "promotionAsinStateType": "promotionAsinStateType",
+      "promotionConversionRate": "promotionConversionRate",
+      "promotionDiscountAmt": "promotionDiscountAmt",
+      "promotionDiscountPct": "promotionDiscountPct",
+      "promotionEndDate": "promotionEndDate",
+      "promotionGlanceViewCnt": "promotionGlanceViewCnt",
+      "promotionOrderedPrice": "promotionOrderedPrice",
+      "promotionOrderedUnitsWithRevenue": "promotionOrderedUnitsWithRevenue",
+      "promotionStartDate": "promotionStartDate",
+      "promotionStatus": "promotionStatus",
+      "promotionType": "promotionType"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Query": {
+      "analytics_sellerAnalytics_2025_03_31": "analytics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.ReturnDefectTopicMetrics": {
+      "returnDefectContribution": "returnDefectContribution",
+      "returnDefectFrequency": "returnDefectFrequency",
+      "returnDefectRecommendations": "returnDefectRecommendations",
+      "returnDefectTopic": "returnDefectTopic"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Returns": {
+      "returnedRate": "returnedRate",
+      "returnedUnits": "returnedUnits",
+      "totalRefundAmount": "totalRefundAmount"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Reviews": {
+      "criticalReviewRate": "criticalReviewRate",
+      "displayRating": "displayRating",
+      "lowRatingReviewCount": "lowRatingReviewCount",
+      "rawRating": "rawRating",
+      "totalRatingCount": "totalRatingCount",
+      "totalReviewCount": "totalReviewCount"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Sales": {
+      "averageSellingPrice": "averageSellingPrice",
+      "averageSellingPriceB2B": "averageSellingPriceB2B",
+      "orderGMS": "orderGms",
+      "orderedProductSales": "orderedProductSales",
+      "orderedProductSalesB2B": "orderedProductSalesB2B",
+      "ordersShippedWithRevenue": "ordersShippedWithRevenue",
+      "unitsOrdered": "unitsOrdered",
+      "unitsShipped": "unitsShipped",
+      "unitsShippedB2B": "unitsShippedB2B"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Search": {
+      "catalog": "catalog",
+      "query": "query"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.SearchCatalogMetrics": {
+      "clickRate": "clickRate",
+      "conversionRate": "conversionRate",
+      "priceAndCountMetrics": "priceAndCountMetrics",
+      "trafficSales": "trafficSales"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.SearchQueryMetrics": {
+      "priceAndCountMetrics": "priceAndCountMetrics",
+      "queryKeyword": "queryKeyword"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.SellerAnalyticsView": {
+      "endDate": "endDate",
+      "metrics": "metrics",
+      "sellerAttributes": "sellerAttributes",
+      "startDate": "startDate",
+      "totals": "totals"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.SellerAnalyticsViewGroupedBy": {
+      "groupByKey": "groupByKey",
+      "metrics": "metrics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.SellerAnalyticsViewMetrics": {
+      "accountHealth": "accountHealth",
+      "defects": "defects",
+      "lending": "lending",
+      "promotion": "promotion",
+      "returns": "returns",
+      "reviews": "reviews",
+      "sales": "sales",
+      "search": "search",
+      "traffic": "traffic"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.SellerAttributes": {
+      "isBrandOwner": "isBrandOwner",
+      "isFBARegistered": "isFbaRegistered",
+      "sellerFraudStatus": "sellerFraudStatus",
+      "sellerStoreURL": "sellerStoreUrl",
+      "sellerTenure": "sellerTenure"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.TimeRangeBenchmarking": {
+      "monthOverMonth": "monthOverMonth",
+      "weekOverWeek": "weekOverWeek",
+      "yearOverYear": "yearOverYear"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.Traffic": {
+      "browserPageViews": "browserPageViews",
+      "browserSessions": "browserSessions",
+      "conversationRatePct": "conversationRatePct",
+      "conversionRatePct": "conversionRatePct",
+      "featureOfferGlanceViews": "featureOfferGlanceViews",
+      "featureOfferPct": "featureOfferPct",
+      "glanceViews": "glanceViews",
+      "glanceViewsB2B": "glanceViewsB2B",
+      "mobileAppPageViews": "mobileAppPageViews",
+      "mobileAppSessions": "mobileAppSessions",
+      "pageViews": "pageViews",
+      "sessions": "sessions"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.UnitsWithValue": {
+      "units": "units",
+      "value": "value"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.SellerAnalytics.UnitsWithValueAndBenchmarking": {
+      "unitsTimeRangeBenchmarking": "unitsTimeRangeBenchmarking",
+      "unitsWithValue": "unitsWithValue",
+      "valueTimeRangeBenchmarking": "valueTimeRangeBenchmarking"
+    }
+  },
+  "nested": [],
+  "operations": {},
+  "types": {
+    "AccountHealth": "AccountHealth",
+    "AmazonAccountTypes": "AmazonAccountTypes",
+    "Amount": "Amount",
+    "AmountWithBenchmarking": "AmountWithBenchmarking",
+    "Analytics_sellerAnalytics_2025_03_31": "Analytics",
+    "CountMetrics": "CountMetrics",
+    "DateGranularity": "DateGranularity",
+    "Defects": "Defects",
+    "FloatWithBenchmarking": "FloatWithBenchmarking",
+    "GroupByAttributes": "GroupByAttributes",
+    "IntWithBenchmarking": "IntWithBenchmarking",
+    "Lending": "Lending",
+    "PriceAndCountMetrics": "PriceAndCountMetrics",
+    "Promotion": "Promotion",
+    "Query": "Query",
+    "ReturnDefectTopicMetrics": "ReturnDefectTopicMetrics",
+    "Returns": "Returns",
+    "Reviews": "Reviews",
+    "Sales": "Sales",
+    "Search": "Search",
+    "SearchCatalogMetrics": "SearchCatalogMetrics",
+    "SearchQueryMetrics": "SearchQueryMetrics",
+    "SellerAnalyticsView": "SellerAnalyticsView",
+    "SellerAnalyticsViewGroupedBy": "SellerAnalyticsViewGroupedBy",
+    "SellerAnalyticsViewMetrics": "SellerAnalyticsViewMetrics",
+    "SellerAttributes": "SellerAttributes",
+    "TimeRangeBenchmarking": "TimeRangeBenchmarking",
+    "Traffic": "Traffic",
+    "TypeRights": "TypeRights",
+    "UnitsWithValue": "UnitsWithValue",
+    "UnitsWithValueAndBenchmarking": "UnitsWithValueAndBenchmarking"
+  }
+}

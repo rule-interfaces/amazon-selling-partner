@@ -1,0 +1,181 @@
+{
+  "calls": {},
+  "cases": {
+    "Amazon.`Selling Partner`.DataKiosk.Economics.ActionType": {
+      "AWD": "awd",
+      "SIPP": "sipp"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.AdSummary": {
+      "adTypeName": "adTypeName",
+      "charge": "charge"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.AggregatedDetail": {
+      "amount": "amount",
+      "amountPerUnit": "amountPerUnit",
+      "amountPerUnitDelta": "amountPerUnitDelta",
+      "promotionAmount": "promotionAmount",
+      "quantity": "quantity",
+      "taxAmount": "taxAmount",
+      "totalAmount": "totalAmount"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.Amount": {
+      "amount": "amount",
+      "currencyCode": "currencyCode"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.Analytics": {
+      "economics": "economics",
+      "economicsPreview": "economicsPreview",
+      "economicsSimulation": "economicsSimulation"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.DateGranularity": {
+      "DAY": "day",
+      "MONTH": "month",
+      "RANGE": "range",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.Economics": {
+      "ads": "ads",
+      "childAsin": "childAsin",
+      "cost": "cost",
+      "endDate": "endDate",
+      "fees": "fees",
+      "fnsku": "fnsku",
+      "marketplaceId": "marketplaceId",
+      "msku": "msku",
+      "netProceeds": "netProceeds",
+      "parentAsin": "parentAsin",
+      "sales": "sales",
+      "startDate": "startDate"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.EconomicsPreviewDateGranularity": {
+      "RANGE": "range"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.EconomicsPreviewProductIdentifierGranularity": {
+      "MSKU": "msku"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.EconomicsProperty": {
+      "propertyName": "propertyName",
+      "propertyValue": "propertyValue"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.FbaPerUnitCost": {
+      "shippingToAmazonCost": "shippingToAmazonCost"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.Fee": {
+      "aggregatedDetail": "aggregatedDetail",
+      "components": "components",
+      "endDate": "endDate",
+      "identifier": "identifier",
+      "properties": "properties",
+      "startDate": "startDate"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.FeeComponent": {
+      "aggregatedDetail": "aggregatedDetail",
+      "name": "name",
+      "properties": "properties"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.FeeSummary": {
+      "charge": "charge",
+      "charges": "charges",
+      "feeTypeName": "feeTypeName"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.FeeType": {
+      "FBA_FULFILLMENT_FEE": "fbaFulfillmentFee",
+      "FBA_STORAGE_FEE": "fbaStorageFee"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.MfnPerUnitCost": {
+      "fulfillmentCost": "fulfillmentCost",
+      "storageCost": "storageCost"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.NetProceeds": {
+      "perUnit": "perUnit",
+      "total": "total"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.PerUnitCost": {
+      "costOfGoodsSold": "costOfGoodsSold",
+      "fbaCost": "fbaCost",
+      "mfnCost": "mfnCost",
+      "miscellaneousCost": "miscellaneousCost"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.PreviewFeeType": {
+      "AGED_INVENTORY_SURCHARGE": "agedInventorySurcharge",
+      "BASE_FBA_FULFILLMENT_FEE": "baseFbaFulfillmentFee",
+      "BASE_MONTHLY_STORAGE_FEE": "baseMonthlyStorageFee",
+      "CLOSING_FEES": "closingFees",
+      "COUPON_UPFRONT_FEE": "couponUpfrontFee",
+      "COUPON_VARIABLE_FEE": "couponVariableFee",
+      "DEAL_UPFRONT_FEE": "dealUpfrontFee",
+      "DEAL_VARIABLE_FEE": "dealVariableFee",
+      "DIGITAL_SERVICES_FEE_FBA": "digitalServicesFeeFba",
+      "DIGITAL_SERVICES_FEE_SOA": "digitalServicesFeeSoa",
+      "FBA_DISPOSAL_FEE": "fbaDisposalFee",
+      "FBA_FULFILLMENT_FEES": "fbaFulfillmentFees",
+      "FBA_INBOUND_PLACEMENT_SERVICE_FEE": "fbaInboundPlacementServiceFee",
+      "FBA_REMOVAL_FEE": "fbaRemovalFee",
+      "FUEL_AND_LOGISTICS_RELATED_SURCHARGE": "fuelAndLogisticsRelatedSurcharge",
+      "HIGH_RETURN_RATE_FEE": "highReturnRateFee",
+      "LOW_INVENTORY_LEVEL_FEE": "lowInventoryLevelFee",
+      "MONTHLY_INVENTORY_STORAGE_FEES": "monthlyInventoryStorageFees",
+      "PAN_EU_OVERSIZE_FEE": "panEuOversizeFee",
+      "PER_ITEM_SELLING_FEES": "perItemSellingFees",
+      "REFERRAL_FEES": "referralFees",
+      "RETURN_PROCESSING_FEE": "returnProcessingFee",
+      "SPONSORED_PRODUCTS_CHARGES": "sponsoredProductsCharges",
+      "STORAGE_UTILIZATION_SURCHARGE": "storageUtilizationSurcharge"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.ProductIdentifierGranularity": {
+      "CHILD_ASIN": "childAsin",
+      "MSKU": "msku",
+      "PARENT_ASIN": "parentAsin"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.ProductIdentifierType": {
+      "ASIN": "asin",
+      "FNSKU": "fnsku",
+      "MSKU": "msku"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.Query": {
+      "analytics_economics_2024_03_15": "analytics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.Economics.Sales": {
+      "averageSellingPrice": "averageSellingPrice",
+      "netProductSales": "netProductSales",
+      "netUnitsSold": "netUnitsSold",
+      "orderedProductSales": "orderedProductSales",
+      "refundedProductSales": "refundedProductSales",
+      "unitsOrdered": "unitsOrdered",
+      "unitsRefunded": "unitsRefunded"
+    }
+  },
+  "nested": [],
+  "operations": {},
+  "types": {
+    "ActionType": "ActionType",
+    "AdSummary": "AdSummary",
+    "AggregatedDetail": "AggregatedDetail",
+    "Amount": "Amount",
+    "AmountInput": "AmountInput",
+    "Analytics_Economics_2024_03_15": "Analytics",
+    "DateGranularity": "DateGranularity",
+    "Economics": "Economics",
+    "EconomicsAggregation": "EconomicsAggregation",
+    "EconomicsPreviewAggregation": "EconomicsPreviewAggregation",
+    "EconomicsPreviewDateGranularity": "EconomicsPreviewDateGranularity",
+    "EconomicsPreviewProductIdentifierGranularity": "EconomicsPreviewProductIdentifierGranularity",
+    "EconomicsProperty": "EconomicsProperty",
+    "FbaPerUnitCost": "FbaPerUnitCost",
+    "Fee": "Fee",
+    "FeeComponent": "FeeComponent",
+    "FeeSummary": "FeeSummary",
+    "FeeType": "FeeType",
+    "MfnPerUnitCost": "MfnPerUnitCost",
+    "NetProceeds": "NetProceeds",
+    "PerUnitCost": "PerUnitCost",
+    "PreviewFeeType": "PreviewFeeType",
+    "Product": "Product",
+    "ProductIdentifier": "ProductIdentifier",
+    "ProductIdentifierGranularity": "ProductIdentifierGranularity",
+    "ProductIdentifierType": "ProductIdentifierType",
+    "ProductInputContext": "ProductInputContext",
+    "Query": "Query",
+    "Sales": "Sales"
+  }
+}

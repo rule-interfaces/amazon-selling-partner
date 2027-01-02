@@ -59,6 +59,26 @@ Each call has a limit of its own, a number of requests a second with a burst. Th
 
 An identifier of a catalog item, an invoice line or a container stays the text Amazon sent. The product `Amazon Selling Partner GS1` reads it as a `gtin` where its type says EAN, GTIN, UPC, ISBN or JAN and its digits hold, and a container's as an `sscc`.
 
+### Data Kiosk
+
+Each dataset is a module of its own: `Amazon Selling Partner Data Kiosk Sales and Traffic`, `… Economics`, `… Seller Analytics` and `… Vendor Analytics`. `DataKiosk.Rows` holds the query, with the arguments written in it, and reads each line of the document Amazon makes from it into exactly the fields that were chosen:
+
+```swift
+let rows = try Amazon.`Selling Partner`.DataKiosk.Rows(of: Amazon.`Selling Partner`.DataKiosk.SalesAndTraffic.Query.root) {
+    $0.analytics {
+        $0.salesAndTrafficByAsin(aggregateBy: .sku, endDate: end, marketplaceIds: [marketplace], startDate: start) {
+            $0.sku
+            $0.sales { $0.unitsOrdered }
+        }
+    }
+}
+let created = try await kiosk.queries.create(query: rows.query)
+// Later, with the bytes of the document:
+for (sku, units) in try rows.rows(document) { … }
+```
+
+A query asks one dataset, since the lines do not say which one they are of. Amazon takes at most 8,000 characters, without the spaces that are not needed, and keeps the document for the shortest `@resultRetention` among the fields; `Tests/Fixtures/graphql-dataKiosk<Dataset>.md` gives it for each field, with Amazon's own words.
+
 ### Writing the code again
 
 `swift run --traits Generator "Amazon Selling Partner Generator" generate` writes the `Generated` folders again: one run for `Tests/Fixtures/profile.json` (the Sellers API) and one for each `Tests/Fixtures/profile-<name>.json`, each naming its description and keeping its names in `record.json` or `record-<name>.json`. `coverage --profile Tests/Fixtures/profile-<name>.json` lists what one of them is missing.

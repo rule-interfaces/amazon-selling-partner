@@ -1,0 +1,29 @@
+{
+  "namespace": "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics",
+  "module": "Amazon Selling Partner Data Kiosk Vendor Analytics",
+  "outer": "Amazon Selling Partner Data Kiosk Types",
+  "typesModule": "Amazon Selling Partner Data Kiosk Vendor Analytics Types",
+  "graphql": {
+    "schema": "Tests/Fixtures/schemas/data-kiosk/analytics_vendorAnalytics_2024_09_30.graphql",
+    "scalars": {
+      "Date": {
+        "type": "string",
+        "format": "date"
+      },
+      "Float": {
+        "type": "number",
+        "format": "decimal"
+      },
+      "Long": {
+        "type": "integer",
+        "format": "int64"
+      }
+    }
+  },
+  "types": {
+    "Analytics_vendorAnalytics_2024_09_30": "Analytics"
+  },
+  "properties": {
+    "analytics_vendorAnalytics_2024_09_30": "analytics"
+  }
+}

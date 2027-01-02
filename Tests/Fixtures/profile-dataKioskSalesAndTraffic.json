@@ -1,0 +1,29 @@
+{
+  "namespace": "Amazon.`Selling Partner`.DataKiosk.SalesAndTraffic",
+  "module": "Amazon Selling Partner Data Kiosk Sales and Traffic",
+  "outer": "Amazon Selling Partner Data Kiosk Types",
+  "typesModule": "Amazon Selling Partner Data Kiosk Sales and Traffic Types",
+  "graphql": {
+    "schema": "Tests/Fixtures/schemas/data-kiosk/analytics_salesAndTraffic_2024_04_24.graphql",
+    "scalars": {
+      "Date": {
+        "type": "string",
+        "format": "date"
+      },
+      "Float": {
+        "type": "number",
+        "format": "decimal"
+      },
+      "Long": {
+        "type": "integer",
+        "format": "int64"
+      }
+    }
+  },
+  "types": {
+    "Analytics_SalesAndTraffic_2024_04_24": "Analytics"
+  },
+  "properties": {
+    "analytics_salesAndTraffic_2024_04_24": "analytics"
+  }
+}

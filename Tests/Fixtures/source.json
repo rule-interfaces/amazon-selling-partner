@@ -492,5 +492,21 @@
   {
     "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/feeds/listings-feed-processing-report-schema-v2.example.json",
     "file": "Tests/Fixtures/schemas/feeds/listings-feed-processing-report-schema-v2.example.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/data-kiosk/analytics_salesAndTraffic_2024_04_24.graphql",
+    "file": "Tests/Fixtures/schemas/data-kiosk/analytics_salesAndTraffic_2024_04_24.graphql"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/data-kiosk/analytics_economics_2024_03_15.graphql",
+    "file": "Tests/Fixtures/schemas/data-kiosk/analytics_economics_2024_03_15.graphql"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/data-kiosk/analytics_sellerAnalytics_2025_03_31.graphql",
+    "file": "Tests/Fixtures/schemas/data-kiosk/analytics_sellerAnalytics_2025_03_31.graphql"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/data-kiosk/analytics_vendorAnalytics_2024_09_30.graphql",
+    "file": "Tests/Fixtures/schemas/data-kiosk/analytics_vendorAnalytics_2024_09_30.graphql"
   }
 ]

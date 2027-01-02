@@ -21,13 +21,15 @@ Two examples in the report schemas spell keys differently from their own schema 
 `documentRequest`, `warningState`, `browerPageViews`); the types follow the schema, and `Example+other.swift` names both.
 Where an example lacks a property its schema requires, or sends another word than the one listed, a profile states it.
 
+The four files in `schemas/data-kiosk` are Amazon's GraphQL schemas of the datasets of Data Kiosk, from the same place,
+unchanged. The words of each stand in `graphql-dataKiosk<Dataset>.md`, which the generator writes.
+
 ## Not copied
 
 - Five files name the Amazon Software License, which limits use to Amazon's services and is not an open licence:
   `shippingV2` (20 operations), `externalFulfillmentShipments_2024-09-11` (12), `externalFulfillmentReturns_2024-09-11`
   (2), `externalFulfillmentInventory_2024-09-11` (1) and `externalFulfillmentLocation_2026-07-30` (1).
 - `catalogItemsV0` (1 operation): Amazon removed that operation on 26 August 2026.
-- The GraphQL schemas of Data Kiosk, in the folder `schemas`.
 
 ## Corrections
 
@@ -40,6 +42,7 @@ The generator reads the descriptions with the corrections of the profiles in `pr
 | numbers that count or name something are whole: `slotDuration` and `contentLength` of Services, the days of a vendor's payment terms, the year and month of a vehicle, a page's size, an appointment's id and five quantities | their descriptions, and the formats `int32` and `int64` |
 | a list of `items` given as one schema, with further items allowed, is a list of that schema: nine lists of two notifications | `B2bAnyOfferChangedNotification.json`, `PricingHealthNotification.json` |
 | the numbers of report and notification contents are decimal numbers, kept digit for digit | amounts of money and ratios |
+| a `Float` of a Data Kiosk dataset is a decimal number, kept digit for digit; a `Long` is an `Int64` and a `Date` a date | amounts of money and ratios; the names of the scalars, which the schemas do not describe |
 | six operations of Orders v0 are marked as removed on 27 March 2027 | https://developer-docs.amazon/sp-api/docs/sp-api-deprecations |
 | three operations of Finances v0 are marked as removed on 27 August 2027 | the same page |
 | a reply may lack what Amazon's own example replies lack: `purchaseOrderState`, `items` and `purchaseOrderStateChangedDate` of a vendor order; `transactionType` and `transactionDate` of a vendor shipment; `isCODCapable` and `marketplaceId` of a fulfillment preview, `marketplaceId` of a fulfillment order, `state` and `country` of a tracked address (2020-07-01); `AreCasesRequired` (Fulfillment Inbound v0); `condition` of an offer (Product Pricing 2022-05-01); the currency and language of a marketplace (Sellers); `name` of a supply source's address; `self` of a solicitation's links | the examples and sandbox replies in the same files |

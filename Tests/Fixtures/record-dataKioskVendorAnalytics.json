@@ -1,0 +1,193 @@
+{
+  "calls": {},
+  "cases": {
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Amount": {
+      "amount": "amount",
+      "currencyCode": "currencyCode"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Analytics": {
+      "manufacturingView": "manufacturingView",
+      "sourcingView": "sourcingView"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Costs": {
+      "averageSalesDiscount": "averageSalesDiscount",
+      "contraCogs": "contraCogs",
+      "contraCogsPerUnit": "contraCogsPerUnit",
+      "netPPM": "netPpm",
+      "salesDiscount": "salesDiscount",
+      "shippedCogs": "shippedCogs"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.CustomerReturnTopics": {
+      "browseNodeReturnTopicTrends": "browseNodeReturnTopicTrends",
+      "browseNodeReturnTopics": "browseNodeReturnTopics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.CustomerReviewTopics": {
+      "negativeReviewTopicImpactOnStarRating": "negativeReviewTopicImpactOnStarRating",
+      "negativeReviewTopicTrends": "negativeReviewTopicTrends",
+      "negativeReviewTopics": "negativeReviewTopics",
+      "positiveReviewTopicImpactOnStarRating": "positiveReviewTopicImpactOnStarRating",
+      "positiveReviewTopicTrends": "positiveReviewTopicTrends",
+      "positiveReviewTopics": "positiveReviewTopics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.CustomerReviews": {
+      "asinReviewTopics": "asinReviewTopics",
+      "browseNodeReviewTopics": "browseNodeReviewTopics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.CustomerSatisfaction": {
+      "customerReturnTopics": "customerReturnTopics",
+      "customerReturns": "customerReturns",
+      "customerReviews": "customerReviews"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.DateGranularity": {
+      "DAY": "day",
+      "MONTH": "month",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ForecastedDemandStatistic": {
+      "mean": "mean",
+      "p70": "p70",
+      "p80": "p80",
+      "p90": "p90"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ForecastedDemandWeekly": {
+      "demand": "demand",
+      "endDate": "endDate",
+      "startDate": "startDate",
+      "weekNumber": "weekNumber"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.GroupByAttributes": {
+      "asin": "asin",
+      "binding": "binding",
+      "brand": "brand",
+      "brandCode": "brandCode",
+      "color": "color",
+      "ean": "ean",
+      "isbn13": "isbn13",
+      "manufacturerCode": "manufacturerCode",
+      "modelNumber": "modelNumber",
+      "msrp": "msrp",
+      "parentAsin": "parentAsin",
+      "prepInstructions": "prepInstructions",
+      "prepInstructionsPerformedBy": "prepInstructionsPerformedBy",
+      "productGroup": "productGroup",
+      "productTitle": "productTitle",
+      "releaseDate": "releaseDate",
+      "replenishmentCategory": "replenishmentCategory",
+      "shipToCity": "shipToCity",
+      "shipToCountryCode": "shipToCountryCode",
+      "shipToStateOrProvince": "shipToStateOrProvince",
+      "shipToZipCode": "shipToZipCode",
+      "upc": "upc",
+      "vendorCode": "vendorCode"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ManufacturingView": {
+      "endDate": "endDate",
+      "marketplaceId": "marketplaceId",
+      "metrics": "metrics",
+      "startDate": "startDate",
+      "totals": "totals"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ManufacturingViewMetrics": {
+      "costs": "costs",
+      "customerSatisfaction": "customerSatisfaction",
+      "forecasting": "forecasting",
+      "orders": "orders",
+      "productAvailability": "productAvailability",
+      "shippedOrders": "shippedOrders",
+      "sourcing": "sourcing",
+      "traffic": "traffic"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ManufacturingViewMetricsGroupedBy": {
+      "groupByKey": "groupByKey",
+      "metrics": "metrics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Orders": {
+      "netOrderedGMS": "netOrderedGms",
+      "netShipmentGMS": "netShipmentGms",
+      "orderedUnitsWithRevenue": "orderedUnitsWithRevenue",
+      "unfilledOrderedUnits": "unfilledOrderedUnits"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ProductAvailability": {
+      "aged90DaysSellableInventory": "aged90DaysSellableInventory",
+      "sellThroughRate": "sellThroughRate",
+      "sellableInTransitInventory": "sellableInTransitInventory",
+      "sellableOnHandInventory": "sellableOnHandInventory",
+      "sourceableROOS": "sourceableRoos",
+      "ultraFastTrack": "ultraFastTrack",
+      "unhealthyInventory": "unhealthyInventory",
+      "unsellableInTransitInventory": "unsellableInTransitInventory",
+      "unsellableOnHandInventory": "unsellableOnHandInventory"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Query": {
+      "analytics_vendorAnalytics_2024_09_30": "analytics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.ShippedOrders": {
+      "averageSellingPrice": "averageSellingPrice",
+      "shippedUnitsWithRevenue": "shippedUnitsWithRevenue"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Sourcing": {
+      "confirmedUnits": "confirmedUnits",
+      "mostRecentSubmitted": "mostRecentSubmitted",
+      "netReceived": "netReceived",
+      "openPurchaseOrderQuantity": "openPurchaseOrderQuantity",
+      "overallVendorLeadTime": "overallVendorLeadTime",
+      "procurableProductOOS": "procurableProductOos",
+      "receivedFillRate": "receivedFillRate",
+      "vendorConfirmationRate": "vendorConfirmationRate"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.SourcingView": {
+      "endDate": "endDate",
+      "marketplaceId": "marketplaceId",
+      "metrics": "metrics",
+      "startDate": "startDate",
+      "totals": "totals"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.SourcingViewMetrics": {
+      "costs": "costs",
+      "customerSatisfaction": "customerSatisfaction",
+      "productAvailability": "productAvailability",
+      "shippedOrders": "shippedOrders",
+      "sourcing": "sourcing"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.SourcingViewMetricsGroupedBy": {
+      "groupByKey": "groupByKey",
+      "metrics": "metrics"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.Traffic": {
+      "glanceViews": "glanceViews",
+      "lostFeaturedOffer": "lostFeaturedOffer"
+    },
+    "Amazon.`Selling Partner`.DataKiosk.VendorAnalytics.UnitsWithValue": {
+      "units": "units",
+      "value": "value"
+    }
+  },
+  "nested": [],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "Analytics_vendorAnalytics_2024_09_30": "Analytics",
+    "Costs": "Costs",
+    "CustomerReturnTopics": "CustomerReturnTopics",
+    "CustomerReviewTopics": "CustomerReviewTopics",
+    "CustomerReviews": "CustomerReviews",
+    "CustomerSatisfaction": "CustomerSatisfaction",
+    "DateGranularity": "DateGranularity",
+    "ForecastedDemandStatistic": "ForecastedDemandStatistic",
+    "ForecastedDemandWeekly": "ForecastedDemandWeekly",
+    "GroupByAttributes": "GroupByAttributes",
+    "ManufacturingView": "ManufacturingView",
+    "ManufacturingViewMetrics": "ManufacturingViewMetrics",
+    "ManufacturingViewMetricsGroupedBy": "ManufacturingViewMetricsGroupedBy",
+    "Orders": "Orders",
+    "ProductAvailability": "ProductAvailability",
+    "Query": "Query",
+    "ShippedOrders": "ShippedOrders",
+    "Sourcing": "Sourcing",
+    "SourcingView": "SourcingView",
+    "SourcingViewMetrics": "SourcingViewMetrics",
+    "SourcingViewMetricsGroupedBy": "SourcingViewMetricsGroupedBy",
+    "Traffic": "Traffic",
+    "UnitsWithValue": "UnitsWithValue"
+  }
+}
