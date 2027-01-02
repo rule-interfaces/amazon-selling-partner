@@ -1,0 +1,140 @@
+{
+  "schemas": {
+    "AnyOfferChanged": "Tests/Fixtures/schemas/notifications/AnyOfferChangedNotification.json",
+    "B2bAnyOfferChanged": "Tests/Fixtures/schemas/notifications/B2bAnyOfferChangedNotification.json",
+    "BrandedItemContentChange": "Tests/Fixtures/schemas/notifications/BrandedItemContentChangeNotification.json",
+    "DataKioskQueryProcessingFinished": "Tests/Fixtures/schemas/notifications/DataKioskQueryProcessingFinishedNotification.json",
+    "DetailPageTrafficEvent": "Tests/Fixtures/schemas/notifications/DetailPageTrafficEventNotification.json",
+    "FBAInventoryAvailabilityChange": "Tests/Fixtures/schemas/notifications/FBAInventoryAvailabilityChangeNotification.json",
+    "FBAOutboundShipmentStatus": "Tests/Fixtures/schemas/notifications/FBAOutboundShipmentStatusNotification.json",
+    "FeePromotion": "Tests/Fixtures/schemas/notifications/FeePromotionNotification.json",
+    "FeedProcessingFinished": "Tests/Fixtures/schemas/notifications/FeedProcessingFinishedNotification.json",
+    "FulfillmentOrderStatus": "Tests/Fixtures/schemas/notifications/FulfillmentOrderStatusNotification.json",
+    "ItemInventoryEventChange": "Tests/Fixtures/schemas/notifications/ItemInventoryEventChangeNotification.json",
+    "ItemProductTypeChange": "Tests/Fixtures/schemas/notifications/ItemProductTypeChangeNotification.json",
+    "ItemSalesEventChange": "Tests/Fixtures/schemas/notifications/ItemSalesEventChangeNotification.json",
+    "ListingsItemIssuesChange": "Tests/Fixtures/schemas/notifications/ListingsItemIssuesChangeNotification.json",
+    "ListingsItemIssuesChangeV2023": "Tests/Fixtures/schemas/notifications/ListingsItemIssuesChangeNotification_2023-12-13.json",
+    "ListingsItemMfnQuantityChange": "Tests/Fixtures/schemas/notifications/ListingsItemMfnQuantityChange.json",
+    "ListingsItemStatusChange": "Tests/Fixtures/schemas/notifications/ListingsItemStatusChangeNotification.json",
+    "ListingsItemSubmissionStatusChanged": "Tests/Fixtures/schemas/notifications/ListingsItemSubmissionStatusChangedNotification.json",
+    "OrderChange": "Tests/Fixtures/schemas/notifications/OrderChangeNotification.json",
+    "PricingHealth": "Tests/Fixtures/schemas/notifications/PricingHealthNotification.json",
+    "ProductTypeDefinitionsChange": "Tests/Fixtures/schemas/notifications/ProductTypeDefinitionsChangeNotification.json",
+    "ReportProcessingFinished": "Tests/Fixtures/schemas/notifications/ReportProcessingFinishedNotification.json",
+    "ShipmentTrackingMilestoneChanged": "Tests/Fixtures/schemas/notifications/ShipmentTrackingMilestoneChangedNotification.json",
+    "TaxInvoiceExportStatusChange": "Tests/Fixtures/schemas/notifications/TaxInvoiceExportStatusChange.json",
+    "TaxInvoiceIssuanceEligibilityStatusChange": "Tests/Fixtures/schemas/notifications/TaxInvoiceIssuanceEligibilityStatusChangeNotification.json",
+    "TaxInvoiceIssuanceStatus": "Tests/Fixtures/schemas/notifications/TaxInvoiceIssuanceStatusNotification.json",
+    "TransactionUpdate": "Tests/Fixtures/schemas/notifications/TransactionUpdateNotification.json"
+  },
+  "namespace": "Amazon.`Selling Partner`.NotificationContents",
+  "module": "Amazon Selling Partner Notification Contents",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Notification Contents Types",
+  "corrections": {
+    "components": {
+      "schemas": {
+        "B2bAnyOfferChangedSummary": {
+          "properties": {
+            "NumberOfOffers": {
+              "items": {
+                "$ref": "#/components/schemas/B2bAnyOfferChangedOfferCount"
+              },
+              "additionalItems": null
+            },
+            "BuyBoxEligibleOffers": {
+              "items": {
+                "$ref": "#/components/schemas/B2bAnyOfferChangedOfferCount"
+              },
+              "additionalItems": null
+            },
+            "LowestPrices": {
+              "items": {
+                "$ref": "#/components/schemas/B2bAnyOfferChangedLowestPrice"
+              },
+              "additionalItems": null
+            },
+            "BuyBoxPrices": {
+              "items": {
+                "$ref": "#/components/schemas/B2bAnyOfferChangedBuyBoxPrice"
+              },
+              "additionalItems": null
+            }
+          }
+        },
+        "B2bAnyOfferChangedB2BAnyOfferChangedNotification": {
+          "properties": {
+            "Offers": {
+              "items": {
+                "$ref": "#/components/schemas/B2bAnyOfferChangedOffer"
+              },
+              "additionalItems": null
+            }
+          }
+        },
+        "PricingHealthSummary": {
+          "properties": {
+            "numberOfOffers": {
+              "items": {
+                "$ref": "#/components/schemas/PricingHealthOfferCount"
+              },
+              "additionalItems": null
+            },
+            "buyBoxEligibleOffers": {
+              "items": {
+                "$ref": "#/components/schemas/PricingHealthOfferCount"
+              },
+              "additionalItems": null
+            },
+            "buyBoxPrices": {
+              "items": {
+                "$ref": "#/components/schemas/PricingHealthBuyBoxPrice"
+              },
+              "additionalItems": null
+            },
+            "salesRankings": {
+              "items": {
+                "$ref": "#/components/schemas/PricingHealthSalesRank"
+              },
+              "additionalItems": null
+            }
+          }
+        },
+        "ListingsItemStatusChange": {
+          "properties": {
+            "NotificationType": {
+              "enum": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "decimals": [
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/LowestPrices/items/anyOf/0/properties/LandedPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/LowestPrices/items/anyOf/0/properties/ListingPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/LowestPrices/items/anyOf/0/properties/Shipping/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/LowestPrices/items/anyOf/1/properties/LandedPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/LowestPrices/items/anyOf/1/properties/ListingPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/LowestPrices/items/anyOf/1/properties/Shipping/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/BuyBoxPrices/items/anyOf/0/properties/LandedPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/BuyBoxPrices/items/anyOf/0/properties/ListingPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/BuyBoxPrices/items/anyOf/0/properties/Shipping/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/BuyBoxPrices/items/anyOf/1/properties/LandedPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/BuyBoxPrices/items/anyOf/1/properties/ListingPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/BuyBoxPrices/items/anyOf/1/properties/Shipping/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/ListPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/MinimumAdvertisedPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/SuggestedLowerPricePlusShipping/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Summary/properties/CompetitivePriceThreshold/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Offers/items/anyOf/0/properties/ListingPrice/properties/Amount",
+    "/components/schemas/AnyOfferChanged/properties/Payload/properties/AnyOfferChangedNotification/properties/Offers/items/anyOf/0/properties/Shipping/properties/Amount",
+    "/components/schemas/B2bAnyOfferChangedMoneyType/properties/Amount",
+    "/components/schemas/B2bAnyOfferChangedSellerFeedbackRating/properties/SellerPositiveFeedbackRating",
+    "/components/schemas/FeePromotion/properties/Payload/properties/FeePromotionNotification/properties/PromotionInformation/items/anyOf/0/properties/FeeDiscountValue",
+    "/components/schemas/ItemSalesEventChangeItemSalesEventChange/properties/orderedRevenue",
+    "/components/schemas/PricingHealthMoneyType/properties/amount",
+    "/components/schemas/TransactionUpdate/properties/Payload/properties/TransactionUpdateNotification/properties/TotalAmount/properties/CurrencyAmount"
+  ]
+}

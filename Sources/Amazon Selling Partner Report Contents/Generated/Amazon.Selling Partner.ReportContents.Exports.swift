@@ -1,0 +1,1 @@
+@_exported public import Amazon_Selling_Partner_Report_Contents_Types

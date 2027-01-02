@@ -1,0 +1,518 @@
+{
+  "calls": {},
+  "cases": {
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.AccountStatuses.Status": {
+      "AT_RISK": "atRisk",
+      "DEACTIVATED": "deactivated",
+      "NORMAL": "normal"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.AccountHealthRating.AccountHealthRatingStatus": {
+      "GREAT": "great",
+      "WARNED": "warned"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.InvoiceDefect.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.LateInvoice.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.MissingInvoice.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.LateShipmentRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.LateShipmentRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.OnTimeDeliveryRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.OnTimeDeliveryRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.PreFulfillmentCancellationRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.PreFulfillmentCancellationRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.UnitOnTimeDeliveryRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.UnitOnTimeDeliveryRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.ValidTrackingRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.ValidTrackingRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.WarningStates.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthListingLevelViolation.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthListingLevelViolation.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Chargebacks.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Claims.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.NegativeFeedback.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.OrderWithDefects.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Status": {
+      "BAD": "bad",
+      "GOOD": "good",
+      "NONE": "none"
+    },
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.TargetCondition": {
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "LESS_THAN": "lessThan"
+    },
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.B2bSalesRankGrowth": {
+      "HIGH": "high",
+      "LOW": "low",
+      "MEDIUM": "medium"
+    },
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.PageViews": {
+      "HIGH": "high",
+      "LOW": "low",
+      "MEDIUM": "medium"
+    },
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.ProductPerformance": {
+      "TIER_1": "tier1",
+      "TIER_2": "tier2",
+      "TIER_3": "tier3"
+    },
+    "Amazon.`Selling Partner`.ReportContents.EndUserData.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.PromotionDetailsByPromotion.CreationChannel": {
+      "AUTOMATED": "automated",
+      "FULL-SERVICE": "fullService",
+      "MANUAL": "manual",
+      "SELF-SERVICE": "selfService"
+    },
+    "Amazon.`Selling Partner`.ReportContents.PromotionDetailsByPromotion.Status": {
+      "APPROVED": "approved",
+      "CANCELED": "canceled",
+      "NEEDS_YOUR_ATTENTION": "needsYourAttention",
+      "PENDING_APPROVAL": "pendingApproval"
+    },
+    "Amazon.`Selling Partner`.ReportContents.PromotionDetailsByPromotion.TypeValue": {
+      "BEST_DEAL": "bestDeal",
+      "COUPON": "coupon",
+      "DEAL_OF_THE_DAY": "dealOfTheDay",
+      "LIGHTNING_DEAL": "lightningDeal",
+      "PRICE_DISCOUNT": "priceDiscount",
+      "PROMO_CODE": "promoCode",
+      "SALES_DISCOUNT": "salesDiscount"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellerCouponCouponDetails.DiscountType": {
+      "AMOUNT_OFF_LIST_PRICE": "amountOffListPrice",
+      "PERCENT_OFF_LIST_PRICE": "percentOffListPrice"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportOptions.AsinGranularity": {
+      "CHILD": "child",
+      "PARENT": "parent",
+      "SKU": "sku"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportOptions.DateGranularity": {
+      "DAY": "day",
+      "MONTH": "month",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportType": {
+      "GET_SALES_AND_TRAFFIC_REPORT": "getSalesAndTrafficReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerMarketBasketAnalysis.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerMarketBasketAnalysis.ReportSpecification.ReportType": {
+      "GET_BRAND_ANALYTICS_MARKET_BASKET_REPORT": "getBrandAnalyticsMarketBasketReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchase.ReportSpecification.ReportOptions.ReportPeriod": {
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchase.ReportSpecification.ReportType": {
+      "GET_BRAND_ANALYTICS_REPEAT_PURCHASE_REPORT": "getBrandAnalyticsRepeatPurchaseReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchCatalogPerformance.ReportSpecification.ReportOptions.ReportPeriod": {
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchCatalogPerformance.ReportSpecification.ReportType": {
+      "GET_BRAND_ANALYTICS_SEARCH_CATALOG_PERFORMANCE_REPORT": "getBrandAnalyticsSearchCatalogPerformanceReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchQueryPerformance.ReportSpecification.ReportOptions.ReportPeriod": {
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchQueryPerformance.ReportSpecification.ReportType": {
+      "GET_BRAND_ANALYTICS_SEARCH_QUERY_PERFORMANCE_REPORT": "getBrandAnalyticsSearchQueryPerformanceReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchTerms.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week"
+    },
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchTerms.ReportSpecification.ReportType": {
+      "GET_BRAND_ANALYTICS_SEARCH_TERMS_REPORT": "getBrandAnalyticsSearchTermsReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorCouponAsinDetails.DiscountType": {
+      "AMOUNT_OFF_LIST_PRICE": "amountOffListPrice",
+      "PERCENT_OFF_LIST_PRICE": "percentOffListPrice"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorCouponDetailsByCampaign.BudgetType": {
+      "PER_INDIVIDUAL_COUPON": "perIndividualCoupon",
+      "SHARED_BUDGET": "sharedBudget"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorForecasting.ReportSpecification.ReportOptions.SellingProgram": {
+      "FRESH": "fresh",
+      "RETAIL": "retail"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorForecasting.ReportSpecification.ReportType": {
+      "GET_VENDOR_FORECASTING_REPORT": "getVendorForecastingReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions.DistributorView": {
+      "MANUFACTURING": "manufacturing",
+      "SOURCING": "sourcing"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week",
+      "YEAR": "year"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions.SellingProgram": {
+      "FRESH": "fresh",
+      "RETAIL": "retail"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportType": {
+      "GET_VENDOR_INVENTORY_REPORT": "getVendorInventoryReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorNetPureProductMargin.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week",
+      "YEAR": "year"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorNetPureProductMargin.ReportSpecification.ReportType": {
+      "GET_VENDOR_NET_PURE_PRODUCT_MARGIN_REPORT": "getVendorNetPureProductMarginReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeInventory.ReportSpecification.ReportType": {
+      "GET_VENDOR_REAL_TIME_INVENTORY_REPORT": "getVendorRealTimeInventoryReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeSales.ReportSpecification.ReportType": {
+      "GET_VENDOR_REAL_TIME_SALES_REPORT": "getVendorRealTimeSalesReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeTraffic.ReportSpecification.ReportType": {
+      "GET_VENDOR_REAL_TIME_TRAFFIC_REPORT": "getVendorRealTimeTrafficReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions.DistributorView": {
+      "MANUFACTURING": "manufacturing",
+      "SOURCING": "sourcing"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week",
+      "YEAR": "year"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions.SellingProgram": {
+      "BUSINESS": "business",
+      "FRESH": "fresh",
+      "RETAIL": "retail"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportType": {
+      "GET_VENDOR_SALES_REPORT": "getVendorSalesReport"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorTraffic.ReportSpecification.ReportOptions.ReportPeriod": {
+      "DAY": "day",
+      "MONTH": "month",
+      "QUARTER": "quarter",
+      "WEEK": "week",
+      "YEAR": "year"
+    },
+    "Amazon.`Selling Partner`.ReportContents.VendorTraffic.ReportSpecification.ReportType": {
+      "GET_VENDOR_TRAFFIC_REPORT": "getVendorTrafficReport"
+    }
+  },
+  "nested": [
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.AccountStatuses",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.AccountStatuses.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.AccountHealthRating",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.AccountHealthRating.AccountHealthRatingStatus",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.InvoiceDefect",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.InvoiceDefect.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.LateInvoice",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.LateInvoice.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.MissingInvoice",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.MissingInvoice.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.InvoiceDefectRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.LateShipmentRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.LateShipmentRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.LateShipmentRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.OnTimeDeliveryRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.OnTimeDeliveryRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.OnTimeDeliveryRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.OrderDefectRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.PreFulfillmentCancellationRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.PreFulfillmentCancellationRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.PreFulfillmentCancellationRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.UnitOnTimeDeliveryRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.UnitOnTimeDeliveryRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.UnitOnTimeDeliveryRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.ValidTrackingRate",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.ValidTrackingRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.ValidTrackingRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.WarningStates",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealth.PerformanceMetrics.WarningStates.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthListingLevelViolation.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthListingLevelViolation.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Chargebacks",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Chargebacks.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Claims",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Claims.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.NegativeFeedback",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.NegativeFeedback.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.OrderWithDefects",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.OrderWithDefects.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.Status",
+    "Amazon.`Selling Partner`.ReportContents.AccountHealthOrderDefectRate.TargetCondition",
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesNotYetOnAmazon.Recommendations",
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations",
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.B2bSalesRankGrowth",
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.LowestPriceInTheLastWeek",
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.PageViews",
+    "Amazon.`Selling Partner`.ReportContents.B2bProductOpportunitiesRecommendedForYou.Recommendations.ProductPerformance",
+    "Amazon.`Selling Partner`.ReportContents.EndUserData.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.EndUserData.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.EndUserData.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.EndUserDataEndUserData.MailingAddress",
+    "Amazon.`Selling Partner`.ReportContents.MarketplaceAsinPageViewMetrics.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.MarketplaceAsinPageViewMetrics.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.Promotion.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.Promotion.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.PromotionDetailsByPromotion.CreationChannel",
+    "Amazon.`Selling Partner`.ReportContents.PromotionDetailsByPromotion.Status",
+    "Amazon.`Selling Partner`.ReportContents.PromotionDetailsByPromotion.TypeValue",
+    "Amazon.`Selling Partner`.ReportContents.SellerCoupon.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellerCoupon.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellerCouponCouponDetails.DiscountType",
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportOptions.AsinGranularity",
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportOptions.DateGranularity",
+    "Amazon.`Selling Partner`.ReportContents.SellerSalesAndTraffic.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerMarketBasketAnalysis.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerMarketBasketAnalysis.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerMarketBasketAnalysis.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerMarketBasketAnalysis.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchase.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchase.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchase.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchase.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerRepeatPurchaseDataByAsin.RepeatPurchaseRevenue",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchCatalogPerformance.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchCatalogPerformance.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchCatalogPerformance.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchCatalogPerformance.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchQueryPerformance.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchQueryPerformance.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchQueryPerformance.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchQueryPerformance.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchTerms.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchTerms.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchTerms.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.SellingPartnerSearchTerms.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorCoupon.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorCoupon.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorCouponAsinDetails.DiscountType",
+    "Amazon.`Selling Partner`.ReportContents.VendorCouponDetailsByCampaign.BudgetType",
+    "Amazon.`Selling Partner`.ReportContents.VendorForecasting.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorForecasting.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorForecasting.ReportSpecification.ReportOptions.SellingProgram",
+    "Amazon.`Selling Partner`.ReportContents.VendorForecasting.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions.DistributorView",
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportOptions.SellingProgram",
+    "Amazon.`Selling Partner`.ReportContents.VendorInventory.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorNetPureProductMargin.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorNetPureProductMargin.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorNetPureProductMargin.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.VendorNetPureProductMargin.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeInventory.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeInventory.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeSales.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeSales.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeSales.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeTraffic.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorRealTimeTraffic.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions.DistributorView",
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportOptions.SellingProgram",
+    "Amazon.`Selling Partner`.ReportContents.VendorSales.ReportSpecification.ReportType",
+    "Amazon.`Selling Partner`.ReportContents.VendorTraffic.ReportSpecification",
+    "Amazon.`Selling Partner`.ReportContents.VendorTraffic.ReportSpecification.ReportOptions",
+    "Amazon.`Selling Partner`.ReportContents.VendorTraffic.ReportSpecification.ReportOptions.ReportPeriod",
+    "Amazon.`Selling Partner`.ReportContents.VendorTraffic.ReportSpecification.ReportType"
+  ],
+  "operations": {},
+  "types": {
+    "AccountHealth": "AccountHealth",
+    "AccountHealthListingLevelViolation": "AccountHealthListingLevelViolation",
+    "AccountHealthOrderDefectRate": "AccountHealthOrderDefectRate",
+    "AccountHealthReportingDateRange": "AccountHealthReportingDateRange",
+    "B2bProductOpportunitiesNotYetOnAmazon": "B2bProductOpportunitiesNotYetOnAmazon",
+    "B2bProductOpportunitiesRecommendedForYou": "B2bProductOpportunitiesRecommendedForYou",
+    "EndUserData": "EndUserData",
+    "EndUserDataAsinMetrics": "EndUserDataAsinMetrics",
+    "EndUserDataEndUserData": "EndUserDataEndUserData",
+    "MarketplaceAsinPageViewMetrics": "MarketplaceAsinPageViewMetrics",
+    "MarketplaceAsinPageViewMetricsMarketplaceAsinPageViewMetrics": "MarketplaceAsinPageViewMetricsMarketplaceAsinPageViewMetrics",
+    "Promotion": "Promotion",
+    "PromotionDetailsByProduct": "PromotionDetailsByProduct",
+    "PromotionDetailsByPromotion": "PromotionDetailsByPromotion",
+    "SellerCoupon": "SellerCoupon",
+    "SellerCouponAsinDetails": "SellerCouponAsinDetails",
+    "SellerCouponCouponDetails": "SellerCouponCouponDetails",
+    "SellerSalesAndTraffic": "SellerSalesAndTraffic",
+    "SellerSalesAndTrafficAmount": "SellerSalesAndTrafficAmount",
+    "SellerSalesAndTrafficSalesAndTrafficByAsin": "SellerSalesAndTrafficSalesAndTrafficByAsin",
+    "SellerSalesAndTrafficSalesAndTrafficByDate": "SellerSalesAndTrafficSalesAndTrafficByDate",
+    "SellerSalesAndTrafficSalesByAsin": "SellerSalesAndTrafficSalesByAsin",
+    "SellerSalesAndTrafficSalesByDate": "SellerSalesAndTrafficSalesByDate",
+    "SellerSalesAndTrafficTrafficByAsin": "SellerSalesAndTrafficTrafficByAsin",
+    "SellerSalesAndTrafficTrafficByDate": "SellerSalesAndTrafficTrafficByDate",
+    "SellingPartnerMarketBasketAnalysis": "SellingPartnerMarketBasketAnalysis",
+    "SellingPartnerMarketBasketAnalysisDetailsByAsin": "SellingPartnerMarketBasketAnalysisDetailsByAsin",
+    "SellingPartnerRepeatPurchase": "SellingPartnerRepeatPurchase",
+    "SellingPartnerRepeatPurchaseDataByAsin": "SellingPartnerRepeatPurchaseDataByAsin",
+    "SellingPartnerSearchCatalogPerformance": "SellingPartnerSearchCatalogPerformance",
+    "SellingPartnerSearchCatalogPerformanceCurrencyAmount": "SellingPartnerSearchCatalogPerformanceCurrencyAmount",
+    "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceCartAddData": "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceCartAddData",
+    "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceClickData": "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceClickData",
+    "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceData": "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceData",
+    "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceImpressionData": "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceImpressionData",
+    "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformancePurchaseData": "SellingPartnerSearchCatalogPerformanceSearchCatalogPerformancePurchaseData",
+    "SellingPartnerSearchQueryPerformance": "SellingPartnerSearchQueryPerformance",
+    "SellingPartnerSearchQueryPerformanceCurrencyAmount": "SellingPartnerSearchQueryPerformanceCurrencyAmount",
+    "SellingPartnerSearchQueryPerformanceSearchQueryData": "SellingPartnerSearchQueryPerformanceSearchQueryData",
+    "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceCartAddData": "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceCartAddData",
+    "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceClickData": "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceClickData",
+    "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceData": "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceData",
+    "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceImpressionData": "SellingPartnerSearchQueryPerformanceSearchQueryPerformanceImpressionData",
+    "SellingPartnerSearchQueryPerformanceSearchQueryPerformancePurchaseData": "SellingPartnerSearchQueryPerformanceSearchQueryPerformancePurchaseData",
+    "SellingPartnerSearchTerms": "SellingPartnerSearchTerms",
+    "SellingPartnerSearchTermsDetailsByDepartmentAndSearchTerm": "SellingPartnerSearchTermsDetailsByDepartmentAndSearchTerm",
+    "VendorCoupon": "VendorCoupon",
+    "VendorCouponAsinDetails": "VendorCouponAsinDetails",
+    "VendorCouponCouponDetails": "VendorCouponCouponDetails",
+    "VendorCouponDetailsByCampaign": "VendorCouponDetailsByCampaign",
+    "VendorForecasting": "VendorForecasting",
+    "VendorForecastingForecastByAsin": "VendorForecastingForecastByAsin",
+    "VendorInventory": "VendorInventory",
+    "VendorInventoryAmount": "VendorInventoryAmount",
+    "VendorInventoryInventoryAggregate": "VendorInventoryInventoryAggregate",
+    "VendorInventoryInventoryByAsin": "VendorInventoryInventoryByAsin",
+    "VendorInventoryPositiveAmount": "VendorInventoryPositiveAmount",
+    "VendorNetPureProductMargin": "VendorNetPureProductMargin",
+    "VendorNetPureProductMarginNetPureProductMarginAggregateDetails": "VendorNetPureProductMarginNetPureProductMarginAggregateDetails",
+    "VendorNetPureProductMarginNetPureProductMarginDetailsByAsin": "VendorNetPureProductMarginNetPureProductMarginDetailsByAsin",
+    "VendorRealTimeInventory": "VendorRealTimeInventory",
+    "VendorRealTimeInventoryReportData": "VendorRealTimeInventoryReportData",
+    "VendorRealTimeSales": "VendorRealTimeSales",
+    "VendorRealTimeSalesReportData": "VendorRealTimeSalesReportData",
+    "VendorRealTimeTraffic": "VendorRealTimeTraffic",
+    "VendorRealTimeTrafficReportData": "VendorRealTimeTrafficReportData",
+    "VendorSales": "VendorSales",
+    "VendorSalesAmount": "VendorSalesAmount",
+    "VendorSalesSalesAggregate": "VendorSalesSalesAggregate",
+    "VendorSalesSalesByAsin": "VendorSalesSalesByAsin",
+    "VendorTraffic": "VendorTraffic",
+    "VendorTrafficTrafficAggregate": "VendorTrafficTrafficAggregate",
+    "VendorTrafficTrafficByAsin": "VendorTrafficTrafficByAsin"
+  }
+}

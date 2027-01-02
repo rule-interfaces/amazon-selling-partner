@@ -1,0 +1,11 @@
+{
+  "schemas": {
+    "ListingsFeedMessage": "Tests/Fixtures/schemas/feeds/listings-feed-message-schema-v2.json",
+    "ListingsFeedProcessingReport": "Tests/Fixtures/schemas/feeds/listings-feed-processing-report-schema-v2.json",
+    "ListingsFeed": "Tests/Fixtures/schemas/feeds/listings-feed-schema-v2.json"
+  },
+  "namespace": "Amazon.`Selling Partner`.FeedContents",
+  "module": "Amazon Selling Partner Feed Contents",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Feed Contents Types"
+}

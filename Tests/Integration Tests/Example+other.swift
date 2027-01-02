@@ -24,5 +24,7 @@ extension Example {
         "GET /catalog/2020-12-01/items 200 application/json",
         "GET /catalog/2020-12-01/items/{asin} 200 application/json",
         "GET /vendor/shipping/v1/shipments 200 application/json",
+        "reports/accountHealthReport-2020-11-18 0",
+        "reports/sellerSalesAndTrafficReport 0",
     ]
 }

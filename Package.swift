@@ -27,6 +27,7 @@ let package = Package(
         .library(name: "Amazon Selling Partner FBA Inbound Eligibility", targets: ["Amazon Selling Partner FBA Inbound Eligibility"]),
         .library(name: "Amazon Selling Partner FBA Inventory", targets: ["Amazon Selling Partner FBA Inventory"]),
         .library(name: "Amazon Selling Partner Feeds", targets: ["Amazon Selling Partner Feeds"]),
+        .library(name: "Amazon Selling Partner Feed Contents", targets: ["Amazon Selling Partner Feed Contents"]),
         .library(name: "Amazon Selling Partner Finance Remittance", targets: ["Amazon Selling Partner Finance Remittance"]),
         .library(name: "Amazon Selling Partner Finances Invoices", targets: ["Amazon Selling Partner Finances Invoices"]),
         .library(name: "Amazon Selling Partner Finances V0", targets: ["Amazon Selling Partner Finances V0"]),
@@ -44,6 +45,7 @@ let package = Package(
         .library(name: "Amazon Selling Partner Messaging V1", targets: ["Amazon Selling Partner Messaging V1"]),
         .library(name: "Amazon Selling Partner Messaging", targets: ["Amazon Selling Partner Messaging"]),
         .library(name: "Amazon Selling Partner Notifications", targets: ["Amazon Selling Partner Notifications"]),
+        .library(name: "Amazon Selling Partner Notification Contents", targets: ["Amazon Selling Partner Notification Contents"]),
         .library(name: "Amazon Selling Partner Orders V0", targets: ["Amazon Selling Partner Orders V0"]),
         .library(name: "Amazon Selling Partner Orders", targets: ["Amazon Selling Partner Orders"]),
         .library(name: "Amazon Selling Partner Product Fees", targets: ["Amazon Selling Partner Product Fees"]),
@@ -52,6 +54,7 @@ let package = Package(
         .library(name: "Amazon Selling Partner Product Type Definitions", targets: ["Amazon Selling Partner Product Type Definitions"]),
         .library(name: "Amazon Selling Partner Promotions", targets: ["Amazon Selling Partner Promotions"]),
         .library(name: "Amazon Selling Partner Replenishment", targets: ["Amazon Selling Partner Replenishment"]),
+        .library(name: "Amazon Selling Partner Report Contents", targets: ["Amazon Selling Partner Report Contents"]),
         .library(name: "Amazon Selling Partner Reports", targets: ["Amazon Selling Partner Reports"]),
         .library(name: "Amazon Selling Partner Sales", targets: ["Amazon Selling Partner Sales"]),
         .library(name: "Amazon Selling Partner Seller Wallet", targets: ["Amazon Selling Partner Seller Wallet"]),
@@ -120,6 +123,59 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/time", branch: "main"),
     ],
     targets: [
+        .target(
+            name: "Amazon Selling Partner Notification Contents Types",
+            dependencies: [
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "Coder Macros", package: "coder"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
+                .product(name: "JSON IETF RFC 3339", package: "json"),
+                .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Notification Contents",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Notification Contents Types")
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Feed Contents Types",
+            dependencies: [
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
+                .product(name: "Coder Macros", package: "coder"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Feed Contents",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Feed Contents Types")
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Report Contents Types",
+            dependencies: [
+                .product(name: "Amazon Login Selling Partner Failure", package: "amazon-login"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "Coder Macros", package: "coder"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
+                .product(name: "JSON IETF RFC 3339", package: "json"),
+                .product(name: "JSON Macros", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Amazon Selling Partner Report Contents",
+            dependencies: [
+                .target(name: "Amazon Selling Partner Report Contents Types")
+            ]
+        ),
         .target(
             name: "Amazon Selling Partner Action Items Types",
             dependencies: [
@@ -2654,6 +2710,9 @@ let package = Package(
         .testTarget(
             name: "Integration Tests",
             dependencies: [
+                .target(name: "Amazon Selling Partner Feed Contents"),
+                .target(name: "Amazon Selling Partner Notification Contents"),
+                .target(name: "Amazon Selling Partner Report Contents"),
                 .target(name: "Amazon Selling Partner A Plus Content"),
                 .target(name: "Amazon Selling Partner Action Items"),
                 .target(name: "Amazon Selling Partner Action Plans"),

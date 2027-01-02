@@ -1,0 +1,184 @@
+{
+  "schemas": {
+    "AccountHealth": "Tests/Fixtures/schemas/reports/accountHealthReport-2020-11-18.json",
+    "B2bProductOpportunitiesNotYetOnAmazon": "Tests/Fixtures/schemas/reports/b2bProductOpportunitiesNotYetOnAmazonReport-2020-11-19.json",
+    "B2bProductOpportunitiesRecommendedForYou": "Tests/Fixtures/schemas/reports/b2bProductOpportunitiesRecommendedForYouReport-2020-11-19.json",
+    "EndUserData": "Tests/Fixtures/schemas/reports/endUserDataReport.json",
+    "MarketplaceAsinPageViewMetrics": "Tests/Fixtures/schemas/reports/marketplaceAsinPageViewMetrics.json",
+    "Promotion": "Tests/Fixtures/schemas/reports/promotionReport.json",
+    "SellerCoupon": "Tests/Fixtures/schemas/reports/sellerCouponReport.json",
+    "SellerSalesAndTraffic": "Tests/Fixtures/schemas/reports/sellerSalesAndTrafficReport.json",
+    "SellingPartnerMarketBasketAnalysis": "Tests/Fixtures/schemas/reports/sellingPartnerMarketBasketAnalysisReport.json",
+    "SellingPartnerRepeatPurchase": "Tests/Fixtures/schemas/reports/sellingPartnerRepeatPurchaseReport.json",
+    "SellingPartnerSearchCatalogPerformance": "Tests/Fixtures/schemas/reports/sellingPartnerSearchCatalogPerformanceReport.json",
+    "SellingPartnerSearchQueryPerformance": "Tests/Fixtures/schemas/reports/sellingPartnerSearchQueryPerformanceReport.json",
+    "SellingPartnerSearchTerms": "Tests/Fixtures/schemas/reports/sellingPartnerSearchTermsReport.json",
+    "VendorCoupon": "Tests/Fixtures/schemas/reports/vendorCouponReport.json",
+    "VendorForecasting": "Tests/Fixtures/schemas/reports/vendorForecastingReport.json",
+    "VendorInventory": "Tests/Fixtures/schemas/reports/vendorInventoryReport.json",
+    "VendorNetPureProductMargin": "Tests/Fixtures/schemas/reports/vendorNetPureProductMarginReport.json",
+    "VendorRealTimeInventory": "Tests/Fixtures/schemas/reports/vendorRealTimeInventoryReport.json",
+    "VendorRealTimeSales": "Tests/Fixtures/schemas/reports/vendorRealTimeSalesReport.json",
+    "VendorRealTimeTraffic": "Tests/Fixtures/schemas/reports/vendorRealTimeTrafficReport.json",
+    "VendorSales": "Tests/Fixtures/schemas/reports/vendorSalesReport.json",
+    "VendorTraffic": "Tests/Fixtures/schemas/reports/vendorTrafficReport.json"
+  },
+  "namespace": "Amazon.`Selling Partner`.ReportContents",
+  "module": "Amazon Selling Partner Report Contents",
+  "outer": "Amazon Login Selling Partner Failure",
+  "typesModule": "Amazon Selling Partner Report Contents Types",
+  "decimals": [
+    "/components/schemas/AccountHealth/properties/performanceMetrics/items/properties/onTimeDeliveryRate/properties/shipmentCountWithValidTracking",
+    "/components/schemas/AccountHealthRate",
+    "/components/schemas/AccountHealthTargetValue",
+    "/components/schemas/B2bProductOpportunitiesRecommendedForYou/properties/recommendations/items/properties/lowestPriceInTheLastWeek/properties/amount",
+    "/components/schemas/EndUserDataAsinMetrics/properties/gms",
+    "/components/schemas/PromotionDetailsByPromotion/properties/amountSpent",
+    "/components/schemas/PromotionDetailsByPromotion/properties/revenue",
+    "/components/schemas/PromotionDetailsByProduct/properties/productAmountSpent",
+    "/components/schemas/PromotionDetailsByProduct/properties/productRevenue",
+    "/components/schemas/SellerCouponCouponDetails/properties/discountAmount",
+    "/components/schemas/SellerCouponCouponDetails/properties/budget",
+    "/components/schemas/SellerCouponCouponDetails/properties/totalDiscount",
+    "/components/schemas/SellerCouponCouponDetails/properties/budgetSpent",
+    "/components/schemas/SellerCouponCouponDetails/properties/budgetRemaining",
+    "/components/schemas/SellerCouponCouponDetails/properties/budgetPercentageUsed",
+    "/components/schemas/SellerCouponCouponDetails/properties/sales",
+    "/components/schemas/SellerSalesAndTrafficSalesByDate/properties/averageUnitsPerOrderItem",
+    "/components/schemas/SellerSalesAndTrafficSalesByDate/properties/averageUnitsPerOrderItemB2B",
+    "/components/schemas/SellerSalesAndTrafficSalesByDate/properties/refundRate",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/buyBoxPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/buyBoxPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/orderItemSessionPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/orderItemSessionPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/unitSessionPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/unitSessionPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByDate/properties/receivedNegativeFeedbackRate",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/browserSessionPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/browserSessionPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/mobileAppSessionPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/mobileAppSessionPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/sessionPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/sessionPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/browserPageViewsPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/browserPageViewsPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/mobileAppPageViewsPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/mobileAppPageViewsPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/pageViewsPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/pageViewsPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/buyBoxPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/buyBoxPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/unitSessionPercentage",
+    "/components/schemas/SellerSalesAndTrafficTrafficByAsin/properties/unitSessionPercentageB2B",
+    "/components/schemas/SellerSalesAndTrafficAmount/properties/amount",
+    "/components/schemas/SellingPartnerMarketBasketAnalysisDetailsByAsin/properties/combinationPct",
+    "/components/schemas/SellingPartnerRepeatPurchaseDataByAsin/properties/repeatCustomersPctTotal",
+    "/components/schemas/SellingPartnerRepeatPurchaseDataByAsin/properties/repeatPurchaseRevenue/properties/amount",
+    "/components/schemas/SellingPartnerRepeatPurchaseDataByAsin/properties/repeatPurchaseRevenuePctTotal",
+    "/components/schemas/SellingPartnerSearchCatalogPerformanceSearchCatalogPerformanceClickData/properties/clickRate",
+    "/components/schemas/SellingPartnerSearchCatalogPerformanceSearchCatalogPerformancePurchaseData/properties/conversionRate",
+    "/components/schemas/SellingPartnerSearchCatalogPerformanceCurrencyAmount/properties/amount",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformanceImpressionData/properties/asinImpressionShare",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformanceClickData/properties/totalClickRate",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformanceClickData/properties/asinClickShare",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformanceCartAddData/properties/totalCartAddRate",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformanceCartAddData/properties/asinCartAddShare",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformancePurchaseData/properties/totalPurchaseRate",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceSearchQueryPerformancePurchaseData/properties/asinPurchaseShare",
+    "/components/schemas/SellingPartnerSearchQueryPerformanceCurrencyAmount/properties/amount",
+    "/components/schemas/SellingPartnerSearchTermsDetailsByDepartmentAndSearchTerm/properties/clickShare",
+    "/components/schemas/SellingPartnerSearchTermsDetailsByDepartmentAndSearchTerm/properties/conversionShare",
+    "/components/schemas/VendorCouponDetailsByCampaign/properties/totalBudget",
+    "/components/schemas/VendorCouponDetailsByCampaign/properties/totalBudgetSpent",
+    "/components/schemas/VendorCouponDetailsByCampaign/properties/totalBudgetRemaining",
+    "/components/schemas/VendorCouponCouponDetails/properties/budget",
+    "/components/schemas/VendorCouponCouponDetails/properties/totalDiscount",
+    "/components/schemas/VendorCouponCouponDetails/properties/budgetSpent",
+    "/components/schemas/VendorCouponCouponDetails/properties/budgetRemaining",
+    "/components/schemas/VendorCouponCouponDetails/properties/budgetPercentageUsed",
+    "/components/schemas/VendorCouponAsinDetails/properties/discountAmount",
+    "/components/schemas/VendorForecastingForecastByAsin/properties/meanForecastUnits",
+    "/components/schemas/VendorForecastingForecastByAsin/properties/p70ForecastUnits",
+    "/components/schemas/VendorForecastingForecastByAsin/properties/p80ForecastUnits",
+    "/components/schemas/VendorForecastingForecastByAsin/properties/p90ForecastUnits",
+    "/components/schemas/VendorInventoryInventoryAggregate/properties/procurableProductOutOfStockRate",
+    "/components/schemas/VendorInventoryInventoryAggregate/properties/uft",
+    "/components/schemas/VendorInventoryInventoryAggregate/properties/receiveFillRate",
+    "/components/schemas/VendorInventoryInventoryAggregate/properties/vendorConfirmationRate",
+    "/components/schemas/VendorInventoryInventoryAggregate/properties/averageVendorLeadTimeDays",
+    "/components/schemas/VendorInventoryInventoryAggregate/properties/sellThroughRate",
+    "/components/schemas/VendorInventoryInventoryByAsin/properties/vendorConfirmationRate",
+    "/components/schemas/VendorInventoryInventoryByAsin/properties/averageVendorLeadTimeDays",
+    "/components/schemas/VendorInventoryInventoryByAsin/properties/sellThroughRate",
+    "/components/schemas/VendorInventoryAmount/properties/amount",
+    "/components/schemas/VendorInventoryPositiveAmount/properties/amount",
+    "/components/schemas/VendorNetPureProductMarginNetPureProductMarginAggregateDetails/properties/netPureProductMargin",
+    "/components/schemas/VendorNetPureProductMarginNetPureProductMarginDetailsByAsin/properties/netPureProductMargin",
+    "/components/schemas/VendorRealTimeSalesReportData/properties/orderedRevenue",
+    "/components/schemas/VendorSalesAmount/properties/amount"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "SellerSalesAndTrafficTrafficByDate": {
+          "required": [
+            "mobileAppPageViews",
+            "pageViews",
+            "browserSessions",
+            "mobileAppSessions",
+            "sessions",
+            "buyBoxPercentage",
+            "orderItemSessionPercentage",
+            "unitSessionPercentage",
+            "averageOfferCount",
+            "averageParentItems",
+            "feedbackReceived",
+            "negativeFeedbackReceived",
+            "receivedNegativeFeedbackRate"
+          ]
+        },
+        "AccountHealth": {
+          "properties": {
+            "performanceMetrics": {
+              "items": {
+                "required": [
+                  "marketplaceId",
+                  "invoiceDefectRate",
+                  "lateShipmentRate",
+                  "orderDefectRate",
+                  "onTimeDeliveryRate",
+                  "unitOnTimeDeliveryRate",
+                  "validTrackingRate",
+                  "accountHealthRating",
+                  "listingPolicyViolations",
+                  "productAuthenticityCustomerComplaints",
+                  "productConditionCustomerComplaints",
+                  "productSafetyCustomerComplaints",
+                  "receivedIntellectualPropertyComplaints",
+                  "foodAndProductSafetyIssues",
+                  "otherPolicyViolations"
+                ]
+              }
+            }
+          }
+        },
+        "VendorInventoryInventoryByAsin": {
+          "properties": {
+            "procurableProductOutOfStockRate": {
+              "type": "number",
+              "format": "decimal"
+            },
+            "uft": {
+              "type": "number",
+              "format": "decimal"
+            },
+            "receiveFillRate": {
+              "type": "number",
+              "format": "decimal"
+            }
+          }
+        }
+      }
+    }
+  }
+}

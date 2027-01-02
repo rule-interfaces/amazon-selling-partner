@@ -1,0 +1,145 @@
+{
+  "calls": {},
+  "cases": {
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Report.ApiVersion": {
+      "2021-08-01": "_20210801"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Report.IncludedData": {
+      "attributes": "attributes",
+      "fulfillmentAvailability": "fulfillmentAvailability",
+      "issues": "issues",
+      "offers": "offers",
+      "procurement": "procurement",
+      "productTypes": "productTypes",
+      "relationships": "relationships",
+      "summaries": "summaries"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Version": {
+      "2.0": "_20"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages": {
+      "object(operationType=DELETE)": "delete",
+      "object(operationType=PARTIAL_UPDATE)": "partialUpdate",
+      "object(operationType=PATCH)": "patch",
+      "object(operationType=UPDATE)": "update"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Delete.OperationType": {
+      "DELETE": "delete"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.PartialUpdate.OperationType": {
+      "PARTIAL_UPDATE": "partialUpdate"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Patch.OperationType": {
+      "PATCH": "patch"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Patch.Patches.Op": {
+      "add": "add",
+      "delete": "delete",
+      "merge": "merge",
+      "replace": "replace"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Update.OperationType": {
+      "UPDATE": "update"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Update.Requirements": {
+      "LISTING": "listing",
+      "LISTING_OFFER_ONLY": "listingOfferOnly",
+      "LISTING_PRODUCT_ONLY": "listingProductOnly"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage": {
+      "object(operationType=DELETE)": "delete",
+      "object(operationType=PARTIAL_UPDATE)": "partialUpdate",
+      "object(operationType=PATCH)": "patch",
+      "object(operationType=UPDATE)": "update"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Delete.OperationType": {
+      "DELETE": "delete"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.PartialUpdate.OperationType": {
+      "PARTIAL_UPDATE": "partialUpdate"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Patch.OperationType": {
+      "PATCH": "patch"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Patch.Patches.Op": {
+      "add": "add",
+      "delete": "delete",
+      "merge": "merge",
+      "replace": "replace"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Update.OperationType": {
+      "UPDATE": "update"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Update.Requirements": {
+      "LISTING": "listing",
+      "LISTING_OFFER_ONLY": "listingOfferOnly",
+      "LISTING_PRODUCT_ONLY": "listingProductOnly"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Report.ApiVersion": {
+      "2021-08-01": "_20210801"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Report.IncludedData": {
+      "attributes": "attributes",
+      "fulfillmentAvailability": "fulfillmentAvailability",
+      "issues": "issues",
+      "offers": "offers",
+      "procurement": "procurement",
+      "productTypes": "productTypes",
+      "relationships": "relationships",
+      "summaries": "summaries"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Version": {
+      "2.0": "_20"
+    },
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Issues.Severity": {
+      "ERROR": "error",
+      "INFO": "info",
+      "WARNING": "warning"
+    }
+  },
+  "nested": [
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Report",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Report.ApiVersion",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Report.IncludedData",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Header.Version",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Delete",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Delete.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.PartialUpdate",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.PartialUpdate.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Patch",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Patch.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Patch.Patches",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Patch.Patches.Op",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Update",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Update.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeed.Messages.Update.Requirements",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Delete",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Delete.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.PartialUpdate",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.PartialUpdate.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Patch",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Patch.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Patch.Patches",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Patch.Patches.Op",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Update",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Update.OperationType",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedMessage.Update.Requirements",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Report",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Report.ApiVersion",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Report.IncludedData",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Header.Version",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Issues",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Issues.Severity",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Summary",
+    "Amazon.`Selling Partner`.FeedContents.ListingsFeedProcessingReport.Summary.ItemSummary"
+  ],
+  "operations": {},
+  "types": {
+    "ListingsFeed": "ListingsFeed",
+    "ListingsFeedMessage": "ListingsFeedMessage",
+    "ListingsFeedProcessingReport": "ListingsFeedProcessingReport"
+  }
+}

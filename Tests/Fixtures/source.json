@@ -276,5 +276,221 @@
     "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/NOTICE",
     "file": "Tests/Fixtures/NOTICE",
     "unchanged": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/accountHealthReport-2020-11-18.json",
+    "file": "Tests/Fixtures/schemas/reports/accountHealthReport-2020-11-18.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/b2bProductOpportunitiesNotYetOnAmazonReport-2020-11-19.json",
+    "file": "Tests/Fixtures/schemas/reports/b2bProductOpportunitiesNotYetOnAmazonReport-2020-11-19.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/b2bProductOpportunitiesRecommendedForYouReport-2020-11-19.json",
+    "file": "Tests/Fixtures/schemas/reports/b2bProductOpportunitiesRecommendedForYouReport-2020-11-19.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/endUserDataReport.json",
+    "file": "Tests/Fixtures/schemas/reports/endUserDataReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/marketplaceAsinPageViewMetrics.json",
+    "file": "Tests/Fixtures/schemas/reports/marketplaceAsinPageViewMetrics.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/promotionReport.json",
+    "file": "Tests/Fixtures/schemas/reports/promotionReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellerCouponReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellerCouponReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellerSalesAndTrafficReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellerSalesAndTrafficReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellingPartnerMarketBasketAnalysisReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellingPartnerMarketBasketAnalysisReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellingPartnerRepeatPurchaseReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellingPartnerRepeatPurchaseReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellingPartnerSearchCatalogPerformanceReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellingPartnerSearchCatalogPerformanceReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellingPartnerSearchQueryPerformanceReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellingPartnerSearchQueryPerformanceReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/sellingPartnerSearchTermsReport.json",
+    "file": "Tests/Fixtures/schemas/reports/sellingPartnerSearchTermsReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorCouponReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorCouponReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorForecastingReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorForecastingReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorInventoryReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorInventoryReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorNetPureProductMarginReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorNetPureProductMarginReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorRealTimeInventoryReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorRealTimeInventoryReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorRealTimeSalesReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorRealTimeSalesReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorRealTimeTrafficReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorRealTimeTrafficReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorSalesReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorSalesReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/reports/vendorTrafficReport.json",
+    "file": "Tests/Fixtures/schemas/reports/vendorTrafficReport.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/AnyOfferChangedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/AnyOfferChangedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/B2bAnyOfferChangedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/B2bAnyOfferChangedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/BrandedItemContentChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/BrandedItemContentChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/DataKioskQueryProcessingFinishedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/DataKioskQueryProcessingFinishedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/DetailPageTrafficEventNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/DetailPageTrafficEventNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/FBAInventoryAvailabilityChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/FBAInventoryAvailabilityChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/FBAOutboundShipmentStatusNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/FBAOutboundShipmentStatusNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/FeePromotionNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/FeePromotionNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/FeedProcessingFinishedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/FeedProcessingFinishedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/FulfillmentOrderStatusNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/FulfillmentOrderStatusNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ItemInventoryEventChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ItemInventoryEventChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ItemProductTypeChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ItemProductTypeChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ItemSalesEventChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ItemSalesEventChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ListingsItemIssuesChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ListingsItemIssuesChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ListingsItemIssuesChangeNotification_2023-12-13.json",
+    "file": "Tests/Fixtures/schemas/notifications/ListingsItemIssuesChangeNotification_2023-12-13.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ListingsItemMfnQuantityChange.json",
+    "file": "Tests/Fixtures/schemas/notifications/ListingsItemMfnQuantityChange.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ListingsItemStatusChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ListingsItemStatusChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ListingsItemSubmissionStatusChangedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ListingsItemSubmissionStatusChangedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/OrderChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/OrderChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/PricingHealthNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/PricingHealthNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ProductTypeDefinitionsChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ProductTypeDefinitionsChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ReportProcessingFinishedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ReportProcessingFinishedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/ShipmentTrackingMilestoneChangedNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/ShipmentTrackingMilestoneChangedNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/TaxInvoiceExportStatusChange.json",
+    "file": "Tests/Fixtures/schemas/notifications/TaxInvoiceExportStatusChange.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/TaxInvoiceIssuanceEligibilityStatusChangeNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/TaxInvoiceIssuanceEligibilityStatusChangeNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/TaxInvoiceIssuanceStatusNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/TaxInvoiceIssuanceStatusNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/notifications/TransactionUpdateNotification.json",
+    "file": "Tests/Fixtures/schemas/notifications/TransactionUpdateNotification.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/feeds/listings-feed-message-schema-v2.json",
+    "file": "Tests/Fixtures/schemas/feeds/listings-feed-message-schema-v2.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/feeds/listings-feed-processing-report-schema-v2.json",
+    "file": "Tests/Fixtures/schemas/feeds/listings-feed-processing-report-schema-v2.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/feeds/listings-feed-schema-v2.json",
+    "file": "Tests/Fixtures/schemas/feeds/listings-feed-schema-v2.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/feeds/listings-feed-schema-v2.example.json",
+    "file": "Tests/Fixtures/schemas/feeds/listings-feed-schema-v2.example.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/schemas/feeds/listings-feed-processing-report-schema-v2.example.json",
+    "file": "Tests/Fixtures/schemas/feeds/listings-feed-processing-report-schema-v2.example.json"
   }
 ]
